@@ -1,115 +1,92 @@
 {
   "skipToCases": "Ir para os cases",
-  "heroTitle": "Nossas",
-  "heroHighlight": "Obras Primas",
-  "heroText": "Transformamos desafios complexos em soluções digitais de alto impacto. Explore os cases que estão definindo o mercado.",
+  "heroTitle": "Nosso",
+  "heroHighlight": "portfólio",
+  "heroText": "Sites, lojas virtuais e sistemas que criamos para empresas reais. Clique em qualquer projeto para ver o site no ar.",
   "filters": {
     "all": "Todos os Projetos",
     "website": "Plataformas Web",
     "ecommerce": "E-commerce",
-    "mobile": "Apps Mobile"
+    "mobile": "Apps Mobile",
+    "platform": "Sistemas"
   },
-  "successBadge": "Case de Sucesso",
-  "impact": "Impacto",
   "viewCase": "Ver case {title}",
   "emptyTitle": "Nenhum projeto encontrado",
   "emptyText": "Tente selecionar outra categoria de filtro.",
-  "ctaTitle": "Sua empresa no próximo",
-  "ctaHighlight": "Case de Sucesso?",
-  "ctaText": "Não desenvolvemos apenas software. Construímos ativos digitais que geram valor real para o seu negócio.",
-  "ctaButton": "Iniciar Projeto",
+  "ctaTitle": "Quer um site assim",
+  "ctaHighlight": "para a sua empresa?",
+  "ctaText": "Fazemos uma prévia grátis do seu novo site. Você só paga se gostar.",
+  "ctaButton": "Pedir minha prévia grátis",
   "items": {
     "noble-smoke": {
-      "fullDescription": "Loja virtual voltada para uma tabacaria de alto padrão. O site oferece catálogos para charutos, narguilés, essências e acessórios, tudo com uma estética voltada para o luxo e a exclusividade.",
-      "results": "+120% em Vendas Mensais"
+      "fullDescription": "Loja virtual voltada para uma tabacaria de alto padrão. O site oferece catálogos para charutos, narguilés, essências e acessórios, tudo com uma estética voltada para o luxo e a exclusividade."
     },
     "union-du-pain": {
-      "fullDescription": "Site institucional e catálogo digital para uma padaria artesanal de estilo francês. O site destaca os pães de fermentação natural, viennoiserie e métodos tradicionais de preparo.",
-      "results": "+200% nas Encomendas Online"
+      "fullDescription": "Site institucional e catálogo digital para uma padaria artesanal de estilo francês. O site destaca os pães de fermentação natural, viennoiserie e métodos tradicionais de preparo."
     },
     "terapia-do-bolo": {
-      "fullDescription": "Uma vitrine online para venda de bolos caseiros e artesanais. O foco é na simplicidade, sabor e nas memórias afetivas que um bom bolo com café pode trazer.",
-      "results": "Redução no tempo de atendimento"
+      "fullDescription": "Uma vitrine online para venda de bolos caseiros e artesanais. O foco é na simplicidade, sabor e nas memórias afetivas que um bom bolo com café pode trazer."
     },
     "agd": {
-      "fullDescription": "Site corporativo apresentando os serviços e a expertise da AGD. O foco é em credibilidade, portfólio de serviços e captação de clientes B2B.",
-      "results": "+50% Geração de Leads Qualificados"
+      "fullDescription": "Site corporativo apresentando os serviços e a expertise da AGD. O foco é em credibilidade, portfólio de serviços e captação de clientes B2B."
     },
     "arte-formatti": {
-      "fullDescription": "Portfólio e site institucional de uma marcenaria e empresa de móveis planejados. O site destaca a qualidade do acabamento, projetos realizados e a versatilidade de estilos.",
-      "results": "+80% Fechamento de Orçamentos"
+      "fullDescription": "Portfólio e site institucional de uma marcenaria e empresa de móveis planejados. O site destaca a qualidade do acabamento, projetos realizados e a versatilidade de estilos."
     },
     "grippa-spa": {
-      "fullDescription": "Site para um spa e centro de bem-estar. Apresenta os serviços de massagens, tratamentos estéticos e terapias relaxantes, focando na tranquilidade do ambiente.",
-      "results": "+150% em Agendamentos pelo site"
+      "fullDescription": "Site para um spa e centro de bem-estar. Apresenta os serviços de massagens, tratamentos estéticos e terapias relaxantes, focando na tranquilidade do ambiente."
     },
     "masa-viva": {
-      "fullDescription": "Site para uma pizzaria focada em fermentação natural (Masa Viva) e ingredientes selecionados. Destaca o cardápio, a técnica artesanal e o ambiente do restaurante.",
-      "results": "Aumento no fluxo de pedidos diretos"
+      "fullDescription": "Site para uma pizzaria focada em fermentação natural (Masa Viva) e ingredientes selecionados. Destaca o cardápio, a técnica artesanal e o ambiente do restaurante."
     },
     "jaco-academia": {
-      "fullDescription": "Site para uma academia de ginástica, apresentando os planos, as modalidades oferecidas (musculação, aulas coletivas) e a estrutura do local.",
-      "results": "+20% em Novas Matrículas"
+      "fullDescription": "Site do Jaco Fight Club, academia de artes marciais com quatro modalidades. Apresenta as aulas, os horários, a estrutura e o caminho para marcar uma aula experimental."
     },
     "marcenaria-ee": {
-      "fullDescription": "Site focado em apresentar os serviços de uma marcenaria tradicional e focada em qualidade. Apresenta o portfólio de cozinhas, gabinetes, closets e painéis.",
-      "results": "Crescimento contínuo na captação B2C"
+      "fullDescription": "Site focado em apresentar os serviços de uma marcenaria tradicional e focada em qualidade. Apresenta o portfólio de cozinhas, gabinetes, closets e painéis."
     },
     "mx-performance": {
-      "fullDescription": "Loja online de suplementos esportivos, focada em produtos de alta qualidade como Whey Protein, Creatina e Pré-treinos, projetada para impulsionar o desempenho de atletas.",
-      "results": "+150% em Vendas Online"
+      "fullDescription": "Loja online de suplementos esportivos, focada em produtos de alta qualidade como Whey Protein, Creatina e Pré-treinos, projetada para impulsionar o desempenho de atletas."
     },
     "hera-verde": {
-      "fullDescription": "Site institucional para uma loja/serviço de paisagismo, apresentando seus produtos, serviços e dicas de cuidados com plantas, com um visual natural e relaxante.",
-      "results": "+200% Pedidos de Orçamento"
+      "fullDescription": "Site institucional para uma loja/serviço de paisagismo, apresentando seus produtos, serviços e dicas de cuidados com plantas, com um visual natural e relaxante."
     },
     "terra-nova": {
-      "fullDescription": "Site para o restaurante Terra Nova, destacando o menu, o ambiente acolhedor e facilitando reservas, focado na culinária local com ingredientes selecionados.",
-      "results": "+80% em Reservas Antecipadas"
+      "fullDescription": "Site para o restaurante Terra Nova, destacando o menu, o ambiente acolhedor e facilitando reservas, focado na culinária local com ingredientes selecionados."
     },
     "cafe-porque-sou-cult": {
-      "fullDescription": "Presença online para uma cafeteria especializada, apresentando seus grãos selecionados, menu de bebidas e a atmosfera 'cult' e aconchegante do local.",
-      "results": "Destaque nas buscas locais"
+      "fullDescription": "Presença online para uma cafeteria especializada, apresentando seus grãos selecionados, menu de bebidas e a atmosfera 'cult' e aconchegante do local."
     },
     "the-coffee": {
-      "fullDescription": "Landing page para a The Coffee SS, focada em um estilo de vida rápido e moderno, apresentando o cardápio e a conveniência de pedir e retirar.",
-      "results": "+60% de acessos mobile"
+      "fullDescription": "Landing page para a The Coffee SS, focada em um estilo de vida rápido e moderno, apresentando o cardápio e a conveniência de pedir e retirar."
     },
     "cao-della": {
-      "fullDescription": "Loja online voltada para o mercado pet de luxo, oferecendo acessórios, camas e itens de cuidado com design exclusivo para cães.",
-      "results": "+300% de Crescimento Mensal"
+      "fullDescription": "Loja online voltada para o mercado pet de luxo, oferecendo acessórios, camas e itens de cuidado com design exclusivo para cães."
     },
     "sentimental-cafe": {
-      "fullDescription": "Site para o Sentimental Café, destacando seu cardápio de cafés e doces caseiros em um ambiente focado no conforto e bem-estar do cliente.",
-      "results": "Forte Engajamento da Comunidade"
+      "fullDescription": "Site para o Sentimental Café, destacando seu cardápio de cafés e doces caseiros em um ambiente focado no conforto e bem-estar do cliente."
     },
     "saint-german": {
-      "fullDescription": "Site institucional para a padaria artesanal Saint German, apresentando sua variedade de pães, doces e aceitando encomendas especiais para eventos.",
-      "results": "-50% no tempo de atendimento"
+      "fullDescription": "Site institucional para a padaria artesanal Saint German, apresentando sua variedade de pães, doces e aceitando encomendas especiais para eventos."
     },
     "acc-telecom": {
-      "fullDescription": "Reestruturação digital completa focada em SEO e conversão de leads B2B para o setor de telecomunicações.",
-      "results": "+200% em Leads Qualificados"
+      "fullDescription": "Reestruturação digital completa focada em SEO e conversão de leads B2B para o setor de telecomunicações."
     },
     "super-telecom": {
-      "fullDescription": "Plataforma centralizada para gestão de planos, autoatendimento e vendas digitais de fibra óptica.",
-      "results": "Redução de 40% no CAC"
+      "fullDescription": "Plataforma centralizada para gestão de planos, autoatendimento e vendas digitais de fibra óptica."
     },
     "emilie-banko": {
-      "fullDescription": "Experiência de compra premium com integração de estoque em tempo real e checkout transparente.",
-      "results": "+300% Faturamento Online"
+      "fullDescription": "Site do Espaço Emilie Banko, uma casa para temporada e eventos (casamentos, aniversários e festas). O site mostra a casa e cada ambiente com fotos, reúne depoimentos de hóspedes e recebe pedidos de reserva para eventos."
     },
     "grupoatk": {
-      "fullDescription": "Portal institucional para consolidação de marca e apresentação de portfólio de serviços enterprise.",
-      "results": "Autoridade de Marca Consolidada"
+      "fullDescription": "Portal institucional para consolidação de marca e apresentação de portfólio de serviços enterprise."
     },
     "jh-telecom": {
-      "fullDescription": "Landing pages de alta conversão integradas ao funil de vendas da equipe comercial.",
-      "results": "+150% Pipeline de Vendas"
+      "fullDescription": "Landing pages de alta conversão integradas ao funil de vendas da equipe comercial."
     },
     "bko-consultoria": {
-      "fullDescription": "Sistema unificado para consultores gerenciarem ofertas de múltiplas operadoras em uma interface única.",
-      "results": "Centralização Operacional"
+      "fullDescription": "Sistema unificado para consultores gerenciarem ofertas de múltiplas operadoras em uma interface única."
     }
-  }
+  },
+  "deliveredTitle": "O que entregamos"
 }

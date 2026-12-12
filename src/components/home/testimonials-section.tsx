@@ -5,9 +5,19 @@ import Image from "next/image"
 import { Quote, Star } from "lucide-react"
 import { useTranslations } from "next-intl"
 
+type Testimonial = {
+    quote: string
+    author: string
+    role: string
+    company?: string
+    image?: string
+    initials?: string
+    rating: number
+}
+
 export default function TestimonialsSection() {
     const t = useTranslations("TestimonialsSection")
-    const testimonials = [
+    const testimonials: Testimonial[] = [
         {
             quote: t("quote1"),
             author: "Auro Cedro Cruz",
@@ -18,18 +28,24 @@ export default function TestimonialsSection() {
         },
         {
             quote: t("quote2"),
-            author: "Mariana Costa",
+            author: "Emilie Banko",
             role: t("role2"),
-            company: "JH Telecom",
-            image: "/images/testemuinho-home/jhtelecom.avif",
+            company: "Espaço Emilie Banko",
+            image: "/images/testemuinho-home/emili.avif",
             rating: 5
         },
         {
             quote: t("quote3"),
-            author: "Emilie Banko",
+            author: "BKO Consultoria",
             role: t("role3"),
-            company: "Emilie Banko Imóveis",
-            image: "/images/testemuinho-home/emili.avif",
+            initials: "BK",
+            rating: 5
+        },
+        {
+            quote: t("quote4"),
+            author: "Biomagistral",
+            role: t("role4"),
+            initials: "BM",
             rating: 5
         }
     ]
@@ -54,11 +70,11 @@ export default function TestimonialsSection() {
                     </p>
                 </motion.div>
 
-                {/* Grid */}
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                {/* Grid: 2x2 on desktop, 1 column on mobile */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
                     {testimonials.map((testimonial, index) => (
                         <motion.div
-                            key={index}
+                            key={testimonial.author}
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             whileHover={{ y: -2 }}
@@ -83,19 +99,30 @@ export default function TestimonialsSection() {
 
                             {/* Author */}
                             <div className="flex items-center gap-4 pt-5 border-t border-border">
-                                <Image
-                                    src={testimonial.image}
-                                    alt={testimonial.author}
-                                    width={48}
-                                    height={48}
-                                    className="h-12 w-12 shrink-0 rounded-full object-cover"
-                                />
+                                {testimonial.image ? (
+                                    <Image
+                                        src={testimonial.image}
+                                        alt={testimonial.author}
+                                        width={48}
+                                        height={48}
+                                        className="h-12 w-12 shrink-0 rounded-full object-cover"
+                                    />
+                                ) : (
+                                    <div
+                                        aria-hidden="true"
+                                        className="h-12 w-12 shrink-0 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm"
+                                    >
+                                        {testimonial.initials}
+                                    </div>
+                                )}
                                 <div>
                                     <div className="font-semibold text-foreground mb-1">
                                         {testimonial.author}
                                     </div>
                                     <div className="text-label text-muted-foreground">
-                                        {`${testimonial.role} • ${testimonial.company}`}
+                                        {testimonial.company
+                                            ? `${testimonial.role} • ${testimonial.company}`
+                                            : testimonial.role}
                                     </div>
                                 </div>
                             </div>

@@ -12,9 +12,6 @@ import {
   MapPin,
   Clock,
   MessageSquare,
-  Instagram,
-  Linkedin,
-  Facebook,
   AlertCircle,
   ArrowRight,
   ShieldCheck,
@@ -191,14 +188,6 @@ ${formData.description}
                 <ContactItem icon={<MessageSquare className="w-5 h-5" />} title="WhatsApp" value="(11) 94533-2464" action label={t("startChat")} link="https://wa.me/5511945332464" />
                 <ContactItem icon={<Mail className="w-5 h-5" />} title={t("email")} value="contato@infinitygroup.tech" href="mailto:contato@infinitygroup.tech" />
                 <ContactItem icon={<MapPin className="w-5 h-5" />} title={t("location")} value={t("locationValue")} />
-              </div>
-
-              <div className="mt-8 pt-8 border-t border-border">
-                <div className="flex justify-center gap-4">
-                  <SocialBtn icon={<Instagram size={20} />} label="Instagram" href="https://instagram.com" />
-                  <SocialBtn icon={<Linkedin size={20} />} label="LinkedIn" href="https://linkedin.com" />
-                  <SocialBtn icon={<Facebook size={20} />} label="Facebook" href="https://facebook.com" />
-                </div>
               </div>
             </div>
 
@@ -449,21 +438,6 @@ function ContactItem({ icon, title, value, href, action, label, link }: { icon: 
         )}
       </div>
     </div>
-  )
-}
-
-function SocialBtn({ icon, label, href }: { icon: any, label: string, href: string }) {
-  const t = useTranslations("Orcamento")
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={t("socialAria", { network: label })}
-      className="w-12 h-12 rounded-full bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:scale-110 hover:shadow-lg transition-all duration-300"
-    >
-      {icon}
-    </a>
   )
 }
 

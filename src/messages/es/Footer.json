@@ -1,10 +1,9 @@
 {
   "tagline": "Transformamos la complejidad en resultados. Tu aliado estratégico en tecnología para empresas que lideran sus mercados.",
-  "socialLinkedin": "Infinity Groups en LinkedIn",
-  "socialInstagram": "Infinity Groups en Instagram",
   "socialWhatsapp": "Hablar con Infinity Groups por WhatsApp",
   "solutionsTitle": "Soluciones",
   "solutions": {
+    "websites": "Diseño de sitios web",
     "custom": "Desarrollo a medida",
     "webMobile": "Aplicaciones web y móviles",
     "automation": "Automatización e IA",
@@ -13,7 +12,7 @@
   "institutionalTitle": "Institucional",
   "institutional": {
     "about": "Sobre Infinity",
-    "cases": "Casos de éxito",
+    "cases": "Portafolio",
     "startProject": "Inicia un proyecto",
     "nfcStore": "Tienda NFC",
     "consultant": "Habla con un consultor"

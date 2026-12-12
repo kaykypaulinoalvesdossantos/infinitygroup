@@ -1,0 +1,13 @@
+{
+  "title": "Recent work",
+  "subtitle": "Some of the websites we have built for small and medium-sized businesses.",
+  "viewAll": "View full portfolio",
+  "types": {
+    "noble-smoke": "Premium tobacconist",
+    "union-du-pain": "Artisan bakery",
+    "grippa-spa": "Spa and wellness",
+    "masa-viva": "Artisan pizzeria",
+    "arte-formatti": "Bespoke joinery and furniture",
+    "terra-nova": "Restaurant"
+  }
+}

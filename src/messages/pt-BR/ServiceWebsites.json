@@ -1,38 +1,69 @@
 {
-  "heroTitle": "Websites que",
-  "heroHighlight": "Geram Resultados",
-  "heroDescription": "Construímos plataformas digitais de alta performance projetadas para posicionar sua marca como autoridade e converter visitantes em clientes.",
-  "requestQuote": "Solicitar Orçamento",
+  "heroTitle": "Sites profissionais para",
+  "heroHighlight": "pequenas empresas",
+  "heroDescription": "Criamos o site da sua empresa, rápido no celular e fácil de achar no Google. Você vê uma prévia grátis antes de decidir.",
+  "requestQuote": "Pedir prévia grátis",
   "seeBenefits": "Ver Benefícios",
   "processImageAlt": "Processo de Desenvolvimento",
+  "howBadge": "Como funciona",
+  "howTitle": "Veja o seu site",
+  "howHighlight": "antes de pagar",
+  "howSteps": {
+    "free": {
+      "title": "Prévia grátis em 24 horas",
+      "text": "Montamos o começo do seu novo site com o seu nome, seus serviços e suas avaliações."
+    },
+    "adjust": {
+      "title": "Você ajusta",
+      "text": "Diga o que mudar. Ajustamos textos, fotos e cores até ficar do seu jeito."
+    },
+    "pay": {
+      "title": "Só paga se gostar",
+      "text": "O pagamento vem depois da entrega. Se não gostar, não paga nada."
+    }
+  },
+  "howFooter": "Sem contrato longo e sem taxa escondida.",
+  "portfolioTitle": "Alguns trabalhos",
+  "portfolioDescription": "Sites que já criamos para negócios como o seu.",
+  "portfolioTypes": {
+    "spa": "Spa",
+    "pizzeria": "Pizzaria",
+    "joinery": "Marcenaria",
+    "restaurant": "Restaurante",
+    "bakery": "Padaria",
+    "landscaping": "Paisagismo"
+  },
+  "viewProject": "Ver projeto",
+  "statTitle": "Feito para celular",
+  "statSubtitle": "Rápido e fácil de usar no telefone",
   "benefitsBadge": "Diferenciais",
   "benefitsTitle": "Por que escolher a",
   "benefitsHighlight": "Infinity?",
   "benefitsDescription": "Não entregamos apenas código. Entregamos uma ferramenta de vendas e posicionamento robusta e escalável.",
   "benefits": {
     "globalPresence": {
-      "title": "Presença Global",
-      "desc": "Seu negócio acessível 24/7 com infraestrutura distribuída globalmente."
+      "title": "Acessível de qualquer lugar",
+      "desc": "Seu site fica na internet para clientes de qualquer lugar."
     },
     "seo": {
-      "title": "SEO Nativo",
-      "desc": "Estrutura otimizada para Google desde a primeira linha de código."
+      "title": "Pronto para o Google",
+      "desc": "Estrutura organizada para o Google entender e mostrar o seu negócio."
     },
     "mobileFirst": {
       "title": "Mobile First",
-      "desc": "Design responsivo que funciona perfeitamente em qualquer dispositivo."
+      "desc": "Layout pensado para o celular, com botões fáceis de tocar."
     },
     "security": {
-      "title": "Segurança Máxima",
-      "desc": "Proteção contra ataques, SSL avançado e boas práticas de segurança."
+      "title": "SSL incluído",
+      "desc": "Conexão segura (HTTPS) incluída no seu site."
     },
     "uxui": {
-      "title": "UX/UI Premium",
-      "desc": "Interfaces intuitivas desenhadas para guiar o usuário até a conversão."
+      "title": "Design fácil de usar",
+      "desc": "Páginas claras, com o botão de contato fácil de encontrar."
     },
     "performance": {
-      "title": "Performance Extrema",
-      "desc": "Carregamento instantâneo com Next.js, React e tecnologias modernas."
+      "title": "Carregamento rápido",
+      "desc": "Construído com Next.js para abrir rápido, inclusive em conexões de celular."
     }
   },
   "processBadge": "Processo",
@@ -58,8 +89,8 @@
     }
   },
   "performanceTitle": "Código de Alta Performance",
-  "ctaTitle": "Pronto para",
-  "ctaHighlight": "Evoluir Digitalmente?",
-  "ctaDescription": "Não deixe sua empresa no passado. Tenha um website que reflete a qualidade do seu negócio.",
-  "startProject": "Iniciar Projeto Agora"
+  "ctaTitle": "Quer ver como ficaria",
+  "ctaHighlight": "o seu site?",
+  "ctaDescription": "Peça sua prévia grátis. Em até 24 horas você recebe o link.",
+  "startProject": "Pedir prévia grátis"
 }

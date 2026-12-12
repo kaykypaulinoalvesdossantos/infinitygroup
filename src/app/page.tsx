@@ -3,6 +3,7 @@
 import HeroSection from "@/components/home/hero-section"
 import AboutSummary from "@/components/home/about-summary"
 import SolutionsShowcase from "@/components/home/solutions-showcase"
+import RecentWorkSection from "@/components/home/recent-work-section"
 import DifferentialsSection from "@/components/home/differentials-section"
 import ProcessSection from "@/components/home/process-section"
 import TestimonialsSection from "@/components/home/testimonials-section"
@@ -14,6 +15,7 @@ export default function Home() {
       <HeroSection />
       <AboutSummary />
       <SolutionsShowcase />
+      <RecentWorkSection />
       <DifferentialsSection />
       <ProcessSection />
       <CTASection />

@@ -3,7 +3,7 @@
 
 import Link from "next/link"
 import Image from "next/image"
-import { Linkedin, Instagram, MessageCircle } from "lucide-react"
+import { MessageCircle } from "lucide-react"
 import { useTranslations } from "next-intl"
 
 export default function Footer() {
@@ -44,24 +44,6 @@ export default function Footer() {
             {/* Social Icons */}
             <div className="flex gap-4 pt-2">
               <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={t("socialLinkedin")}
-                className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-foreground hover:bg-primary-hover hover:text-primary-foreground md:hover:scale-110 transition-all duration-300"
-              >
-                <Linkedin size={18} />
-              </a>
-              <a
-                href="https://instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={t("socialInstagram")}
-                className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-foreground hover:bg-primary-hover hover:text-primary-foreground md:hover:scale-110 transition-all duration-300"
-              >
-                <Instagram size={18} />
-              </a>
-              <a
                 href="https://wa.me/5511945332464"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -77,6 +59,11 @@ export default function Footer() {
           <div>
             <h3 className="font-bold text-foreground mb-6 uppercase tracking-wider text-xs">{t("solutionsTitle")}</h3>
             <ul className="space-y-4 text-sm">
+              <li>
+                <Link href="/servicos/websites" className="hover:text-link transition-colors duration-200">
+                  {t("solutions.websites")}
+                </Link>
+              </li>
               <li>
                 <Link href="/servicos/aplicativos-computador" className="hover:text-link transition-colors duration-200">
                   {t("solutions.custom")}

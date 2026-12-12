@@ -3,16 +3,11 @@
 import { useParams, notFound } from "next/navigation"
 import Link from "next/link"
 import { motion } from "framer-motion"
-import { CheckCircle, Rocket, ArrowRight, Cpu } from "lucide-react"
+import { CheckCircle, ArrowRight, Cpu } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from "@/components/ui/optimized-image"
 import { useTranslations } from "next-intl"
 import { getProject } from "./projects-data"
-
-const CATEGORY_LABELS: Record<string, string> = {
-  website: "Website",
-  ecommerce: "E-commerce",
-}
 
 export default function ProjectDetailPage() {
   const { id } = useParams<{ id: string }>()
@@ -23,8 +18,9 @@ export default function ProjectDetailPage() {
     notFound()
   }
 
-  const categoryLabel = CATEGORY_LABELS[project.category] ?? t(`items.${project.id}.category`)
+  const categoryLabel = t(`categories.${project.category}`)
   const translatedFeatures: string[] = t.raw(`items.${project.id}.features`)
+  const tagLabels = t.raw("tags") as Record<string, string>
 
   return (
     <main className="flex flex-col w-full bg-card text-foreground selection:bg-primary/20">
@@ -142,6 +138,7 @@ export default function ProjectDetailPage() {
                   {t(`items.${project.id}.solution`)}
                 </p>
 
+                <h4 className="text-sm font-bold uppercase tracking-wider text-foreground-subtle mb-4">{t("builtTitle")}</h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {project.features.map((feat, i) => (
                     <div key={i} className="flex items-center gap-3 p-4 rounded-xl bg-muted border border-border">
@@ -152,20 +149,6 @@ export default function ProjectDetailPage() {
                 </div>
               </div>
 
-              {/* Results */}
-              <div className="bg-foreground text-background p-6 md:p-10 rounded-3xl relative overflow-hidden">
-                <div className="relative z-10">
-                  <h3 className="text-xl font-bold mb-8 flex items-center gap-2">
-                    <Rocket className="text-background" /> {t("impactTitle")}
-                  </h3>
-                  <p className="text-3xl md:text-5xl font-bold leading-tight text-background break-words">
-                    {t(`items.${project.id}.results`)}
-                  </p>
-                </div>
-                <div className="absolute right-0 bottom-0 opacity-10 translate-x-1/4 translate-y-1/4">
-                  <Rocket size={200} />
-                </div>
-              </div>
 
             </div>
 
@@ -180,7 +163,7 @@ export default function ProjectDetailPage() {
                 <div className="flex flex-wrap gap-2">
                   {project.technologies.map(tech => (
                     <span key={tech} className="px-3 py-1.5 bg-card border border-input rounded-lg text-sm font-medium text-muted-foreground">
-                      {tech}
+                      {tagLabels[tech] ?? tech}
                     </span>
                   ))}
                 </div>

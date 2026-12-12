@@ -1,10 +1,15 @@
 "use client"
 
 import { motion } from "framer-motion"
+import Image from "next/image"
 import Link from "next/link"
 import {
   ArrowRight,
+  CheckCircle2,
   Globe,
+  MessageSquare,
+  Sparkles,
+  ThumbsUp,
   Zap,
   Search,
   Smartphone,
@@ -27,6 +32,21 @@ export default function WebsitesPage() {
   ]
 
   const steps = [
+    { step: "01", icon: <Sparkles className="w-6 h-6" />, title: t("howSteps.free.title"), text: t("howSteps.free.text") },
+    { step: "02", icon: <MessageSquare className="w-6 h-6" />, title: t("howSteps.adjust.title"), text: t("howSteps.adjust.text") },
+    { step: "03", icon: <ThumbsUp className="w-6 h-6" />, title: t("howSteps.pay.title"), text: t("howSteps.pay.text") },
+  ]
+
+  const portfolio = [
+    { id: "grippa-spa", name: "Grippa Spa", type: t("portfolioTypes.spa") },
+    { id: "masa-viva", name: "Masa Viva", type: t("portfolioTypes.pizzeria") },
+    { id: "arte-formatti", name: "Arte Formatti", type: t("portfolioTypes.joinery") },
+    { id: "terra-nova", name: "Terra Nova", type: t("portfolioTypes.restaurant") },
+    { id: "union-du-pain", name: "Union Du Pain", type: t("portfolioTypes.bakery") },
+    { id: "hera-verde", name: "Hera Verde", type: t("portfolioTypes.landscaping") },
+  ]
+
+  const methodologySteps = [
     { step: "01", title: t("steps.briefing.title"), text: t("steps.briefing.text") },
     { step: "02", title: t("steps.design.title"), text: t("steps.design.text") },
     { step: "03", title: t("steps.development.title"), text: t("steps.development.text") },
@@ -94,6 +114,86 @@ export default function WebsitesPage() {
         <div className="absolute -bottom-1 left-0 right-0 h-1 bg-background z-30" />
       </section>
 
+      {/* HOW IT WORKS SECTION */}
+      <section className="w-full py-24 bg-background">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
+              {t("howBadge")}
+            </span>
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground">
+              {t("howTitle")} <span className="text-primary">{t("howHighlight")}</span>
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {steps.map((item) => (
+              <div
+                key={item.step}
+                className="bg-card p-8 rounded-2xl border border-border shadow-sm group"
+              >
+                <div className="flex items-center justify-between mb-6">
+                  <div className="bg-primary/10 text-link w-14 h-14 rounded-xl flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-all">
+                    {item.icon}
+                  </div>
+                  <span className="font-bold text-muted-foreground text-lg">{item.step}</span>
+                </div>
+                <h3 className="font-bold text-xl text-foreground mb-3">{item.title}</h3>
+                <p className="text-muted-foreground leading-relaxed">{item.text}</p>
+              </div>
+            ))}
+          </div>
+
+          <p className="flex items-center justify-center gap-2 text-center text-muted-foreground mt-10">
+            <CheckCircle2 className="w-5 h-5 text-green-500 shrink-0" />
+            {t("howFooter")}
+          </p>
+        </div>
+      </section>
+
+      {/* PORTFOLIO SECTION */}
+      <section className="w-full py-24 bg-card">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
+              {t("portfolioTitle")}
+            </h2>
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+              {t("portfolioDescription")}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {portfolio.map((project) => (
+              <Link
+                key={project.id}
+                href={`/portfolio/${project.id}`}
+                className="group bg-background rounded-2xl border border-border overflow-hidden shadow-sm hover:shadow-xl hover:border-primary/20 transition-[border-color,box-shadow] duration-300"
+              >
+                <div className="relative aspect-[4/3] overflow-hidden bg-muted">
+                  <Image
+                    src={`/images/portfolio/${project.id}/Projeto01.png`}
+                    alt={project.name}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="p-6">
+                  <span className="inline-block px-3 py-1 rounded-full bg-primary/10 text-link font-bold text-xs uppercase tracking-wider mb-3">
+                    {project.type}
+                  </span>
+                  <h3 className="font-bold text-xl text-foreground">{project.name}</h3>
+                  <span className="inline-flex items-center gap-1 text-link font-medium mt-2">
+                    {t("viewProject")} <ArrowRight className="w-4 h-4" />
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* BENEFITS SECTION */}
       <section id="beneficios" className="w-full py-24 bg-background scroll-mt-24 lg:scroll-mt-28">
         <div className="container mx-auto px-4">
@@ -148,7 +248,7 @@ export default function WebsitesPage() {
               </p>
 
               <div className="space-y-6">
-                {steps.map((item, index) => (
+                {methodologySteps.map((item, index) => (
                   <div key={index} className="flex gap-5 items-start group">
                     <div className="w-12 h-12 rounded-xl bg-primary/10 text-link font-bold text-lg flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-primary-foreground transition-all">
                       {item.step}
@@ -179,11 +279,11 @@ export default function WebsitesPage() {
                   className="absolute top-4 right-4 bg-card p-4 rounded-xl shadow-xl border border-border flex items-center gap-3"
                 >
                   <div className="bg-green-500/10 p-2 rounded-lg text-green-500">
-                    <Zap className="w-6 h-6" />
+                    <Smartphone className="w-6 h-6" />
                   </div>
                   <div>
-                    <div className="font-bold text-foreground">100/100</div>
-                    <div className="text-muted-foreground text-xs">Core Web Vitals</div>
+                    <div className="font-bold text-foreground">{t("statTitle")}</div>
+                    <div className="text-muted-foreground text-xs">{t("statSubtitle")}</div>
                   </div>
                 </motion.div>
               </div>

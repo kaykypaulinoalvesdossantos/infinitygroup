@@ -1,38 +1,69 @@
 {
-  "heroTitle": "Sitios web que",
-  "heroHighlight": "Generan Resultados",
-  "heroDescription": "Construimos plataformas digitales de alto rendimiento diseñadas para posicionar su marca como una autoridad y convertir visitantes en clientes.",
-  "requestQuote": "Solicitar presupuesto",
+  "heroTitle": "Sitios web profesionales para",
+  "heroHighlight": "pequeñas empresas",
+  "heroDescription": "Creamos el sitio web de su empresa, rápido en el móvil y fácil de encontrar en Google. Usted ve una vista previa gratis antes de decidir.",
+  "requestQuote": "Pedir vista previa gratis",
   "seeBenefits": "Ver beneficios",
   "processImageAlt": "Proceso de desarrollo",
+  "howBadge": "Cómo funciona",
+  "howTitle": "Vea su sitio",
+  "howHighlight": "antes de pagar",
+  "howSteps": {
+    "free": {
+      "title": "Vista previa gratis en 24 horas",
+      "text": "Armamos el inicio de su nuevo sitio con el nombre de su negocio, sus servicios y sus reseñas."
+    },
+    "adjust": {
+      "title": "Usted ajusta",
+      "text": "Díganos qué cambiar. Ajustamos textos, fotos y colores hasta que quede a su gusto."
+    },
+    "pay": {
+      "title": "Pague solo si le gusta",
+      "text": "El pago llega después de la entrega. Si no le gusta, no paga nada."
+    }
+  },
+  "howFooter": "Sin contrato largo y sin cargos ocultos.",
+  "portfolioTitle": "Algunos trabajos",
+  "portfolioDescription": "Sitios web que ya creamos para negocios como el suyo.",
+  "portfolioTypes": {
+    "spa": "Spa",
+    "pizzeria": "Pizzería",
+    "joinery": "Carpintería",
+    "restaurant": "Restaurante",
+    "bakery": "Panadería",
+    "landscaping": "Paisajismo"
+  },
+  "viewProject": "Ver proyecto",
+  "statTitle": "Pensado para el móvil",
+  "statSubtitle": "Rápido y fácil de usar en el teléfono",
   "benefitsBadge": "Diferenciales",
   "benefitsTitle": "¿Por qué elegir a ",
   "benefitsHighlight": "Infinity?",
   "benefitsDescription": "No entregamos solo código. Entregamos una herramienta sólida y escalable de ventas y posicionamiento.",
   "benefits": {
     "globalPresence": {
-      "title": "Presencia global",
-      "desc": "Su negocio accesible 24/7 con infraestructura distribuida globalmente."
+      "title": "Accesible desde cualquier lugar",
+      "desc": "Su sitio queda en internet para clientes de cualquier lugar."
     },
     "seo": {
-      "title": "SEO nativo",
-      "desc": "Estructura optimizada para Google desde la primera línea de código."
+      "title": "Listo para Google",
+      "desc": "Una estructura clara para que Google entienda y muestre su negocio."
     },
     "mobileFirst": {
       "title": "Mobile First",
-      "desc": "Diseño responsivo que funciona a la perfección en cualquier dispositivo."
+      "desc": "Diseño pensado para la pantalla del móvil, con botones fáciles de tocar."
     },
     "security": {
-      "title": "Seguridad máxima",
-      "desc": "Protección contra ataques, SSL avanzado y buenas prácticas de seguridad."
+      "title": "SSL incluido",
+      "desc": "Conexión segura (HTTPS) incluida en su sitio web."
     },
     "uxui": {
-      "title": "UX/UI premium",
-      "desc": "Interfaces intuitivas diseñadas para guiar al usuario hasta la conversión."
+      "title": "Diseño fácil de usar",
+      "desc": "Páginas claras, con el botón de contacto fácil de encontrar."
     },
     "performance": {
-      "title": "Rendimiento extremo",
-      "desc": "Carga instantánea con Next.js, React y tecnologías modernas."
+      "title": "Carga rápida",
+      "desc": "Construido con Next.js para cargar rápido, incluso con conexiones móviles."
     }
   },
   "processBadge": "Proceso",
@@ -58,8 +89,8 @@
     }
   },
   "performanceTitle": "Código de alto rendimiento",
-  "ctaTitle": "¿Listo para ",
-  "ctaHighlight": "evolucionar digitalmente?",
-  "ctaDescription": "No deje que su empresa se quede atrás. Tenga un sitio web que refleje la calidad de su negocio.",
-  "startProject": "Iniciar proyecto ahora"
+  "ctaTitle": "¿Quiere ver cómo quedaría",
+  "ctaHighlight": "su sitio?",
+  "ctaDescription": "Pida su vista previa gratis. En hasta 24 horas recibe el enlace.",
+  "startProject": "Pedir vista previa gratis"
 }

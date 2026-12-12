@@ -20,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const ogDescription = t("ogDescription")
 
   return {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://infinitygroup.tech"),
+    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.infinitygroups.com.br"),
     title: {
       default: siteTitle,
       template: "%s | Infinity Groups",
@@ -81,7 +81,7 @@ export default async function RootLayout({
 }>) {
   const locale = await getLocale()
   const messages = await getMessages()
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://infinitygroup.tech"
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.infinitygroups.com.br"
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",

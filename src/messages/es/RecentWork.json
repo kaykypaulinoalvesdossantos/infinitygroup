@@ -1,0 +1,13 @@
+{
+  "title": "Proyectos recientes",
+  "subtitle": "Algunos de los sitios web que creamos para pequeñas y medianas empresas.",
+  "viewAll": "Ver portafolio completo",
+  "types": {
+    "noble-smoke": "Tabaquería de alto nivel",
+    "union-du-pain": "Panadería artesanal",
+    "grippa-spa": "Spa y bienestar",
+    "masa-viva": "Pizzería artesanal",
+    "arte-formatti": "Carpintería y mobiliario a medida",
+    "terra-nova": "Restaurante"
+  }
+}

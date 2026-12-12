@@ -4,7 +4,7 @@ import { useState } from "react"
 import Link from "next/link"
 import { useTranslations } from "next-intl"
 import { motion, AnimatePresence } from "framer-motion"
-import { ArrowRight, Filter, Layers, Smartphone, Monitor, ShoppingCart, CheckCircle2 } from "lucide-react"
+import { ArrowRight, Filter, Layers, Smartphone, Monitor, ShoppingCart } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from '@/components/ui/optimized-image'
 
@@ -35,7 +35,6 @@ const portfolioItems = [
         "Verificação de Idade",
         "Design Premium"
     ],
-    "results": "+120% em Vendas Mensais",
     "url": "https://noblesmoke.vercel.app/"
 },
   {
@@ -63,7 +62,6 @@ const portfolioItems = [
         "Seção de Encomendas",
         "Design Fotográfico"
     ],
-    "results": "+200% nas Encomendas Online",
     "url": "https://uniondupain.vercel.app/"
 },
   {
@@ -91,7 +89,6 @@ const portfolioItems = [
         "Integração WhatsApp",
         "Landing Page Otimizada"
     ],
-    "results": "Redução no tempo de atendimento",
     "url": "https://terapiadobolo-seven.vercel.app/"
 },
   {
@@ -119,7 +116,6 @@ const portfolioItems = [
         "Design Corporativo",
         "Captação de Leads"
     ],
-    "results": "+50% Geração de Leads Qualificados",
     "url": "https://agdsite.vercel.app/"
 },
   {
@@ -147,7 +143,6 @@ const portfolioItems = [
         "Testemunhos",
         "Agendamento Online"
     ],
-    "results": "+80% Fechamento de Orçamentos",
     "url": "https://arte-formatti.vercel.app/"
 },
   {
@@ -175,7 +170,6 @@ const portfolioItems = [
         "Menu de Serviços",
         "Agendamento Facilitado"
     ],
-    "results": "+150% em Agendamentos pelo site",
     "url": "https://grippaspa.vercel.app/"
 },
   {
@@ -203,7 +197,6 @@ const portfolioItems = [
         "Cardápio Artesanal",
         "Mapa de Localização"
     ],
-    "results": "Aumento no fluxo de pedidos diretos",
     "url": "https://masaviva.vercel.app/"
 },
   {
@@ -211,10 +204,10 @@ const portfolioItems = [
     "title": "Jaco Academia",
     "category": "website",
     "client": "Jaco Academia",
-    "description": "Estrutura completa para você alcançar seus objetivos",
-    "fullDescription": "Site para uma academia de ginástica, apresentando os planos, as modalidades oferecidas (musculação, aulas coletivas) e a estrutura do local.",
-    "challenge": "Apresentar a infraestrutura da academia e os planos de forma clara, incentivando novas matrículas e a marcação de aulas experimentais.",
-    "solution": "Página dinâmica com informações sobre os professores, grade de horários, fotos do maquinário e um processo simples de pré-matrícula online.",
+    "description": "Academia de artes marciais com quatro modalidades",
+    "fullDescription": "Site do Jaco Fight Club, academia de artes marciais com quatro modalidades. Apresenta as aulas, os horários, a estrutura e o caminho para marcar uma aula experimental.",
+    "challenge": "Apresentar as modalidades e os horários de forma clara, para que quem nunca treinou artes marciais entenda por onde começar e marque uma aula experimental.",
+    "solution": "Site com a descrição de cada modalidade, grade de horários, galeria da academia e um caminho simples para marcar a aula experimental.",
     "image": "/images/portfolio/jaco-academia/Projeto01.png",
     "gallery": [
         "/images/portfolio/jaco-academia/Projeto01.png",
@@ -227,11 +220,10 @@ const portfolioItems = [
         "Tailwind CSS"
     ],
     "features": [
-        "Planos Dinâmicos",
-        "Grade de Horários",
-        "Pré-matrícula"
+        "Modalidades e horários",
+        "Aula experimental",
+        "Galeria da academia"
     ],
-    "results": "+20% em Novas Matrículas",
     "url": "https://jacoacademia.vercel.app/"
 },
   {
@@ -259,7 +251,6 @@ const portfolioItems = [
         "Foco em Acabamento",
         "Contato Facilitado"
     ],
-    "results": "Crescimento contínuo na captação B2C",
     "url": "https://marcenaria-e-e.vercel.app/"
 },
   
@@ -288,7 +279,6 @@ const portfolioItems = [
         "Carrinho Intuitivo",
         "Otimização de Conversão"
     ],
-    "results": "+150% em Vendas Online",
     "url": "https://mx-performance-nutrition.vercel.app/"
 },
   {
@@ -316,7 +306,6 @@ const portfolioItems = [
         "Design Limpo",
         "Geração de Leads"
     ],
-    "results": "+200% Pedidos de Orçamento",
     "url": "https://heraverde.vercel.app/"
 },
   {
@@ -344,7 +333,6 @@ const portfolioItems = [
         "Sistema de Reservas",
         "Galeria de Fotos"
     ],
-    "results": "+80% em Reservas Antecipadas",
     "url": "https://terranovarestaurante-ptt5.vercel.app/"
 },
   {
@@ -372,7 +360,6 @@ const portfolioItems = [
         "Menu Digital",
         "Otimização SEO Local"
     ],
-    "results": "Destaque nas buscas locais",
     "url": "https://cafeporquesoucult.vercel.app/"
 },
   {
@@ -400,7 +387,6 @@ const portfolioItems = [
         "Menu To-go",
         "Localizador"
     ],
-    "results": "+60% de acessos mobile",
     "url": "https://thecoffeess.vercel.app/"
 },
   {
@@ -428,7 +414,6 @@ const portfolioItems = [
         "Categorização",
         "Checkout Otimizado"
     ],
-    "results": "+300% de Crescimento Mensal",
     "url": "https://caodella.vercel.app/"
 },
   {
@@ -456,7 +441,6 @@ const portfolioItems = [
         "Design Aconchegante",
         "Menu Digital"
     ],
-    "results": "Forte Engajamento da Comunidade",
     "url": "https://setimentalcafe.vercel.app/"
 },
   {
@@ -484,7 +468,6 @@ const portfolioItems = [
         "Integração WhatsApp",
         "Formulário de Encomendas"
     ],
-    "results": "-50% no tempo de atendimento",
     "url": "https://saintgermansite.vercel.app/"
 },
   
@@ -496,29 +479,27 @@ const portfolioItems = [
     fullDescription: "Reestruturação digital completa focada em SEO e conversão de leads B2B para o setor de telecomunicações.",
     image: "/images/portfolio/Acctelecom/Projeto01.png",
     technologies: ["Next.js", "Analytics", "CRM Integration"],
-    results: "+200% em Leads Qualificados",
     clientLogo: "/images/logos/acc-logo.png"
   },
   {
     id: "super-telecom",
     title: "Super Telecom",
-    category: "website",
+    category: "platform",
     description: "Portal de Vendas e Atendimento",
     fullDescription: "Plataforma centralizada para gestão de planos, autoatendimento e vendas digitais de fibra óptica.",
     image: "/images/portfolio/Supertelecom/Projeto01.png",
     technologies: ["React Ecosystem", "UX/UI Design", "API Rest"],
-    results: "Redução de 40% no CAC",
     clientLogo: "/images/logos/super-logo.png"
   },
   {
     id: "emilie-banko",
     title: "Emilie Banko",
-    category: "ecommerce",
-    description: "E-commerce de Luxo",
-    fullDescription: "Experiência de compra premium com integração de estoque em tempo real e checkout transparente.",
+    category: "website",
+    description: "Casa de temporada e espaço para eventos",
+    fullDescription: "Site do Espaço Emilie Banko, uma casa para temporada e eventos (casamentos, aniversários e festas). O site mostra a casa e cada ambiente com fotos, reúne depoimentos de hóspedes e recebe pedidos de reserva para eventos.",
     image: "/images/portfolio/EmilieBanko/Projeto01.png",
-    technologies: ["Vtex IO", "Payment Gateway", "ERP Sync"],
-    results: "+300% Faturamento Online",
+    technologies: ["Next.js", "React", "Tailwind CSS"],
+    features: ["Galeria dos ambientes", "Pedidos de reserva para eventos", "Depoimentos de hóspedes"],
     clientLogo: "/images/logos/emilie-logo.png"
   },
   {
@@ -529,35 +510,34 @@ const portfolioItems = [
     fullDescription: "Portal institucional para consolidação de marca e apresentação de portfólio de serviços enterprise.",
     image: "/images/portfolio/GrupoAtk/image.png",
     technologies: ["Institucional", "SEO Técnico", "Lead Gen"],
-    results: "Autoridade de Marca Consolidada",
     clientLogo: undefined
   },
   {
     id: "jh-telecom",
     title: "JH Telecom",
-    category: "website",
+    category: "platform",
     description: "Motor de Vendas B2B",
     fullDescription: "Landing pages de alta conversão integradas ao funil de vendas da equipe comercial.",
     image: "/images/portfolio/Jhtelecom/Projeto01.png",
     technologies: ["Growth Hacking", "CRO", "Next.js"],
-    results: "+150% Pipeline de Vendas",
     clientLogo: undefined
   },
   {
     id: "bko-consultoria",
     title: "BKO Consultoria",
-    category: "website",
+    category: "platform",
     description: "Plataforma Multi-Marcas",
     fullDescription: "Sistema unificado para consultores gerenciarem ofertas de múltiplas operadoras em uma interface única.",
     image: "/images/portfolio/bko/screenshot-1766293973588.png",
     technologies: ["SaaS", "Dashboard", "Auth System"],
-    results: "Centralização Operacional",
     clientLogo: undefined
   },
 ]
 
 export default function PortfolioPage() {
   const t = useTranslations("Portfolio")
+  const tc = useTranslations("PortfolioCase")
+  const tagLabels = tc.raw("tags") as Record<string, string>
   const [filter, setFilter] = useState("all")
 
   const filteredItems = filter === "all" ? portfolioItems : portfolioItems.filter((item) => item.category === filter)
@@ -566,6 +546,7 @@ export default function PortfolioPage() {
     { id: 'all', label: t("filters.all"), icon: Layers },
     { id: 'website', label: t("filters.website"), icon: Monitor },
     { id: 'ecommerce', label: t("filters.ecommerce"), icon: ShoppingCart },
+    { id: 'platform', label: t("filters.platform"), icon: Layers },
     { id: 'mobile', label: t("filters.mobile"), icon: Smartphone },
   ].filter((cat) => cat.id === "all" || portfolioItems.some((item) => item.category === cat.id))
 
@@ -584,7 +565,7 @@ export default function PortfolioPage() {
             sizes="100vw"
             className="absolute inset-0"
           />
-          <div className="absolute inset-0 bg-black/70 md:bg-transparent md:bg-gradient-to-r md:from-black/80 md:via-black/60 md:to-black/40" />
+          <div className="absolute inset-0 bg-black/65" />
         </div>
 
         <div className="container mx-auto px-4 relative z-10 text-center pt-28 lg:pt-32 pb-24 md:pb-28">
@@ -597,7 +578,7 @@ export default function PortfolioPage() {
             <h1 className="font-bold text-5xl lg:text-7xl text-white mb-6 leading-tight drop-shadow-lg">
               {t("heroTitle")} <span className="text-primary">{t("heroHighlight")}</span>
             </h1>
-            <p className="text-xl text-foreground-subtle font-medium mb-10 leading-relaxed drop-shadow-md max-w-2xl mx-auto">
+            <p className="text-xl text-white/90 font-medium mb-10 leading-relaxed drop-shadow-md max-w-2xl mx-auto">
               {t("heroText")}</p>
           </motion.div>
         </div>
@@ -682,8 +663,8 @@ export default function PortfolioPage() {
 
                     {/* Floating Badge */}
                     <div className="absolute top-4 right-4">
-                      <span className="bg-card/90 backdrop-blur text-primary text-xs font-bold px-3 py-1.5 rounded-full shadow-sm flex items-center gap-1">
-                        <CheckCircle2 size={12} aria-hidden="true" /> {t("successBadge")}
+                      <span className="bg-card/90 backdrop-blur text-primary text-xs font-bold px-3 py-1.5 rounded-full shadow-sm">
+                        {tc(`categories.${project.category}`)}
                       </span>
                     </div>
                   </div>
@@ -706,15 +687,21 @@ export default function PortfolioPage() {
                       <div className="flex flex-wrap gap-2 mb-6">
                         {project.technologies.slice(0, 3).map(tech => (
                           <span key={tech} className="bg-background text-muted-foreground text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-md border border-border">
-                            {tech}
+                            {tagLabels[tech] ?? tech}
                           </span>
                         ))}
                       </div>
 
                       <div className="pt-6 border-t border-border flex items-center justify-between">
-                        <div>
-                          <span className="text-[10px] text-primary font-bold uppercase tracking-widest block mb-1">{t("impact")}</span>
-                          <span className="text-foreground font-bold text-sm">{t(`items.${project.id}.results`)}</span>
+                        <div className="min-w-0 pr-4">
+                          <span className="text-[10px] text-primary font-bold uppercase tracking-widest block mb-2">{t("deliveredTitle")}</span>
+                          <ul className="flex flex-wrap gap-1.5">
+                            {(tc.raw(`items.${project.id}.features`) as string[]).slice(0, 3).map((feat) => (
+                              <li key={feat} className="text-xs font-medium text-foreground bg-muted border border-border rounded-md px-2 py-1">
+                                {feat}
+                              </li>
+                            ))}
+                          </ul>
                         </div>
                         <Link
                           href={`/portfolio/${project.id}`}

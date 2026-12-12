@@ -1,38 +1,69 @@
 {
-  "heroTitle": "Websites That",
-  "heroHighlight": "Deliver Results",
-  "heroDescription": "We build high-performance digital platforms designed to position your brand as an authority and turn visitors into customers.",
-  "requestQuote": "Request a Quote",
+  "heroTitle": "Professional websites for",
+  "heroHighlight": "small businesses",
+  "heroDescription": "We build your business website, fast on mobile and easy to find on Google. You see a free preview before you decide.",
+  "requestQuote": "Get a free preview",
   "seeBenefits": "See Benefits",
   "processImageAlt": "Website development process",
+  "howBadge": "How it works",
+  "howTitle": "See your site",
+  "howHighlight": "before you pay",
+  "howSteps": {
+    "free": {
+      "title": "Free preview within 24 hours",
+      "text": "We build the start of your new site with your business name, your services and your reviews."
+    },
+    "adjust": {
+      "title": "You have your say",
+      "text": "Tell us what to change. We adjust text, photos and colours until it feels right for you."
+    },
+    "pay": {
+      "title": "Pay only if you like it",
+      "text": "Payment comes after delivery. If you don't like it, you pay nothing."
+    }
+  },
+  "howFooter": "No long contract and no hidden fees.",
+  "portfolioTitle": "Some of our work",
+  "portfolioDescription": "Websites we have already built for businesses like yours.",
+  "portfolioTypes": {
+    "spa": "Spa",
+    "pizzeria": "Pizzeria",
+    "joinery": "Joinery",
+    "restaurant": "Restaurant",
+    "bakery": "Bakery",
+    "landscaping": "Landscaping"
+  },
+  "viewProject": "View project",
+  "statTitle": "Built for mobile",
+  "statSubtitle": "Fast and easy to use on the phone",
   "benefitsBadge": "Our Edge",
   "benefitsTitle": "Why Choose",
   "benefitsHighlight": "Infinity?",
   "benefitsDescription": "We do not just deliver code. We deliver a robust, scalable tool for sales and positioning.",
   "benefits": {
     "globalPresence": {
-      "title": "Global Presence",
-      "desc": "Your business reachable 24/7 on globally distributed infrastructure."
+      "title": "Reachable anywhere",
+      "desc": "Your website is online for customers wherever they are."
     },
     "seo": {
-      "title": "Built-in SEO",
-      "desc": "Structure optimised for Google from the very first line of code."
+      "title": "Ready for Google",
+      "desc": "A clear structure that helps Google understand and show your business."
     },
     "mobileFirst": {
       "title": "Mobile First",
-      "desc": "Responsive design that works flawlessly on any device."
+      "desc": "Layout designed for phone screens, with buttons that are easy to tap."
     },
     "security": {
-      "title": "Maximum Security",
-      "desc": "Protection against attacks, advanced SSL and security best practice."
+      "title": "SSL included",
+      "desc": "A secure HTTPS connection is included with your website."
     },
     "uxui": {
-      "title": "Premium UX/UI",
-      "desc": "Intuitive interfaces designed to guide users all the way to conversion."
+      "title": "Easy-to-use design",
+      "desc": "Clear pages with the contact button easy to find."
     },
     "performance": {
-      "title": "Exceptional Performance",
-      "desc": "Near-instant loading with Next.js, React and modern technologies."
+      "title": "Fast loading",
+      "desc": "Built with Next.js to load quickly, including on mobile connections."
     }
   },
   "processBadge": "Process",
@@ -58,8 +89,8 @@
     }
   },
   "performanceTitle": "High-Performance Code",
-  "ctaTitle": "Ready to ",
-  "ctaHighlight": "Evolve Digitally?",
-  "ctaDescription": "Do not let your business fall behind. Have a website that reflects the quality of your business.",
-  "startProject": "Start Your Project Now"
+  "ctaTitle": "Want to see how",
+  "ctaHighlight": "your site would look?",
+  "ctaDescription": "Request your free preview. Within 24 hours you get the link.",
+  "startProject": "Get a free preview"
 }

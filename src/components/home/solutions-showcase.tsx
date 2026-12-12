@@ -107,7 +107,7 @@ export default function SolutionsShowcase() {
                                     </li>
                                 ))}
                             </ul>
-                            <Link href="/servicos/aplicativos-computador" className="w-full btn-premium justify-center text-center py-4 text-base group/btn">
+                            <Link href="/servicos/websites" className="w-full btn-premium justify-center text-center py-4 text-base group/btn">
                                 <span>{t("software.cta")}</span>
                                 <ArrowRight className="h-5 w-5 md:group-hover/btn:translate-x-1 transition-transform" />
                             </Link>

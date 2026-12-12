@@ -7,14 +7,12 @@
   "galleryAlt": "{title} - image {number}",
   "challengeTitle": "The Challenge",
   "solutionTitle": "The Solution",
-  "impactTitle": "Results Delivered",
   "techTitle": "Technologies",
-  "ctaTitle": "Like this project?",
-  "ctaButton": "I want a project like this",
+  "ctaTitle": "Want a site like this for your business?",
+  "ctaButton": "Get my free preview",
   "items": {
     "noble-smoke": {
       "fullDescription": "Online store for a high-end tobacconist. The site showcases catalogues for cigars, hookahs, flavours and accessories, with a look built around luxury and exclusivity.",
-      "results": "+120% in monthly sales",
       "challenge": "Present a diverse tobacco catalogue elegantly, respecting regulations and attracting an audience focused on premium products.",
       "solution": "A website with a sophisticated design (dark mode), smart product categorisation and age verification, ensuring a smooth journey.",
       "features": [
@@ -25,7 +23,6 @@
     },
     "union-du-pain": {
       "fullDescription": "Corporate website and digital catalogue for an artisan French bakery. The site highlights naturally leavened breads, viennoiserie and traditional baking methods.",
-      "results": "+200% in online orders",
       "challenge": "Convey the tradition and artisan quality of French products in the digital space, encouraging visits to the shop and orders.",
       "solution": "We built a site focused on visuals (high-quality product photography), with an online ordering section and a clear, inviting digital menu.",
       "features": [
@@ -36,7 +33,6 @@
     },
     "terapia-do-bolo": {
       "fullDescription": "An online showcase for homemade and artisan cakes. The focus is on simplicity, flavour and the fond memories a good cake with coffee can bring.",
-      "results": "Reduced customer service time",
       "challenge": "Make online cake orders easier for everyday treats and events, organising the catalogue by available flavours and sizes.",
       "solution": "A conversion-focused landing page with a direct visual catalogue and an order button integrated with WhatsApp to speed up service.",
       "features": [
@@ -47,7 +43,6 @@
     },
     "agd": {
       "fullDescription": "Corporate website presenting the services and expertise of AGD. The focus is on credibility, service portfolio and attracting B2B clients.",
-      "results": "+50% in qualified lead generation",
       "challenge": "Position the brand as a trustworthy strategic business partner, clear about the solutions it offers and focused on attracting qualified leads.",
       "solution": "A modern, responsive corporate design focused on explaining services, showcasing results and clients, and optimised contact forms.",
       "features": [
@@ -58,7 +53,6 @@
     },
     "arte-formatti": {
       "fullDescription": "Portfolio and corporate website for a joinery workshop and bespoke furniture company. The site highlights finish quality, completed projects and the range of styles.",
-      "results": "+80% of quotes converted into projects",
       "challenge": "Display the project portfolio in a way that showcases the design and quality of bespoke furniture, building the confidence needed to close high-value projects.",
       "solution": "We created project galleries by room (kitchens, bedrooms, living rooms), integrating testimonials and strong calls to action to book quotes.",
       "features": [
@@ -69,7 +63,6 @@
     },
     "grippa-spa": {
       "fullDescription": "Website for a spa and wellness centre. It presents massage services, aesthetic treatments and relaxation therapies, focused on the calm of the space.",
-      "results": "+150% in bookings made through the site",
       "challenge": "Convey calm, professionalism and the benefits of the treatments digitally, while making it easy for clients to book appointments.",
       "solution": "A layout with soft tones, elegant typography, detailed descriptions of each procedure and a simple contact system for bookings and voucher purchases.",
       "features": [
@@ -80,7 +73,6 @@
     },
     "masa-viva": {
       "fullDescription": "Website for a pizzeria focused on natural fermentation (Masa Viva) and carefully selected ingredients. It showcases the menu, the artisan technique and the restaurant atmosphere.",
-      "results": "Growth in direct orders",
       "challenge": "Set the pizzeria apart in the local market by highlighting the quality of its long-fermented dough, and make the menu easy to reach for delivery or takeaway orders.",
       "solution": "A design that highlights the texture and artisan process, with direct integration to delivery platforms (iFood/WhatsApp) and a location map.",
       "features": [
@@ -90,19 +82,17 @@
       ]
     },
     "jaco-academia": {
-      "fullDescription": "Website for a gym, presenting its membership plans, the classes on offer (weight training, group classes) and the facilities.",
-      "results": "+20% in new memberships",
-      "challenge": "Present the gym's facilities and membership plans clearly, encouraging new sign-ups and trial class bookings.",
-      "solution": "A dynamic page with information about the trainers, a class timetable, photos of the equipment and a simple online pre-registration process.",
+      "fullDescription": "A website for Jaco Fight Club, a martial arts gym with four disciplines. It presents the classes, timetable, facilities and how to book a trial class.",
+      "challenge": "Present the disciplines and timetable clearly, so someone who has never trained martial arts knows where to start and can book a trial class.",
+      "solution": "A page describing each discipline, a class timetable, a gym gallery and a simple way to book a trial class.",
       "features": [
-        "Dynamic Plans",
-        "Class Timetable",
-        "Pre-registration"
+        "Disciplines and timetable",
+        "Trial class",
+        "Gym gallery"
       ]
     },
     "marcenaria-ee": {
       "fullDescription": "Website focused on presenting the services of a traditional joinery workshop committed to quality. It showcases the portfolio of kitchens, cabinets, wardrobes and panelling.",
-      "results": "Steady growth in B2C client acquisition",
       "challenge": "Bring a traditional joinery business online and build trust by showing past work, so it can win clients looking for bespoke services.",
       "solution": "We built a site focused on before-and-after visuals and finishing details, making quotes easy to request through WhatsApp calls to action.",
       "features": [
@@ -113,7 +103,6 @@
     },
     "mx-performance": {
       "fullDescription": "Online store for sports supplements, focused on high-quality products such as whey protein, creatine and pre-workouts, designed to boost the performance of athletes.",
-      "results": "+150% in online sales",
       "challenge": "Build a direct-to-consumer (D2C) sales platform that conveys trust and energy and converts more sales for the fitness audience.",
       "solution": "We developed a modern, fast e-commerce site with an optimised product catalogue, an intuitive shopping cart and a layout designed for conversion.",
       "features": [
@@ -124,7 +113,6 @@
     },
     "hera-verde": {
       "fullDescription": "Corporate website for a landscaping shop and service, presenting its products, services and plant care tips, with a natural and relaxing look.",
-      "results": "+200% in quote requests",
       "challenge": "Digitise the presentation of the landscaping portfolio and make it easy for clients looking for gardening services or plant purchases to get in touch.",
       "solution": "We created a clean website focused on high-quality images of arrangements and gardens, with integrated contact forms for quote requests.",
       "features": [
@@ -135,7 +123,6 @@
     },
     "terra-nova": {
       "fullDescription": "Website for the Terra Nova restaurant, highlighting the menu and the welcoming atmosphere and making bookings easy. It focuses on local cuisine made with carefully selected ingredients.",
-      "results": "+80% in advance bookings",
       "challenge": "Attract new customers online, show the menu in an appetising way and simplify the table booking process.",
       "solution": "Development of a digital showcase with an interactive menu, a photo gallery of the dishes and integration with an online booking system.",
       "features": [
@@ -146,7 +133,6 @@
     },
     "cafe-porque-sou-cult": {
       "fullDescription": "Online presence for a specialty coffee shop, showcasing its selected beans, drinks menu and the shop's cosy, cult atmosphere.",
-      "results": "Top placement in local searches",
       "challenge": "Communicate the brand's premium and cultural positioning, and attract local foot traffic to the physical shop.",
       "solution": "We created a site focused on storytelling about the origin of the beans, minimalist design and local SEO to win customers in the area.",
       "features": [
@@ -157,7 +143,6 @@
     },
     "the-coffee": {
       "fullDescription": "Landing page for The Coffee SS, built around a fast-paced, modern lifestyle and showcasing the menu and the convenience of ordering and collecting.",
-      "results": "+60% in mobile visits",
       "challenge": "Reflect the brand's agility and minimalism in the digital space, making the menu easy to reach for customers on the move.",
       "solution": "A super clean, fast interface (mobile-first), highlighting the coffee options and the shop's location for urban customers.",
       "features": [
@@ -168,7 +153,6 @@
     },
     "cao-della": {
       "fullDescription": "Online store for the luxury pet market, offering accessories, beds and care items with exclusive designs for dogs.",
-      "results": "+300% monthly growth",
       "challenge": "Enter the premium pet niche with an online store that conveys sophistication and reassurance to pet owners.",
       "solution": "A robust e-commerce site with category navigation, emphasis on product details and an optimised checkout flow.",
       "features": [
@@ -179,7 +163,6 @@
     },
     "sentimental-cafe": {
       "fullDescription": "Website for Sentimental Café, showcasing its coffee and homemade sweets menu in a space focused on customer comfort and wellbeing.",
-      "results": "Strong community engagement",
       "challenge": "Carry the warm essence of the physical space into the digital world, attracting customers to discover the cakes and artisan coffees.",
       "solution": "A cosy design with warm colours, mouth-watering photo gallery and clear information about opening hours and location.",
       "features": [
@@ -190,7 +173,6 @@
     },
     "saint-german": {
       "fullDescription": "Corporate website for the Saint German artisan bakery, presenting its range of breads and sweets and accepting special orders for events.",
-      "results": "-50% in service time",
       "challenge": "Simplify bread and cake orders that were previously handled manually by phone, and modernise the brand's image.",
       "solution": "An attractive digital catalogue with direct integration for WhatsApp orders and custom order forms.",
       "features": [
@@ -201,7 +183,6 @@
     },
     "acc-telecom": {
       "fullDescription": "We built an institutional platform focused on performance and conversion. The main goal was to turn the digital presence of ACC Telecom into an effective sales channel by integrating smart forms directly with the company's CRM.",
-      "results": "+200% lead conversion within the first 3 months.",
       "challenge": "The company relied almost entirely on outbound prospecting and had no digital channel able to capture and qualify leads passively. The old website was slow and not responsive, causing a high bounce rate.",
       "solution": "We built a complete digital ecosystem: an ultra-fast website (Next.js), local SEO optimisation and API integration with the CRM to automatically distribute leads to the sales team.",
       "features": [
@@ -211,16 +192,14 @@
         "Mobile-first Design",
         "Real-time Analytics"
       ],
-      "category": "Corporate Website",
       "testimonial": {
-        "content": "The automation implemented by Infinity Groups completely transformed our internal processes. We were able to serve more customers with the same team and significantly increased our sales.",
-        "role": "CEO, ACC Telecom",
-        "author": "Mariana Costa"
+        "content": "The new website made ACC Telecom look like a major carrier. Business customers find us on Google already understanding our plans.",
+        "author": "Auro Cedro Cruz",
+        "role": "Commercial Director"
       }
     },
     "super-telecom": {
       "fullDescription": "Self-service platform for an internet provider. Customers can check technical availability by postcode (CEP) and sign up for the ideal plan without human intervention.",
-      "results": "+300% in direct online sales.",
       "challenge": "Heavy reliance on door-to-door sales agents and call centres. Customers could not buy online on their own.",
       "solution": "Integration with the company's ERP to check technical availability in real time, based on the customer's geolocation.",
       "features": [
@@ -229,36 +208,25 @@
         "Customer Area",
         "Digital Signature",
         "Recurring Payment"
-      ],
-      "category": "Service E-commerce",
-      "testimonial": {
-        "content": "Before, we relied 100% on door-to-door sales agents. Today, 40% of our sales come directly from the new website.",
-        "role": "Sales Director",
-        "author": "Roberto Almeida"
-      }
+      ]
     },
     "emilie-banko": {
-      "fullDescription": "Premium property portal focused on the luxury market. The platform offers an immersive visual experience with virtual tours and a fully automated visit scheduling system.",
-      "results": "+120% in visit requests and a 90% reduction in customer service time.",
-      "challenge": "Managing bookings manually through WhatsApp caused scheduling conflicts and lost high-end clients who expected an immediate response.",
-      "solution": "Development of an online booking and scheduling system synchronised in real time. A minimalist interface that puts the property photos first.",
+      "fullDescription": "A website for Espaço Emilie Banko, a holiday house and event venue for weddings, birthdays and parties. The site shows the house and each room with photos, features guest reviews and takes event booking requests.",
+      "challenge": "Guests and event clients need to see each room before they decide. Without that, the team answered many messages just to explain each space.",
+      "solution": "A photo-led site with a room-by-room gallery, the types of event the venue hosts and guest reviews.",
       "features": [
-        "Advanced Search",
-        "Online Booking",
-        "Property Management",
-        "Virtual Tour",
-        "Multi-language"
+        "Room-by-room gallery",
+        "Event booking requests",
+        "Guest reviews"
       ],
-      "category": "Property Portal",
       "testimonial": {
-        "content": "The website revolutionised my business. The quality of the images and ease of browsing attract far more clients, and the booking system simplified the whole process.",
-        "role": "Founder",
-        "author": "Emilie Banko"
+        "content": "The website shows the house exactly as it is. Now I send the link to anyone asking about weddings and parties, and people arrive already knowing all the spaces.",
+        "author": "Emilie Banko",
+        "role": "Owner"
       }
     },
     "grupoatk": {
       "fullDescription": "B2B portal built to simplify the presentation of a complex portfolio of engineering and telecommunications services for large corporations.",
-      "results": "+80% conversion rate on quotes.",
       "challenge": "Difficulty communicating the value and technical complexity of the services to non-technical decision makers.",
       "solution": "Creation of interactive infographics and ROI calculators that turn technical aspects into clear financial benefits.",
       "features": [
@@ -266,17 +234,10 @@
         "ROI Calculator",
         "Corporate Blog",
         "PDF Proposal Generation"
-      ],
-      "category": "Corporate Portal",
-      "testimonial": {
-        "content": "The product presentation became incredibly clear. Client feedback has improved a lot.",
-        "role": "Technical Director",
-        "author": "Carlos Silva"
-      }
+      ]
     },
     "jh-telecom": {
       "fullDescription": "A complete system for managing business partners, offering marketing materials, affiliate links and commission tracking.",
-      "results": "+150% new partners in 3 months.",
       "challenge": "The manual process of registering partners and paying commissions limited the growth of the network.",
       "solution": "A fully automated members area where partners sign up, download materials and track their sales in real time.",
       "features": [
@@ -284,17 +245,10 @@
         "Commission Management",
         "Download Centre",
         "Online Training"
-      ],
-      "category": "Partner Platform",
-      "testimonial": {
-        "content": "The partner system automated our expansion. Today we have resellers across the entire state.",
-        "role": "CMO",
-        "author": "Carlos Mendes"
-      }
+      ]
     },
     "bko-consultoria": {
       "fullDescription": "A consultancy platform that redefined how multiple telecommunications brands can coexist in harmony. Total focus on clarity, segmentation and user experience.",
-      "results": "A significant increase in time spent on the site and greater clarity when choosing plans.",
       "challenge": "How can you represent giants such as Vivo, Claro and TIM in a single environment without creating visual clutter and confusing the customer?",
       "solution": "Clean information architecture. We developed a Brand Hub where each operator keeps its own visual ecosystem, contained within a unified, minimalist interface.",
       "features": [
@@ -303,12 +257,45 @@
         "Plan Comparator",
         "Strategic SEO"
       ],
-      "category": "Multi-brand Hub",
       "testimonial": {
-        "content": "Infinity organised our portfolio in a way we never imagined. Now customers arrive, understand and buy.",
-        "role": "Strategic Management",
-        "author": "BKO Board"
+        "content": "The system brings the offers from several carriers together on one screen. Our consultants save time and make far fewer mistakes when building a proposal.",
+        "author": "BKO Consultoria",
+        "role": "Telecom consultancy"
       }
     }
+  },
+  "builtTitle": "What we built",
+  "categories": {
+    "website": "Website",
+    "ecommerce": "Online shop",
+    "platform": "Platform"
+  },
+  "tags": {
+    "Next.js": "Next.js",
+    "React": "React",
+    "Tailwind CSS": "Tailwind CSS",
+    "Tailwind": "Tailwind CSS",
+    "Node.js": "Node.js",
+    "Three.js": "Three.js",
+    "Framer Motion": "Framer Motion",
+    "PostgreSQL": "PostgreSQL",
+    "Vercel": "Vercel",
+    "Firebase": "Firebase",
+    "Google Maps API": "Google Maps API",
+    "SaaS": "SaaS",
+    "Dashboard": "Dashboard",
+    "Dashboard UI": "Dashboard UI",
+    "Auth System": "Authentication system",
+    "Institucional": "Corporate site",
+    "SEO Técnico": "Technical SEO",
+    "Lead Gen": "Lead generation",
+    "Growth Hacking": "Growth hacking",
+    "CRO": "CRO",
+    "Analytics": "Analytics",
+    "CRM Integration": "CRM integration",
+    "ERP Integration": "ERP integration",
+    "React Ecosystem": "React ecosystem",
+    "UX/UI Design": "UX/UI design",
+    "API Rest": "REST API"
   }
 }

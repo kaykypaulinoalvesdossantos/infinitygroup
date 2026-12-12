@@ -26,7 +26,6 @@ export const portfolioItems = [
         "Verificação de Idade",
         "Design Premium"
     ],
-    "results": "+120% em Vendas Mensais",
     "url": "https://noblesmoke.vercel.app/"
 },
   {
@@ -54,7 +53,6 @@ export const portfolioItems = [
         "Seção de Encomendas",
         "Design Fotográfico"
     ],
-    "results": "+200% nas Encomendas Online",
     "url": "https://uniondupain.vercel.app/"
 },
   {
@@ -82,7 +80,6 @@ export const portfolioItems = [
         "Integração WhatsApp",
         "Landing Page Otimizada"
     ],
-    "results": "Redução no tempo de atendimento",
     "url": "https://terapiadobolo-seven.vercel.app/"
 },
   {
@@ -110,7 +107,6 @@ export const portfolioItems = [
         "Design Corporativo",
         "Captação de Leads"
     ],
-    "results": "+50% Geração de Leads Qualificados",
     "url": "https://agdsite.vercel.app/"
 },
   {
@@ -138,7 +134,6 @@ export const portfolioItems = [
         "Testemunhos",
         "Agendamento Online"
     ],
-    "results": "+80% Fechamento de Orçamentos",
     "url": "https://arte-formatti.vercel.app/"
 },
   {
@@ -166,7 +161,6 @@ export const portfolioItems = [
         "Menu de Serviços",
         "Agendamento Facilitado"
     ],
-    "results": "+150% em Agendamentos pelo site",
     "url": "https://grippaspa.vercel.app/"
 },
   {
@@ -194,7 +188,6 @@ export const portfolioItems = [
         "Cardápio Artesanal",
         "Mapa de Localização"
     ],
-    "results": "Aumento no fluxo de pedidos diretos",
     "url": "https://masaviva.vercel.app/"
 },
   {
@@ -202,10 +195,10 @@ export const portfolioItems = [
     "title": "Jaco Academia",
     "category": "website",
     "client": "Jaco Academia",
-    "description": "Estrutura completa para você alcançar seus objetivos",
-    "fullDescription": "Site para uma academia de ginástica, apresentando os planos, as modalidades oferecidas (musculação, aulas coletivas) e a estrutura do local.",
-    "challenge": "Apresentar a infraestrutura da academia e os planos de forma clara, incentivando novas matrículas e a marcação de aulas experimentais.",
-    "solution": "Página dinâmica com informações sobre os professores, grade de horários, fotos do maquinário e um processo simples de pré-matrícula online.",
+    "description": "Academia de artes marciais com quatro modalidades",
+    "fullDescription": "Site do Jaco Fight Club, academia de artes marciais com quatro modalidades. Apresenta as aulas, os horários, a estrutura e o caminho para marcar uma aula experimental.",
+    "challenge": "Apresentar as modalidades e os horários de forma clara, para que quem nunca treinou artes marciais entenda por onde começar e marque uma aula experimental.",
+    "solution": "Site com a descrição de cada modalidade, grade de horários, galeria da academia e um caminho simples para marcar a aula experimental.",
     "image": "/images/portfolio/jaco-academia/Projeto01.png",
     "gallery": [
         "/images/portfolio/jaco-academia/Projeto01.png",
@@ -218,11 +211,10 @@ export const portfolioItems = [
         "Tailwind CSS"
     ],
     "features": [
-        "Planos Dinâmicos",
-        "Grade de Horários",
-        "Pré-matrícula"
+        "Modalidades e horários",
+        "Aula experimental",
+        "Galeria da academia"
     ],
-    "results": "+20% em Novas Matrículas",
     "url": "https://jacoacademia.vercel.app/"
 },
   {
@@ -250,7 +242,6 @@ export const portfolioItems = [
         "Foco em Acabamento",
         "Contato Facilitado"
     ],
-    "results": "Crescimento contínuo na captação B2C",
     "url": "https://marcenaria-e-e.vercel.app/"
 },
   
@@ -279,7 +270,6 @@ export const portfolioItems = [
         "Carrinho Intuitivo",
         "Otimização de Conversão"
     ],
-    "results": "+150% em Vendas Online",
     "url": "https://mx-performance-nutrition.vercel.app/"
 },
   {
@@ -307,7 +297,6 @@ export const portfolioItems = [
         "Design Limpo",
         "Geração de Leads"
     ],
-    "results": "+200% Pedidos de Orçamento",
     "url": "https://heraverde.vercel.app/"
 },
   {
@@ -335,7 +324,6 @@ export const portfolioItems = [
         "Sistema de Reservas",
         "Galeria de Fotos"
     ],
-    "results": "+80% em Reservas Antecipadas",
     "url": "https://terranovarestaurante-ptt5.vercel.app/"
 },
   {
@@ -363,7 +351,6 @@ export const portfolioItems = [
         "Menu Digital",
         "Otimização SEO Local"
     ],
-    "results": "Destaque nas buscas locais",
     "url": "https://cafeporquesoucult.vercel.app/"
 },
   {
@@ -391,7 +378,6 @@ export const portfolioItems = [
         "Menu To-go",
         "Localizador"
     ],
-    "results": "+60% de acessos mobile",
     "url": "https://thecoffeess.vercel.app/"
 },
   {
@@ -419,7 +405,6 @@ export const portfolioItems = [
         "Categorização",
         "Checkout Otimizado"
     ],
-    "results": "+300% de Crescimento Mensal",
     "url": "https://caodella.vercel.app/"
 },
   {
@@ -447,7 +432,6 @@ export const portfolioItems = [
         "Design Aconchegante",
         "Menu Digital"
     ],
-    "results": "Forte Engajamento da Comunidade",
     "url": "https://setimentalcafe.vercel.app/"
 },
   {
@@ -475,14 +459,13 @@ export const portfolioItems = [
         "Integração WhatsApp",
         "Formulário de Encomendas"
     ],
-    "results": "-50% no tempo de atendimento",
     "url": "https://saintgermansite.vercel.app/"
 },
   
   {
     id: "acc-telecom",
     title: "ACC Telecom",
-    category: "Website Institucional",
+    category: "website",
     client: "ACC Telecom",
     description: "Plataforma de alta performance focada na conversão de leads.",
     fullDescription:
@@ -505,7 +488,6 @@ export const portfolioItems = [
       "Design Mobile First",
       "Analytics em Tempo Real",
     ],
-    results: "+200% Conversão de Leads nos primeiros 3 meses.",
     testimonial: {
       content:
         "A automação implementada pela Infinity Groups transformou completamente nossos processos internos. Conseguimos atender mais clientes com a mesma equipe e aumentamos significativamente nossas vendas.",
@@ -517,30 +499,23 @@ export const portfolioItems = [
   {
     id: "emilie-banko",
     title: "Emilie Banko",
-    category: "Portal Imobiliário",
-    client: "Emilie Banko Imóveis",
-    description: "Portal de locação de luxo com sistema de agendamento.",
+    category: "website",
+    client: "Espaço Emilie Banko",
+    description: "Casa de temporada e espaço para eventos.",
     fullDescription:
-      "Portal imobiliário premium focado no mercado de luxo. A plataforma oferece uma experiência visual imersiva com tours virtuais e um sistema de agendamento de visitas totalmente automatizado.",
+      "Site do Espaço Emilie Banko, uma casa para temporada e eventos (casamentos, aniversários e festas). O site mostra a casa e cada ambiente com fotos, reúne depoimentos de hóspedes e recebe pedidos de reserva para eventos.",
     challenge:
-      "Gestão manual de agendamentos via WhatsApp gerava conflitos de agenda e perda de clientes de alto padrão que exigiam resposta imediata.",
+      "Quem procura uma casa para temporada ou um espaço para evento precisa ver os ambientes antes de decidir. Sem isso, a equipe respondia muitas mensagens para explicar cada espaço.",
     solution:
-      "Desenvolvimento de um sistema de reserva e agendamento online sincronizado em tempo real. Interface minimalista focada na valorização das fotos dos imóveis.",
+      "Site com foco em fotos, galeria cômodo por cômodo, os tipos de evento que o espaço recebe e depoimentos de hóspedes.",
     image: "/images/portfolio/EmilieBanko/Projeto01.png",
     gallery: [
       "/images/portfolio/EmilieBanko/Projeto01.png",
       "/images/portfolio/EmilieBanko/Projeto02.png",
       "/images/portfolio/EmilieBanko/Projeto03.png",
     ],
-    technologies: ["React", "PostgreSQL", "Node.js", "Vercel"],
-    features: [
-      "Busca Avançada",
-      "Agendamento Online",
-      "Gestão de Propriedades",
-      "Tour Virtual",
-      "Multi-idioma",
-    ],
-    results: "+120% Solicitações de visita e redução de 90% no tempo de atendimento.",
+    technologies: ["Next.js", "React", "Tailwind CSS"],
+    features: ["Galeria dos ambientes", "Pedidos de reserva para eventos", "Depoimentos de hóspedes"],
     testimonial: {
       content:
         "O site revolucionou meu negócio. A qualidade das imagens e a facilidade de navegação atraem muito mais clientes, e o sistema de agendamento simplificou todo o processo.",
@@ -552,7 +527,7 @@ export const portfolioItems = [
   {
     id: "super-telecom",
     title: "Super Telecom",
-    category: "E-commerce de Serviços",
+    category: "platform",
     client: "Super Telecom",
     description: "Venda automatizada de planos de fibra óptica.",
     fullDescription:
@@ -575,19 +550,12 @@ export const portfolioItems = [
       "Assinatura Digital",
       "Pagamento Recorrente",
     ],
-    results: "+300% Vendas Online Diretas.",
-    testimonial: {
-      content:
-        "Antes dependíamos 100% de vendedores porta a porta. Hoje, 40% das nossas vendas vêm direto do site novo.",
-      author: "Roberto Almeida",
-      role: "Diretor Comercial",
-    },
     url: "https://super-telecom.vercel.app",
   },
   {
     id: "grupoatk",
     title: "Grupo ATK",
-    category: "Portal Corporativo",
+    category: "website",
     client: "Grupo ATK Engenharia",
     description: "Apresentação de soluções complexas de engenharia.",
     fullDescription: "Portal B2B desenvolvido para simplificar a apresentação de um portfólio complexo de serviços de engenharia e telecomunicações para grandes corporações.",
@@ -601,14 +569,12 @@ export const portfolioItems = [
     ],
     technologies: ["Next.js", "Three.js", "Tailwind"],
     features: ["Infográficos Interativos", "Calculadora de ROI", "Blog Corporativo", "Geração de Propostas PDF"],
-    results: "+80% Taxa de Conversão em Orçamentos.",
-    testimonial: { content: "A apresentação do produto ficou incrivelmente didática. O feedback dos clientes melhorou muito.", author: "Carlos Silva", role: "Diretor Técnico" },
     url: "https://grupoatk.com.br/",
   },
   {
     id: "jh-telecom",
     title: "JH Telecom",
-    category: "Plataforma de Parceiros",
+    category: "platform",
     client: "JH Telecom",
     description: "Hub de gestão para parceiros e afiliados.",
     fullDescription: "Sistema completo para gestão de parceiros comerciais, oferecendo material de marketing, link de afiliado e acompanhamento de comissões.",
@@ -622,14 +588,11 @@ export const portfolioItems = [
     ],
     technologies: ["React", "Firebase", "Dashboard UI"],
     features: ["Área de Membros", "Gestão de Comissões", "Download Center", "Treinamento EAD"],
-    results: "+150% Novos Parceiros em 3 meses.",
-    testimonial: { content: "O sistema de parceiros automatizou nossa expansão. Hoje temos revendedores no estado todo.", author: "Carlos Mendes", role: "CMO" },
-    url: "https://jhtelecom.com.br",
   },
   {
     id: "bko-consultoria",
     title: "BKO Consultoria",
-    category: "Hub Multi-marcas",
+    category: "platform",
     client: "BKO Consultoria",
     description: "Plataforma unificada para múltiplas operadoras.",
     fullDescription: "Uma plataforma de consultoria que redefiniu como múltiplas marcas de telecomunicações podem coexistir harmonicamente. Foco total em clareza, segmentação e experiência do usuário.",
@@ -645,7 +608,6 @@ export const portfolioItems = [
     ],
     technologies: ["Next.js", "Tailwind CSS", "Framer Motion"],
     features: ["Hub Multi-marcas", "Design Minimalista", "Comparador de Planos", "SEO Estratégico"],
-    results: "Aumento significativo na permanência no site e clareza na escolha dos planos.",
     testimonial: { content: "A Infinity organizou nosso portfólio de um jeito que nunca imaginamos. Agora o cliente entra, entende e compra.", author: "Diretoria BKO", role: "Gestão Estratégica" },
     url: "#",
   },
