@@ -4,14 +4,14 @@ import { motion } from "framer-motion"
 import Link from "next/link"
 import {
   ArrowRight,
-  Zap,
-  Globe,
+  Smartphone,
+  WifiOff,
   Lock,
   Layers,
-  RefreshCw,
+  Users,
   Bell,
   Fingerprint,
-  Star,
+  Store,
 } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
@@ -23,12 +23,12 @@ import { FaApple, FaAndroid } from "react-icons/fa"
 export default function AplicativosCelularPage() {
   const t = useTranslations("ServiceMobileApps")
   const benefits = [
-    { icon: <Zap className="w-6 h-6" />, title: t("benefits.nativePerformance.title"), desc: t("benefits.nativePerformance.desc") },
-    { icon: <Globe className="w-6 h-6" />, title: t("benefits.offline.title"), desc: t("benefits.offline.desc") },
+    { icon: <Smartphone className="w-6 h-6" />, title: t("benefits.pocket.title"), desc: t("benefits.pocket.desc") },
+    { icon: <Bell className="w-6 h-6" />, title: t("benefits.notifications.title"), desc: t("benefits.notifications.desc") },
+    { icon: <Users className="w-6 h-6" />, title: t("benefits.team.title"), desc: t("benefits.team.desc") },
+    { icon: <WifiOff className="w-6 h-6" />, title: t("benefits.offline.title"), desc: t("benefits.offline.desc") },
     { icon: <Lock className="w-6 h-6" />, title: t("benefits.security.title"), desc: t("benefits.security.desc") },
-    { icon: <Bell className="w-6 h-6" />, title: t("benefits.engagement.title"), desc: t("benefits.engagement.desc") },
-    { icon: <Layers className="w-6 h-6" />, title: t("benefits.uxui.title"), desc: t("benefits.uxui.desc") },
-    { icon: <RefreshCw className="w-6 h-6" />, title: t("benefits.scalability.title"), desc: t("benefits.scalability.desc") },
+    { icon: <Layers className="w-6 h-6" />, title: t("benefits.scalability.title"), desc: t("benefits.scalability.desc") },
   ]
 
   const technologies = [
@@ -41,8 +41,8 @@ export default function AplicativosCelularPage() {
 
   const steps = [
     { step: "01", title: t("steps.discovery.title"), text: t("steps.discovery.text") },
-    { step: "02", title: t("steps.development.title"), text: t("steps.development.text") },
-    { step: "03", title: t("steps.quality.title"), text: t("steps.quality.text") },
+    { step: "02", title: t("steps.prototype.title"), text: t("steps.prototype.text") },
+    { step: "03", title: t("steps.development.title"), text: t("steps.development.text") },
     { step: "04", title: t("steps.launch.title"), text: t("steps.launch.text") },
   ]
 
@@ -121,7 +121,7 @@ export default function AplicativosCelularPage() {
       <section className="w-full py-24 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm mb-4">
               {t("benefitsBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
@@ -160,7 +160,7 @@ export default function AplicativosCelularPage() {
 
             {/* Steps */}
             <div>
-              <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
+              <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm mb-4">
                 {t("processBadge")}
               </span>
               <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-8">
@@ -198,17 +198,11 @@ export default function AplicativosCelularPage() {
                   </div>
                 </div>
 
-                {/* Rating Card */}
+                {/* Stores Card */}
                 <div className="bg-background p-6 rounded-2xl border border-border flex flex-col items-center justify-center text-center">
-                  <h4 className="font-bold text-5xl text-foreground mb-2">5.0</h4>
-                  <div className="flex text-yellow-500 gap-1 mb-2">
-                    <Star size={18} fill="currentColor" strokeWidth={0} />
-                    <Star size={18} fill="currentColor" strokeWidth={0} />
-                    <Star size={18} fill="currentColor" strokeWidth={0} />
-                    <Star size={18} fill="currentColor" strokeWidth={0} />
-                    <Star size={18} fill="currentColor" strokeWidth={0} />
-                  </div>
-                  <span className="text-xs text-muted-foreground font-medium uppercase tracking-wider">App Store</span>
+                  <Store className="w-10 h-10 text-primary mb-4" />
+                  <h4 className="font-bold text-lg text-foreground mb-2">{t("storesTitle")}</h4>
+                  <p className="text-sm text-muted-foreground">{t("storesText")}</p>
                 </div>
 
                 {/* Feature Card */}
@@ -227,7 +221,7 @@ export default function AplicativosCelularPage() {
       <section id="tecnologias" className="w-full py-24 bg-background scroll-mt-24 lg:scroll-mt-28">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm mb-4">
               {t("techBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">

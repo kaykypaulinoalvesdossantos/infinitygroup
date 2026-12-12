@@ -1,73 +1,70 @@
 {
-  "heroTitle": "Software de escritorio de",
-  "heroHighlight": "Alto rendimiento",
-  "heroDescription": "Desarrollamos soluciones robustas que funcionan sin conexión, se integran a fondo con el hardware y procesan grandes volúmenes de datos con eficiencia.",
+  "heroTitle": "Sistemas a medida para",
+  "heroHighlight": "organizar su empresa",
+  "heroDescription": "Programas y sistemas hechos a la forma en que trabaja su equipo: registros, ventas, inventario, informes e integraciones en un solo lugar.",
   "requestQuote": "Solicitar presupuesto",
   "seeTech": "Ver tecnologías",
   "benefitsBadge": "Ventajas",
-  "benefitsTitle": "¿Por qué invertir en ",
-  "benefitsHighlight": "software de escritorio?",
-  "benefitsDescription": "Para operaciones críticas que exigen rendimiento máximo, seguridad local y estabilidad total.",
+  "benefitsTitle": "Cuándo un sistema a medida",
+  "benefitsHighlight": "vale la pena",
+  "benefitsDescription": "Algunas señales de que vale la pena tener un sistema hecho para su empresa.",
   "benefits": {
-    "rawPerformance": {
-      "title": "Rendimiento máximo",
-      "desc": "Acceso directo a la CPU y la GPU para procesamiento intensivo sin latencia de red."
+    "spreadsheets": {
+      "title": "Adiós a las hojas de cálculo dispersas",
+      "desc": "Clientes, ventas e inventario reunidos en un solo lugar, sin depender de archivos sueltos en la computadora de cada persona."
     },
-    "security": {
-      "title": "Seguridad máxima",
-      "desc": "Datos almacenados localmente o en una red cerrada, lejos de las vulnerabilidades web."
-    },
-    "offline": {
-      "title": "Modo sin conexión real",
-      "desc": "Funcionalidad completa incluso sin conexión a internet."
-    },
-    "productivity": {
-      "title": "Productividad",
-      "desc": "Interfaces optimizadas para flujos de trabajo complejos y uso intensivo."
+    "fit": {
+      "title": "A la medida de cómo funciona su empresa",
+      "desc": "Pantallas y procesos armados a partir de la rutina de su equipo, y no al revés."
     },
     "integration": {
-      "title": "Integración profunda",
-      "desc": "Comunicación directa con impresoras, escáneres y otros equipos."
+      "title": "Integración con lo que ya usa",
+      "desc": "Conectamos el sistema con WhatsApp, su ERP y el correo electrónico."
     },
-    "stability": {
-      "title": "Estabilidad",
-      "desc": "Software estable que no se rompe con las actualizaciones del navegador."
+    "access": {
+      "title": "Acceso según el perfil de usuario",
+      "desc": "Cada persona ve solo lo que necesita para su trabajo."
+    },
+    "platforms": {
+      "title": "Funciona en la computadora o en el navegador",
+      "desc": "Puede ser un programa instalado en la computadora o un sistema que se abre desde el navegador. Usted elige lo que mejor se adapte a su equipo."
     }
   },
-  "processImageAlt": "Desarrollo de escritorio",
-  "imageTitle": "Ingeniería de software",
+  "processImageAlt": "Desarrollo de software de escritorio",
+  "imageTitle": "Desarrollo a medida",
   "dbTitle": "Bases de datos",
-  "dbDesc": "Arquitectura diseñada para alta disponibilidad.",
+  "dbDesc": "Información ordenada y guardada con cuidado.",
   "infraTitle": "Infraestructura",
-  "infraDesc": "Despliegue automatizado y mantenimiento.",
+  "infraDesc": "Instalación, actualizaciones y mantenimiento a cargo nuestro.",
   "processBadge": "Metodología",
-  "processTitle": "Ciclo de ",
-  "processHighlight": "vida completo",
-  "processDescription": "Desde el levantamiento de requisitos hasta el soporte posterior a la implementación, garantizamos que su software evolucione junto con su negocio.",
+  "processTitle": "Cómo funciona",
+  "processHighlight": "en la práctica",
+  "processDescription": "Desde la primera conversación hasta el soporte después de la entrega, usted sigue cada etapa y aprueba lo que se construye.",
   "steps": {
-    "requirements": {
-      "title": "Análisis de requisitos",
-      "text": "Mapeo detallado de flujos de trabajo y reglas de negocio."
+    "understand": {
+      "title": "Entender la rutina del equipo",
+      "text": "Conversamos con quienes usan el sistema a diario para entender qué funciona y qué estorba."
     },
-    "architecture": {
-      "title": "Arquitectura y prototipado",
-      "text": "Definición del stack tecnológico y diseño de la interfaz."
+    "design": {
+      "title": "Diseño de las pantallas",
+      "text": "Le mostramos cómo quedarán las pantallas para que las apruebe antes de empezar a programar."
     },
     "development": {
-      "title": "Desarrollo ágil",
-      "text": "Sprints enfocados en funcionalidades con entregas frecuentes."
+      "title": "Desarrollo por etapas",
+      "text": "Entregamos el sistema en partes, para que lo pruebe y pida ajustes en el camino."
     },
-    "qa": {
-      "title": "QA y despliegue",
-      "text": "Pruebas automatizadas e instalación asistida."
+    "delivery": {
+      "title": "Implantación, capacitación y soporte",
+      "text": "Instalamos el sistema, capacitamos a su equipo y seguimos disponibles cuando ya esté en uso."
     }
   },
-  "techTitle": "Stack ",
-  "techHighlight": "potente",
+  "techTitle": "Cómo",
+  "techHighlight": "construimos",
   "techBadge": "Tecnologías",
-  "techDescription": "Utilizamos los lenguajes y frameworks más estables del mercado para garantizar longevidad y rendimiento.",
-  "ctaTitle": "¿Listo para elevar su ",
-  "ctaHighlight": "operación?",
-  "ctaDescription": "Construyamos el software que será el corazón de su empresa. Rendimiento, seguridad y control total.",
-  "talkExpert": "Hablar con un especialista"
+  "techDescription": "Usamos herramientas conocidas y estables. Cada elección depende de lo que su sistema necesita: la computadora, la red y el volumen de datos.",
+  "ctaTitle": "¿Quiere organizar",
+  "ctaHighlight": "su operación?",
+  "ctaDescription": "Cuéntenos cómo trabaja su equipo hoy. Le respondemos en un plazo de 24 horas hábiles.",
+  "talkExpert": "Solicitar presupuesto",
+  "imageBadge": "Hecho a medida"
 }

@@ -6,11 +6,9 @@ import {
   ArrowRight,
   Database,
   Shield,
-  Cpu,
-  HardDrive,
+  Monitor,
   Target,
   Layers,
-  Code2,
   Server
 } from "lucide-react"
 import { useTranslations } from "next-intl"
@@ -23,12 +21,11 @@ import { FaWindows, FaLinux, FaApple } from "react-icons/fa"
 export default function AplicativosComputadorPage() {
   const t = useTranslations("ServiceDesktopApps")
   const benefits = [
-    { icon: <Cpu className="w-6 h-6" />, title: t("benefits.rawPerformance.title"), desc: t("benefits.rawPerformance.desc") },
-    { icon: <Shield className="w-6 h-6" />, title: t("benefits.security.title"), desc: t("benefits.security.desc") },
-    { icon: <HardDrive className="w-6 h-6" />, title: t("benefits.offline.title"), desc: t("benefits.offline.desc") },
-    { icon: <Target className="w-6 h-6" />, title: t("benefits.productivity.title"), desc: t("benefits.productivity.desc") },
+    { icon: <Database className="w-6 h-6" />, title: t("benefits.spreadsheets.title"), desc: t("benefits.spreadsheets.desc") },
+    { icon: <Target className="w-6 h-6" />, title: t("benefits.fit.title"), desc: t("benefits.fit.desc") },
     { icon: <Layers className="w-6 h-6" />, title: t("benefits.integration.title"), desc: t("benefits.integration.desc") },
-    { icon: <Code2 className="w-6 h-6" />, title: t("benefits.stability.title"), desc: t("benefits.stability.desc") },
+    { icon: <Shield className="w-6 h-6" />, title: t("benefits.access.title"), desc: t("benefits.access.desc") },
+    { icon: <Monitor className="w-6 h-6" />, title: t("benefits.platforms.title"), desc: t("benefits.platforms.desc") },
   ]
 
   const technologies = [
@@ -41,10 +38,10 @@ export default function AplicativosComputadorPage() {
   ]
 
   const steps = [
-    { step: "01", title: t("steps.requirements.title"), text: t("steps.requirements.text") },
-    { step: "02", title: t("steps.architecture.title"), text: t("steps.architecture.text") },
+    { step: "01", title: t("steps.understand.title"), text: t("steps.understand.text") },
+    { step: "02", title: t("steps.design.title"), text: t("steps.design.text") },
     { step: "03", title: t("steps.development.title"), text: t("steps.development.text") },
-    { step: "04", title: t("steps.qa.title"), text: t("steps.qa.text") },
+    { step: "04", title: t("steps.delivery.title"), text: t("steps.delivery.text") },
   ]
 
   return (
@@ -169,7 +166,7 @@ export default function AplicativosComputadorPage() {
                   <OptimizedImage src="/images/programador-pc.webp" alt={t("processImageAlt")} width={600} height={400} className="w-full h-full object-cover" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                   <div className="absolute bottom-6 left-6">
-                    <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full mb-2">System.Architecture</span>
+                    <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full mb-2">{t("imageBadge")}</span>
                     <h4 className="font-bold text-xl text-white">{t("imageTitle")}</h4>
                   </div>
                 </div>

@@ -1,73 +1,70 @@
 {
-  "heroTitle": "Software Desktop de",
-  "heroHighlight": "Alta Performance",
-  "heroDescription": "Desenvolvemos soluções robustas que operam offline, integram-se profundamente ao hardware e processam dados massivos com eficiência.",
-  "requestQuote": "Solicitar Orçamento",
-  "seeTech": "Ver Tecnologias",
+  "heroTitle": "Sistemas sob medida para",
+  "heroHighlight": "organizar a sua empresa",
+  "heroDescription": "Programas e sistemas feitos para o jeito que a sua equipe trabalha: cadastros, vendas, estoque, relatórios e integrações em um só lugar.",
+  "requestQuote": "Pedir orçamento",
+  "seeTech": "Ver tecnologias",
   "benefitsBadge": "Vantagens",
-  "benefitsTitle": "Por que investir em",
-  "benefitsHighlight": "Desktop?",
-  "benefitsDescription": "Para operações críticas que exigem performance bruta, segurança local e estabilidade total.",
+  "benefitsTitle": "Quando um sistema sob medida",
+  "benefitsHighlight": "vale a pena",
+  "benefitsDescription": "Alguns sinais de que vale a pena ter um sistema feito para a sua empresa.",
   "benefits": {
-    "rawPerformance": {
-      "title": "Performance Bruta",
-      "desc": "Acesso direto à CPU e GPU para processamento pesado sem latência de rede."
+    "spreadsheets": {
+      "title": "Chega de planilhas espalhadas",
+      "desc": "Cadastros, vendas e estoque reunidos num só lugar, sem depender de arquivos soltos no computador de cada pessoa."
     },
-    "security": {
-      "title": "Segurança Máxima",
-      "desc": "Dados armazenados localmente ou em rede fechada, longe de vulnerabilidades web."
-    },
-    "offline": {
-      "title": "Modo Offline Real",
-      "desc": "Funcionalidade total mesmo sem conexão com a internet."
-    },
-    "productivity": {
-      "title": "Produtividade",
-      "desc": "Interfaces otimizadas para workflows complexos e uso intensivo."
+    "fit": {
+      "title": "Do jeito que a sua empresa funciona",
+      "desc": "Telas e processos montados a partir da rotina da sua equipe, e não o contrário."
     },
     "integration": {
-      "title": "Integração Profunda",
-      "desc": "Comunicação direta com impressoras, scanners e hardware."
+      "title": "Integração com o que você já usa",
+      "desc": "Conectamos o sistema ao WhatsApp, ao seu ERP e ao e-mail."
     },
-    "stability": {
-      "title": "Estabilidade",
-      "desc": "Softwares estáveis que não quebram com atualizações de navegador."
+    "access": {
+      "title": "Acesso por perfil de usuário",
+      "desc": "Cada pessoa vê apenas o que precisa para o seu trabalho."
+    },
+    "platforms": {
+      "title": "Funciona no computador ou no navegador",
+      "desc": "Pode ser um programa instalado no computador ou um sistema acessado pelo navegador. Você escolhe o que combina com a sua equipe."
     }
   },
-  "processImageAlt": "Desenvolvimento Desktop",
-  "imageTitle": "Engenharia de Software",
-  "dbTitle": "Banco de Dados",
-  "dbDesc": "Arquitetura para alta disponibilidade.",
+  "processImageAlt": "Desenvolvimento de software para desktop",
+  "imageTitle": "Desenvolvimento sob medida",
+  "dbTitle": "Banco de dados",
+  "dbDesc": "Informações organizadas e guardadas com cuidado.",
   "infraTitle": "Infraestrutura",
-  "infraDesc": "Deploy automatizado e manutenção.",
-  "processBadge": "Metodologia",
-  "processTitle": "Ciclo de",
-  "processHighlight": "Vida Completo",
-  "processDescription": "Do levantamento de requisitos ao suporte pós-implementação, garantimos que seu software evolua junto com seu negócio.",
+  "infraDesc": "Instalação, atualizações e manutenção feitas por nós.",
+  "processBadge": "Processo",
+  "processTitle": "Como funciona",
+  "processHighlight": "na prática",
+  "processDescription": "Da primeira conversa até o suporte depois da entrega, você acompanha cada etapa e aprova o que for construído.",
   "steps": {
-    "requirements": {
-      "title": "Análise de Requisitos",
-      "text": "Mapeamento detalhado de fluxos de trabalho e regras de negócio."
+    "understand": {
+      "title": "Entender a rotina da equipe",
+      "text": "Conversamos com quem usa o sistema no dia a dia para entender o que funciona e o que atrapalha."
     },
-    "architecture": {
-      "title": "Arquitetura & Prototipagem",
-      "text": "Definição de stack tecnológica e design de interface."
+    "design": {
+      "title": "Desenho das telas",
+      "text": "Mostramos como as telas vão ficar para você aprovar antes de começar a programar."
     },
     "development": {
-      "title": "Desenvolvimento Ágil",
-      "text": "Sprints focadas em funcionalidades com entregas frequentes."
+      "title": "Desenvolvimento por etapas",
+      "text": "Entregamos o sistema em partes, para você testar e pedir ajustes ao longo do caminho."
     },
-    "qa": {
-      "title": "QA & Deploy",
-      "text": "Testes automatizados e instalação assistida."
+    "delivery": {
+      "title": "Implantação, treinamento e suporte",
+      "text": "Instalamos o sistema, treinamos a equipe e continuamos disponíveis depois que ele entra em uso."
     }
   },
-  "techTitle": "Stack",
-  "techHighlight": "Poderosa",
+  "techTitle": "Como",
+  "techHighlight": "construímos",
   "techBadge": "Tecnologias",
-  "techDescription": "Utilizamos as linguagens e frameworks mais estáveis do mercado para garantir longevidade e performance.",
-  "ctaTitle": "Pronto para Elevar sua",
-  "ctaHighlight": "Operação?",
-  "ctaDescription": "Vamos construir o software que vai ser o coração da sua empresa. Performance, segurança e controle total.",
-  "talkExpert": "Falar com Especialista"
+  "techDescription": "Usamos ferramentas conhecidas e estáveis. Cada escolha depende do que o seu sistema precisa: o computador, a rede e o volume de dados.",
+  "ctaTitle": "Quer organizar a",
+  "ctaHighlight": "sua operação?",
+  "ctaDescription": "Conte como a sua equipe trabalha hoje. Respondemos em até 24 horas úteis.",
+  "talkExpert": "Pedir orçamento",
+  "imageBadge": "Feito sob medida"
 }

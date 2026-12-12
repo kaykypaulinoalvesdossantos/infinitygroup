@@ -1,73 +1,70 @@
 {
-  "heroTitle": "Desktop Software for",
-  "heroHighlight": "High Performance",
-  "heroDescription": "We build robust solutions that run offline, integrate deeply with hardware and process massive volumes of data efficiently.",
-  "requestQuote": "Request a Quote",
-  "seeTech": "View Technologies",
+  "heroTitle": "Custom systems to",
+  "heroHighlight": "organise your business",
+  "heroDescription": "Programs and systems built around the way your team works: records, sales, stock, reports and integrations in one place.",
+  "requestQuote": "Request a quote",
+  "seeTech": "View technologies",
   "benefitsBadge": "Advantages",
-  "benefitsTitle": "Why Invest in ",
-  "benefitsHighlight": "Desktop?",
-  "benefitsDescription": "For mission-critical operations that demand raw performance, local security and complete stability.",
+  "benefitsTitle": "When custom software",
+  "benefitsHighlight": "is worth it",
+  "benefitsDescription": "A few signs that it is worth having a system built for your business.",
   "benefits": {
-    "rawPerformance": {
-      "title": "Raw Performance",
-      "desc": "Direct access to the CPU and GPU for heavy processing with no network latency."
+    "spreadsheets": {
+      "title": "No more scattered spreadsheets",
+      "desc": "Customers, sales and stock brought together in one place, rather than loose files on each person's computer."
     },
-    "security": {
-      "title": "Maximum Security",
-      "desc": "Data stored locally or on a closed network, away from web vulnerabilities."
-    },
-    "offline": {
-      "title": "True Offline Mode",
-      "desc": "Full functionality even without an internet connection."
-    },
-    "productivity": {
-      "title": "Productivity",
-      "desc": "Interfaces optimised for complex workflows and heavy daily use."
+    "fit": {
+      "title": "Built the way your business works",
+      "desc": "Screens and processes shaped around your team's routine, not the other way round."
     },
     "integration": {
-      "title": "Deep Integration",
-      "desc": "Direct communication with printers, scanners and other hardware."
+      "title": "Works with what you already use",
+      "desc": "We connect the system to WhatsApp, your ERP and e-mail."
     },
-    "stability": {
-      "title": "Stability",
-      "desc": "Stable software that does not break when browsers are updated."
+    "access": {
+      "title": "Access by user profile",
+      "desc": "Each person sees only what they need for their work."
+    },
+    "platforms": {
+      "title": "Works on the computer or in the browser",
+      "desc": "It can be a program installed on the computer or a system opened in the browser. You choose what suits your team."
     }
   },
-  "processImageAlt": "Desktop development",
-  "imageTitle": "Software Engineering",
+  "processImageAlt": "Desktop software development",
+  "imageTitle": "Custom development",
   "dbTitle": "Databases",
-  "dbDesc": "Architecture built for high availability.",
+  "dbDesc": "Information kept in order and stored with care.",
   "infraTitle": "Infrastructure",
-  "infraDesc": "Automated deployment and maintenance.",
-  "processBadge": "Methodology",
-  "processTitle": "Full ",
-  "processHighlight": "Lifecycle",
-  "processDescription": "From requirements gathering to post-launch support, we make sure your software grows alongside your business.",
+  "infraDesc": "Installation, updates and maintenance handled by us.",
+  "processBadge": "Process",
+  "processTitle": "How it works",
+  "processHighlight": "in practice",
+  "processDescription": "From the first conversation to support after delivery, you follow each stage and approve what gets built.",
   "steps": {
-    "requirements": {
-      "title": "Requirements Analysis",
-      "text": "Detailed mapping of workflows and business rules."
+    "understand": {
+      "title": "Understanding your team's routine",
+      "text": "We talk to the people who use the system every day, to learn what works and what gets in the way."
     },
-    "architecture": {
-      "title": "Architecture & Prototyping",
-      "text": "Definition of the technology stack and interface design."
+    "design": {
+      "title": "Designing the screens",
+      "text": "We show you how the screens will look so you can approve them before any programming starts."
     },
     "development": {
-      "title": "Agile Development",
-      "text": "Feature-focused sprints with frequent releases."
+      "title": "Building in stages",
+      "text": "We deliver the system in parts, so you can test it and ask for changes along the way."
     },
-    "qa": {
-      "title": "QA & Deployment",
-      "text": "Automated testing and assisted installation."
+    "delivery": {
+      "title": "Installation, training and support",
+      "text": "We install the system, train your team and stay available once it is in use."
     }
   },
-  "techTitle": "Powerful ",
-  "techHighlight": "Tech Stack",
+  "techTitle": "How we",
+  "techHighlight": "build",
   "techBadge": "Technologies",
-  "techDescription": "We use the most stable languages and frameworks on the market to ensure longevity and performance.",
-  "ctaTitle": "Ready to Elevate Your ",
-  "ctaHighlight": "Operation?",
-  "ctaDescription": "Let us build the software that will become the heart of your company. Performance, security and complete control.",
-  "talkExpert": "Talk to a Specialist"
+  "techDescription": "We use well-known, stable tools. Each choice depends on what your system needs: the computer, the network and the amount of data.",
+  "ctaTitle": "Want to get your",
+  "ctaHighlight": "operation in order?",
+  "ctaDescription": "Tell us how your team works today. We reply within 24 working hours.",
+  "talkExpert": "Request a quote",
+  "imageBadge": "Built to measure"
 }

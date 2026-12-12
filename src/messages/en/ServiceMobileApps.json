@@ -1,69 +1,71 @@
 {
-  "heroTitle": "Native Apps for",
-  "heroHighlight": "High Performance",
-  "heroDescription": "We turn complex ideas into smooth, intuitive mobile experiences. Apps that engage, convert and run seamlessly.",
-  "startProject": "Start a Project",
-  "seeTech": "View Technologies",
+  "heroTitle": "Apps for",
+  "heroHighlight": "your business",
+  "heroDescription": "We build apps for Android and iPhone that your customers or your team use every day, from the project through to publishing in the app stores.",
+  "startProject": "Request a quote",
+  "seeTech": "How we build",
   "processImageAlt": "Mobile app development",
-  "benefitsBadge": "Advantages",
-  "benefitsTitle": "Why Invest in a",
-  "benefitsHighlight": "Mobile App?",
-  "benefitsDescription": "Keep your business in the pocket of every customer, 24 hours a day. Native apps offer features no website can match.",
+  "benefitsBadge": "Benefits",
+  "benefitsTitle": "When an app",
+  "benefitsHighlight": "makes sense",
+  "benefitsDescription": "An app keeps your business within reach on the phone. It serves your customers and your team alike.",
   "benefits": {
-    "nativePerformance": {
-      "title": "Native Performance",
-      "desc": "Direct access to device hardware for maximum speed and smoothness."
+    "pocket": {
+      "title": "Your customers in their pocket",
+      "desc": "Orders, bookings and loyalty programmes a tap away, always at hand."
+    },
+    "notifications": {
+      "title": "Alerts on their phone",
+      "desc": "Notifications that remind, update and bring customers back, without relying on email alone."
+    },
+    "team": {
+      "title": "Organised field teams",
+      "desc": "An internal app for salespeople and technicians to log visits, jobs and information on the go."
     },
     "offline": {
-      "title": "Offline Mode",
-      "desc": "Essential features that work even without an internet connection."
+      "title": "Works without internet",
+      "desc": "It can work without an internet connection when the project needs it, for example in places with weak signal."
     },
     "security": {
-      "title": "Advanced Security",
-      "desc": "Integration with FaceID, TouchID and encrypted storage."
-    },
-    "engagement": {
-      "title": "Real Engagement",
-      "desc": "Push notifications with open rates five times higher than email."
-    },
-    "uxui": {
-      "title": "Premium UX/UI",
-      "desc": "Interfaces that follow Apple and Google design guidelines."
+      "title": "Safer data",
+      "desc": "Login with Face ID or Touch ID and encrypted storage, when the project calls for it."
     },
     "scalability": {
-      "title": "Scalability",
-      "desc": "Modular architecture ready for thousands of users."
+      "title": "Grows with your business",
+      "desc": "A well-organised structure that can take on new features when your business needs them."
     }
   },
-  "processBadge": "Methodology",
-  "processTitle": "From Concept to ",
-  "processDescription": "Our agile development pipeline delivers fast releases and impeccable code quality.",
+  "processBadge": "How we work",
+  "processTitle": "From concept to ",
+  "processDescription": "You follow every step, from the first conversation through to the app in the stores.",
   "steps": {
     "discovery": {
-      "title": "Discovery and Prototyping",
-      "text": "Scope definition and high-fidelity wireframes."
+      "title": "Conversation and idea",
+      "text": "You tell us what you need. Together we define what the app will do and what can wait."
+    },
+    "prototype": {
+      "title": "Prototype for your approval",
+      "text": "We sketch the screens before writing any code. You review, ask for changes and approve before we continue."
     },
     "development": {
-      "title": "Agile Development",
-      "text": "Fortnightly releases so you can follow progress."
-    },
-    "quality": {
-      "title": "Quality Assurance",
-      "text": "Automated testing across dozens of devices."
+      "title": "Development with test versions",
+      "text": "We build in stages and share test versions so you can follow the progress."
     },
     "launch": {
-      "title": "Launch and Growth",
-      "text": "Publishing to the app stores and tracking key metrics."
+      "title": "Publishing and support",
+      "text": "We publish on the App Store and Google Play, and we stay with you after launch."
     }
   },
-  "mobileDevTitle": "Mobile Development",
+  "mobileDevTitle": "Mobile development",
   "biometricsTitle": "Biometrics",
+  "storesTitle": "App Store and Google Play",
+  "storesText": "We handle the submission and review in both stores.",
   "techBadge": "Technologies",
-  "techTitle": "Technology ",
-  "techHighlight": "Stack",
-  "techDescription": "We use the most modern tools for native performance and agile delivery.",
-  "ctaTitle": "Have an idea for an ",
-  "ctaHighlight": "App?",
-  "ctaDescription": "The mobile market grows every day, so do not leave it for later. Let us get your project off the ground.",
-  "talkExpert": "Talk to a Specialist"
+  "techTitle": "How we",
+  "techHighlight": "build",
+  "techDescription": "One codebase for Android and iPhone, where the project allows it. When a feature needs the native way of each system, we use each platform's own tools.",
+  "ctaTitle": "Have an",
+  "ctaHighlight": "app idea?",
+  "ctaDescription": "Tell us about it. We reply within 24 working hours.",
+  "talkExpert": "Request a quote"
 }

@@ -1,93 +1,100 @@
 {
-  "heroTitle": "Venda Mais com",
-  "heroHighlight": "Inteligência Digital",
-  "heroDescription": "Desenvolvemos lojas virtuais de alta conversão, integradas às melhores ferramentas do mercado e otimizadas para escalar suas vendas.",
-  "createStore": "Criar Minha Loja",
-  "seeBenefits": "Ver Benefícios",
+  "heroTitle": "Loja virtual para vender",
+  "heroHighlight": "todos os dias",
+  "heroDescription": "Criamos a sua loja online com pagamento, frete e estoque funcionando, fácil de usar no celular e de cuidar no dia a dia.",
+  "createStore": "Pedir orçamento",
+  "seeBenefits": "Ver vantagens",
   "benefitsBadge": "Vantagens",
-  "benefitsTitle": "Por que um",
-  "benefitsHighlight": "E-commerce Próprio?",
-  "benefitsDescription": "Depender de marketplaces limita seu crescimento. Tenha controle total sobre sua marca, dados e lucros.",
+  "benefitsTitle": "Por que ter a sua",
+  "benefitsHighlight": "própria loja",
+  "benefitsDescription": "Com a sua loja, a marca e os clientes ficam com você. Veja o que muda na prática.",
   "benefits": {
-    "experience": {
-      "title": "Experiência de Compra",
-      "desc": "Interface intuitiva projetada para reduzir atrito e aumentar conversão."
+    "commission": {
+      "title": "Sem comissão de marketplace",
+      "desc": "Você não paga comissão sobre as vendas do seu próprio site, só as taxas normais do pagamento."
+    },
+    "brand": {
+      "title": "Sua marca em primeiro lugar",
+      "desc": "Seu nome, suas cores e o seu jeito de atender. O cliente sabe com quem está comprando."
+    },
+    "customers": {
+      "title": "Clientes que voltam",
+      "desc": "Lista de e-mails e cupons de desconto para conversar com quem já comprou."
     },
     "payments": {
-      "title": "Pagamentos Flexíveis",
-      "desc": "Integração com Stripe, Pagar.me, Mercado Pago e mais."
+      "title": "Pagamento por Pix, cartão e boleto",
+      "desc": "Seu cliente escolhe a forma de pagamento que preferir."
     },
-    "scalability": {
-      "title": "Escalabilidade",
-      "desc": "Arquitetura robusta para suportar picos de tráfego (Black Friday)."
+    "stock": {
+      "title": "Estoque sob controle",
+      "desc": "Cadastre os produtos e as quantidades e saiba o que precisa repor."
     },
-    "inventory": {
-      "title": "Gestão de Estoque",
-      "desc": "Controle total do inventário com alertas e integração ERP."
-    },
-    "security": {
-      "title": "Segurança Total",
-      "desc": "SSL, proteção contra fraudes, LGPD e PCI DSS compliance."
-    },
-    "logistics": {
-      "title": "Logística Inteligente",
-      "desc": "Cálculo automático de frete e integração com transportadoras."
+    "shipping": {
+      "title": "Frete calculado na hora",
+      "desc": "O cliente vê o valor do frete antes de finalizar a compra."
     }
   },
-  "processBadge": "Jornada de Compra",
-  "processTitle": "Do Visitante ao",
-  "processHighlight": "Cliente Fiel",
-  "processDescription": "Nossa metodologia foca em cada etapa da jornada, guiando o usuário intuitivamente até a compra.",
+  "processBadge": "Passo a passo",
+  "processTitle": "Como montamos",
+  "processHighlight": "a sua loja",
+  "processDescription": "Do primeiro contato até a loja no ar, você acompanha cada etapa e sabe o que vem a seguir.",
   "steps": {
-    "store": {
-      "title": "Loja Online",
-      "text": "Design responsivo e UX otimizada para conversão."
+    "talk": {
+      "title": "Conversa e catálogo",
+      "text": "Entendemos o que você vende e organizamos a lista de produtos."
     },
-    "cart": {
-      "title": "Carrinho & Checkout",
-      "text": "Fluxo de compra simplificado e seguro."
+    "design": {
+      "title": "Design e cadastro",
+      "text": "Montamos o visual da loja e cadastramos os seus produtos."
     },
-    "payment": {
-      "title": "Pagamento Aprovado",
-      "text": "Múltiplos gateways e anti-fraude."
+    "test": {
+      "title": "Pagamento, frete e testes",
+      "text": "Configuramos a cobrança e o frete e testamos uma compra do início ao fim."
     },
-    "delivery": {
-      "title": "Entrega Realizada",
-      "text": "Rastreamento automático e notificações."
+    "launch": {
+      "title": "Loja no ar e treinamento",
+      "text": "Publicamos a loja e ensinamos você a cuidar dela no dia a dia."
     }
   },
-  "processImageAlt": "Painel de e-commerce",
-  "salesLabel": "Vendas Hoje",
-  "deliverablesTitle": "O que entregamos:",
-  "deliverUx": "Design Centrado no Usuário (UX/UI)",
-  "deliverCart": "Recuperação de Carrinhos Abandonados",
-  "deliverAdmin": "Painel Administrativo Intuitivo",
-  "techBadge": "Plataformas",
-  "techTitle": "Tecnologias de",
-  "techHighlight": "Ponta",
-  "techDescription": "Integramos seu e-commerce com as plataformas e serviços mais robustos do mundo.",
-  "platforms": {
-    "shopify": {
-      "desc": "Plataforma Líder Global"
+  "processImageAlt": "Exemplo de loja virtual",
+  "panelLabel": "Seu painel",
+  "panelTitle": "Pedidos em um só lugar",
+  "deliverablesTitle": "O que você recebe:",
+  "deliverUx": "Design pensado para o celular",
+  "deliverCart": "Carrinho e pagamento simples",
+  "deliverAdmin": "Painel para gerenciar os pedidos",
+  "techBadge": "Recursos",
+  "techTitle": "O que vem na",
+  "techHighlight": "sua loja",
+  "techDescription": "Tudo o que a loja precisa para funcionar no dia a dia, sem complicação.",
+  "features": {
+    "panel": {
+      "title": "Painel de pedidos",
+      "desc": "Veja e atualize os pedidos em um só lugar."
     },
-    "woocommerce": {
-      "desc": "Flexibilidade WordPress"
+    "shipping": {
+      "title": "Integração com frete",
+      "desc": "Cálculo do frete direto no carrinho."
     },
-    "vtex": {
-      "desc": "Solução Enterprise"
+    "coupons": {
+      "title": "Cupons",
+      "desc": "Crie cupons de desconto quando quiser."
     },
-    "magento": {
-      "desc": "Open Source Robusto"
+    "reports": {
+      "title": "Relatório de vendas",
+      "desc": "Veja quanto vendeu e quais produtos mais saíram."
     },
-    "stripe": {
-      "desc": "Pagamentos Globais"
+    "mobile": {
+      "title": "Loja rápida no celular",
+      "desc": "Layout que funciona bem em qualquer tela."
     },
-    "mercadoPago": {
-      "desc": "Líder na América Latina"
+    "stock": {
+      "title": "Controle de estoque",
+      "desc": "Saiba o que está disponível antes de vender."
     }
   },
-  "ctaTitle": "Pronto para",
-  "ctaHighlight": "Escalar suas Vendas?",
-  "ctaDescription": "Transforme sua ideia em uma máquina de vendas online. Agende uma consultoria gratuita.",
-  "startProject": "Iniciar Projeto Agora"
+  "ctaTitle": "Quer vender",
+  "ctaHighlight": "online?",
+  "ctaDescription": "Conte o que você vende e mostramos o caminho. Respondemos em até 24 horas úteis.",
+  "startProject": "Pedir orçamento"
 }

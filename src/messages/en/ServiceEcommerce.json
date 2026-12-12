@@ -1,93 +1,100 @@
 {
-  "heroTitle": "Sell More with",
-  "heroHighlight": "Digital Intelligence",
-  "heroDescription": "We build high-converting online stores, integrated with the best tools on the market and optimised to scale your sales.",
-  "createStore": "Create My Store",
-  "seeBenefits": "See Benefits",
-  "benefitsBadge": "Advantages",
-  "benefitsTitle": "Why Your Own ",
-  "benefitsHighlight": "E-commerce Store?",
-  "benefitsDescription": "Relying on marketplaces caps your growth. Take full control of your brand, data and profits.",
+  "heroTitle": "An online store to sell",
+  "heroHighlight": "every day",
+  "heroDescription": "We build your online store with payments, shipping and stock working, easy to use on mobile and simple to look after day to day.",
+  "createStore": "Request a quote",
+  "seeBenefits": "See the benefits",
+  "benefitsBadge": "Benefits",
+  "benefitsTitle": "Why have your own",
+  "benefitsHighlight": "online store",
+  "benefitsDescription": "With your own store, your brand and your customers stay with you. Here is what changes in practice.",
   "benefits": {
-    "experience": {
-      "title": "Shopping Experience",
-      "desc": "An intuitive interface designed to reduce friction and lift conversion."
+    "commission": {
+      "title": "No marketplace commission",
+      "desc": "You don't pay commission on sales made through your own website, only the usual payment fees."
+    },
+    "brand": {
+      "title": "Your brand comes first",
+      "desc": "Your name, your colours and your way of serving customers. Shoppers know who they are buying from."
+    },
+    "customers": {
+      "title": "Customers who come back",
+      "desc": "An email list and discount codes to stay in touch with people who have already bought from you."
     },
     "payments": {
-      "title": "Flexible Payments",
-      "desc": "Integration with Stripe, Pagar.me, Mercado Pago and more."
+      "title": "Payment by card and local methods",
+      "desc": "Your customers choose the payment method they prefer."
     },
-    "scalability": {
-      "title": "Scalability",
-      "desc": "Robust architecture built to handle traffic peaks such as Black Friday."
+    "stock": {
+      "title": "Stock under control",
+      "desc": "Add your products and quantities, and know what needs restocking."
     },
-    "inventory": {
-      "title": "Inventory Management",
-      "desc": "Full control of your stock, with alerts and ERP integration."
-    },
-    "security": {
-      "title": "Complete Security",
-      "desc": "SSL, fraud protection, LGPD and PCI DSS compliance."
-    },
-    "logistics": {
-      "title": "Smart Logistics",
-      "desc": "Automatic shipping calculation and integration with carriers."
+    "shipping": {
+      "title": "Shipping calculated upfront",
+      "desc": "Customers see the delivery cost before they check out."
     }
   },
-  "processBadge": "Customer Journey",
-  "processTitle": "From Visitor to ",
-  "processHighlight": "Loyal Customer",
-  "processDescription": "Our methodology focuses on every stage of the journey, guiding each visitor intuitively to purchase.",
+  "processBadge": "Step by step",
+  "processTitle": "How we build",
+  "processHighlight": "your store",
+  "processDescription": "From the first conversation to a live store, you follow every stage and know what comes next.",
   "steps": {
-    "store": {
-      "title": "Online Store",
-      "text": "Responsive design and UX optimised for conversion."
+    "talk": {
+      "title": "Conversation and catalogue",
+      "text": "We learn what you sell and organise your product list."
     },
-    "cart": {
-      "title": "Cart & Checkout",
-      "text": "A simple, secure purchase flow."
+    "design": {
+      "title": "Design and product setup",
+      "text": "We build the look of the store and add your products."
     },
-    "payment": {
-      "title": "Payment Approved",
-      "text": "Multiple payment gateways and fraud prevention."
+    "test": {
+      "title": "Payments, shipping and testing",
+      "text": "We set up payments and shipping, then test a full purchase from start to finish."
     },
-    "delivery": {
-      "title": "Delivery Completed",
-      "text": "Automatic tracking and notifications."
+    "launch": {
+      "title": "Store live and training",
+      "text": "We publish the store and show you how to look after it day to day."
     }
   },
-  "processImageAlt": "E-commerce dashboard",
-  "salesLabel": "Sales Today",
-  "deliverablesTitle": "What we deliver:",
-  "deliverUx": "User-Centred Design (UX/UI)",
-  "deliverCart": "Abandoned Cart Recovery",
-  "deliverAdmin": "Intuitive Admin Dashboard",
-  "techBadge": "Platforms",
-  "techTitle": "Cutting-Edge ",
-  "techHighlight": "Technology",
-  "techDescription": "We integrate your e-commerce store with the most robust platforms and services in the world.",
-  "platforms": {
-    "shopify": {
-      "desc": "Leading Global Platform"
+  "processImageAlt": "Example online store",
+  "panelLabel": "Your dashboard",
+  "panelTitle": "Orders in one place",
+  "deliverablesTitle": "What you get:",
+  "deliverUx": "Design made for mobile",
+  "deliverCart": "Simple cart and payment",
+  "deliverAdmin": "Dashboard to manage orders",
+  "techBadge": "Features",
+  "techTitle": "What comes with",
+  "techHighlight": "your store",
+  "techDescription": "Everything the store needs to run day to day, without fuss.",
+  "features": {
+    "panel": {
+      "title": "Order dashboard",
+      "desc": "See and update orders in one place."
     },
-    "woocommerce": {
-      "desc": "WordPress Flexibility"
+    "shipping": {
+      "title": "Shipping integration",
+      "desc": "Shipping costs calculated directly in the cart."
     },
-    "vtex": {
-      "desc": "Enterprise Solution"
+    "coupons": {
+      "title": "Discount codes",
+      "desc": "Create discount codes whenever you want."
     },
-    "magento": {
-      "desc": "Robust Open Source"
+    "reports": {
+      "title": "Sales reports",
+      "desc": "See how much you sold and which products sold the most."
     },
-    "stripe": {
-      "desc": "Global Payments"
+    "mobile": {
+      "title": "Fast on mobile",
+      "desc": "A layout that works well on any screen."
     },
-    "mercadoPago": {
-      "desc": "Leader in Latin America"
+    "stock": {
+      "title": "Stock control",
+      "desc": "Know what's available before you sell."
     }
   },
-  "ctaTitle": "Ready to ",
-  "ctaHighlight": "Scale Your Sales?",
-  "ctaDescription": "Turn your idea into an online sales machine. Book a free consultation.",
-  "startProject": "Start Your Project Now"
+  "ctaTitle": "Want to sell",
+  "ctaHighlight": "online?",
+  "ctaDescription": "Tell us what you sell and we will show you the way. We reply within 24 working hours.",
+  "startProject": "Request a quote"
 }

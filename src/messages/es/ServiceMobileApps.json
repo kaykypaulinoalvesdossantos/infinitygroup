@@ -1,69 +1,71 @@
 {
-  "heroTitle": "Apps nativas de",
-  "heroHighlight": "Alto rendimiento",
-  "heroDescription": "Transformamos ideas complejas en experiencias móviles fluidas e intuitivas. Aplicaciones que enganchan, convierten y funcionan sin contratiempos.",
-  "startProject": "Iniciar proyecto",
-  "seeTech": "Ver tecnologías",
+  "heroTitle": "Aplicaciones para",
+  "heroHighlight": "su empresa",
+  "heroDescription": "Creamos apps para Android y iPhone que sus clientes o su equipo usan en el día a día, desde el proyecto hasta la publicación en las tiendas.",
+  "startProject": "Pedir presupuesto",
+  "seeTech": "Cómo construimos",
   "processImageAlt": "Desarrollo de aplicaciones",
   "benefitsBadge": "Ventajas",
-  "benefitsTitle": "¿Por qué invertir en una ",
-  "benefitsHighlight": "app móvil?",
-  "benefitsDescription": "Esté en el bolsillo de su cliente las 24 horas del día. Las apps nativas ofrecen funciones que ningún sitio web logra.",
+  "benefitsTitle": "Cuándo tiene sentido",
+  "benefitsHighlight": "una aplicación",
+  "benefitsDescription": "Una app mantiene su empresa a mano en el celular. Sirve tanto a sus clientes como a su equipo.",
   "benefits": {
-    "nativePerformance": {
-      "title": "Rendimiento nativo",
-      "desc": "Acceso directo al hardware del dispositivo para máxima velocidad y fluidez."
+    "pocket": {
+      "title": "Sus clientes con usted en el bolsillo",
+      "desc": "Pedidos, reservas y programas de fidelidad a un toque, siempre a mano."
+    },
+    "notifications": {
+      "title": "Avisos en el teléfono",
+      "desc": "Notificaciones que recuerdan, avisan y traen de vuelta a sus clientes, sin depender solo del correo electrónico."
+    },
+    "team": {
+      "title": "Equipo en la calle, bien organizado",
+      "desc": "Una app interna para que vendedores y técnicos registren visitas, servicios e información en terreno."
     },
     "offline": {
-      "title": "Modo sin conexión",
-      "desc": "Funciones esenciales incluso sin conexión a internet."
+      "title": "Funciona sin internet",
+      "desc": "Puede funcionar sin conexión cuando el proyecto lo requiere, por ejemplo en lugares con señal débil."
     },
     "security": {
-      "title": "Seguridad avanzada",
-      "desc": "Integración con FaceID, TouchID y almacenamiento cifrado."
-    },
-    "engagement": {
-      "title": "Compromiso real",
-      "desc": "Notificaciones push con tasas de apertura cinco veces mayores que el correo electrónico."
-    },
-    "uxui": {
-      "title": "UX/UI premium",
-      "desc": "Interfaces que siguen las guías de diseño de Apple y Google."
+      "title": "Datos más seguros",
+      "desc": "Acceso con FaceID o TouchID y almacenamiento cifrado, cuando el proyecto lo requiere."
     },
     "scalability": {
-      "title": "Escalabilidad",
-      "desc": "Arquitectura modular lista para miles de usuarios."
+      "title": "Crece con su empresa",
+      "desc": "Una estructura ordenada para incorporar nuevas funciones cuando su empresa las necesite."
     }
   },
-  "processBadge": "Metodología",
-  "processTitle": "Del concepto a la ",
-  "processDescription": "Nuestro proceso de desarrollo ágil garantiza entregas rápidas y una calidad de código impecable.",
+  "processBadge": "Cómo trabajamos",
+  "processTitle": "Del concepto a la",
+  "processDescription": "Usted acompaña cada etapa, desde la primera conversación hasta la app en las tiendas.",
   "steps": {
     "discovery": {
-      "title": "Descubrimiento y prototipado",
-      "text": "Definición del alcance y wireframes de alta fidelidad."
+      "title": "Conversación e idea",
+      "text": "Usted nos cuenta lo que necesita. Definimos juntos qué hará la app y qué puede quedar para después."
+    },
+    "prototype": {
+      "title": "Prototipo para su aprobación",
+      "text": "Diseñamos las pantallas antes de programar. Usted las revisa, pide cambios y aprueba antes de seguir."
     },
     "development": {
-      "title": "Desarrollo ágil",
-      "text": "Entregas quincenales para seguir la evolución."
-    },
-    "quality": {
-      "title": "Garantía de calidad",
-      "text": "Pruebas automatizadas en decenas de dispositivos."
+      "title": "Desarrollo con versiones de prueba",
+      "text": "Construimos por etapas y le mostramos versiones de prueba para que siga el avance."
     },
     "launch": {
-      "title": "Lanzamiento y crecimiento",
-      "text": "Publicación en las tiendas de aplicaciones y monitoreo de métricas."
+      "title": "Publicación y soporte",
+      "text": "Publicamos en App Store y Google Play, y seguimos a su lado después del lanzamiento."
     }
   },
-  "mobileDevTitle": "Desarrollo móvil",
+  "mobileDevTitle": "Desarrollo para celular",
   "biometricsTitle": "Biometría",
+  "storesTitle": "App Store y Google Play",
+  "storesText": "Nos encargamos del envío y la revisión en ambas tiendas.",
   "techBadge": "Tecnologías",
-  "techTitle": "Stack ",
-  "techHighlight": "tecnológico",
-  "techDescription": "Utilizamos las herramientas más modernas para lograr un rendimiento nativo y un desarrollo ágil.",
-  "ctaTitle": "¿Tiene una idea para una ",
-  "ctaHighlight": "app?",
-  "ctaDescription": "El mercado móvil crece cada día. No lo deje para después. Hagamos realidad su proyecto.",
-  "talkExpert": "Hablar con un especialista"
+  "techTitle": "Cómo",
+  "techHighlight": "construimos",
+  "techDescription": "Un solo código para Android y iPhone, cuando el proyecto lo permite. Cuando una función necesita la forma nativa de cada sistema, usamos las herramientas propias de cada uno.",
+  "ctaTitle": "¿Tiene una idea para una",
+  "ctaHighlight": "aplicación?",
+  "ctaDescription": "Cuéntenos. Respondemos en un plazo de 24 horas hábiles.",
+  "talkExpert": "Pedir presupuesto"
 }

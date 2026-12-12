@@ -4,11 +4,11 @@ import { motion } from "framer-motion"
 import Link from "next/link"
 import {
   ArrowRight,
-  ShoppingCart,
+  Store,
+  Heart,
+  Users,
   CreditCard,
-  TrendingUp,
   Package,
-  Shield,
   Truck,
   CheckCircle2,
 } from "lucide-react"
@@ -19,28 +19,28 @@ import { OptimizedImage } from '@/components/ui/optimized-image'
 export default function EcommercePage() {
   const t = useTranslations("ServiceEcommerce")
   const benefits = [
-    { icon: <ShoppingCart className="w-6 h-6" />, title: t("benefits.experience.title"), desc: t("benefits.experience.desc") },
+    { icon: <Store className="w-6 h-6" />, title: t("benefits.commission.title"), desc: t("benefits.commission.desc") },
+    { icon: <Heart className="w-6 h-6" />, title: t("benefits.brand.title"), desc: t("benefits.brand.desc") },
+    { icon: <Users className="w-6 h-6" />, title: t("benefits.customers.title"), desc: t("benefits.customers.desc") },
     { icon: <CreditCard className="w-6 h-6" />, title: t("benefits.payments.title"), desc: t("benefits.payments.desc") },
-    { icon: <TrendingUp className="w-6 h-6" />, title: t("benefits.scalability.title"), desc: t("benefits.scalability.desc") },
-    { icon: <Package className="w-6 h-6" />, title: t("benefits.inventory.title"), desc: t("benefits.inventory.desc") },
-    { icon: <Shield className="w-6 h-6" />, title: t("benefits.security.title"), desc: t("benefits.security.desc") },
-    { icon: <Truck className="w-6 h-6" />, title: t("benefits.logistics.title"), desc: t("benefits.logistics.desc") },
+    { icon: <Package className="w-6 h-6" />, title: t("benefits.stock.title"), desc: t("benefits.stock.desc") },
+    { icon: <Truck className="w-6 h-6" />, title: t("benefits.shipping.title"), desc: t("benefits.shipping.desc") },
   ]
 
   const technologies = [
-    { name: "Shopify", desc: t("platforms.shopify.desc") },
-    { name: "WooCommerce", desc: t("platforms.woocommerce.desc") },
-    { name: "VTEX", desc: t("platforms.vtex.desc") },
-    { name: "Magento", desc: t("platforms.magento.desc") },
-    { name: "Stripe", desc: t("platforms.stripe.desc") },
-    { name: "Mercado Pago", desc: t("platforms.mercadoPago.desc") },
+    { name: t("features.panel.title"), desc: t("features.panel.desc") },
+    { name: t("features.shipping.title"), desc: t("features.shipping.desc") },
+    { name: t("features.coupons.title"), desc: t("features.coupons.desc") },
+    { name: t("features.reports.title"), desc: t("features.reports.desc") },
+    { name: t("features.mobile.title"), desc: t("features.mobile.desc") },
+    { name: t("features.stock.title"), desc: t("features.stock.desc") },
   ]
 
   const steps = [
-    { step: "01", title: t("steps.store.title"), text: t("steps.store.text") },
-    { step: "02", title: t("steps.cart.title"), text: t("steps.cart.text") },
-    { step: "03", title: t("steps.payment.title"), text: t("steps.payment.text") },
-    { step: "04", title: t("steps.delivery.title"), text: t("steps.delivery.text") },
+    { step: "01", title: t("steps.talk.title"), text: t("steps.talk.text") },
+    { step: "02", title: t("steps.design.title"), text: t("steps.design.text") },
+    { step: "03", title: t("steps.test.title"), text: t("steps.test.text") },
+    { step: "04", title: t("steps.launch.title"), text: t("steps.launch.text") },
   ]
 
   return (
@@ -180,11 +180,8 @@ export default function EcommercePage() {
                   <OptimizedImage src="/images/ecommerce.webp" alt={t("processImageAlt")} width={600} height={400} className="w-full h-full object-cover" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                   <div className="absolute bottom-6 left-6">
-                    <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full mb-2">{t("salesLabel")}</span>
-                    <h4 className="font-bold text-2xl text-white">R$ 12.450,00</h4>
-                  </div>
-                  <div className="absolute top-6 right-6 bg-success text-success-foreground text-sm font-bold px-3 py-1 rounded-full flex items-center gap-1">
-                    <TrendingUp size={14} /> +15.3%
+                    <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full mb-2">{t("panelLabel")}</span>
+                    <h4 className="font-bold text-2xl text-white">{t("panelTitle")}</h4>
                   </div>
                 </div>
 
