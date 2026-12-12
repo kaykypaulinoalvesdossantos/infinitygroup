@@ -170,7 +170,7 @@ export default function HeroSection() {
             <div className="absolute bottom-0 left-0 right-0 z-30 flex items-end justify-center pointer-events-none">
 
                 {/* Left White Bar Filler */}
-                <div className="flex-1 h-[70px] bg-card -mr-0.5 relative z-20" />
+                <div className="flex-1 h-[70px] bg-muted -mr-0.5 relative z-20" />
 
                 {/* The Curve Itself - Clickable Area */}
                 <div className="relative shrink-0 w-[505px] h-[70px] pointer-events-auto z-10">
@@ -191,7 +191,7 @@ export default function HeroSection() {
                             preserveAspectRatio="none"
                         >
                             <path
-                                className="fill-white"
+                                className="fill-muted"
                                 d="M351,32.6c-55.9,30.1-71.4,32.7-98.2,32.7s-42.3-2.6-98.2-32.7S28,0,28,0H0v70.1h28h449.6h28.1V0h-28.1C477.6,0,407,2.5,351,32.6z"
                             />
                         </svg>
@@ -217,7 +217,7 @@ export default function HeroSection() {
                 </div>
 
                 {/* Right White Bar Filler */}
-                <div className="flex-1 h-[70px] bg-card -ml-0.5 relative z-20" />
+                <div className="flex-1 h-[70px] bg-muted -ml-0.5 relative z-20" />
             </div>
         </section>
     )

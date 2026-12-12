@@ -595,7 +595,7 @@ export default function PortfolioPage() {
                 className="block w-full h-full"
                 preserveAspectRatio="none"
               >
-                <path className="fill-[#F6F6F6]" d="M351,32.6c-55.9,30.1-71.4,32.7-98.2,32.7s-42.3-2.6-98.2-32.7S28,0,28,0H0v70.1h28h449.6h28.1V0h-28.1C477.6,0,407,2.5,351,32.6z" />
+                <path className="fill-background" d="M351,32.6c-55.9,30.1-71.4,32.7-98.2,32.7s-42.3-2.6-98.2-32.7S28,0,28,0H0v70.1h28h449.6h28.1V0h-28.1C477.6,0,407,2.5,351,32.6z" />
               </svg>
               <div className="absolute top-[28px] left-1/2 transform -translate-x-1/2 -translate-y-full">
                 <div className="motion-safe:animate-bounce">
