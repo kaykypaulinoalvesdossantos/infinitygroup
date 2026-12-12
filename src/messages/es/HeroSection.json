@@ -1,18 +1,18 @@
 {
   "slides": {
     "1": {
-      "title": "Transformación Digital Inteligente",
-      "description": "Llevamos su empresa al siguiente nivel con arquitectura de software escalable, inteligencia artificial y diseño premium.",
-      "cta": "Iniciar transformación"
+      "title": "Sitios web que atraen clientes",
+      "description": "Creamos sitios rápidos, atractivos y fáciles de encontrar en Google. Ves una vista previa gratis antes de decidir.",
+      "cta": "Ver cómo funciona"
     },
     "2": {
-      "title": "Soluciones Enterprise de Alto Rendimiento",
-      "description": "Desarrollo robusto para grandes operaciones. Seguridad, rendimiento y confiabilidad para el core de su negocio.",
+      "title": "Sistemas a medida para tu empresa",
+      "description": "CRM, paneles e integraciones hechos para la forma en que tu equipo ya trabaja.",
       "cta": "Conocer soluciones"
     },
     "3": {
-      "title": "Automatización que Genera Resultados",
-      "description": "Reduzca costos operativos y elimine ineficiencias con nuestras soluciones avanzadas de automatización de procesos.",
+      "title": "Automatización que ahorra tiempo",
+      "description": "Atención por WhatsApp y tareas repetitivas que funcionan solas, con IA donde tiene sentido.",
       "cta": "Ver nuestro trabajo"
     }
   },

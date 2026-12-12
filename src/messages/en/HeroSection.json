@@ -1,18 +1,18 @@
 {
   "slides": {
     "1": {
-      "title": "Intelligent Digital Transformation",
-      "description": "We take your business to the next level with scalable software architecture, artificial intelligence and premium design.",
-      "cta": "Start your transformation"
+      "title": "Websites that bring in customers",
+      "description": "We build fast, good-looking websites that are easy to find on Google. You see a free preview before you decide.",
+      "cta": "See how it works"
     },
     "2": {
-      "title": "High-Performance Enterprise Solutions",
-      "description": "Robust development for large-scale operations. Security, performance and reliability for your core business.",
-      "cta": "Explore our solutions"
+      "title": "Bespoke systems for your business",
+      "description": "CRMs, dashboards and integrations built around the way your team already works.",
+      "cta": "Explore solutions"
     },
     "3": {
-      "title": "Automation That Delivers Results",
-      "description": "Cut operating costs and eliminate inefficiencies with our advanced process automation solutions.",
+      "title": "Automation that saves you time",
+      "description": "WhatsApp customer service and repetitive tasks that run on their own, with AI where it makes sense.",
       "cta": "See our work"
     }
   },

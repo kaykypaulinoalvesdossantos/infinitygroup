@@ -36,10 +36,10 @@
   "viewProject": "View project",
   "statTitle": "Built for mobile",
   "statSubtitle": "Fast and easy to use on the phone",
-  "benefitsBadge": "Our Edge",
+  "benefitsBadge": "Why us",
   "benefitsTitle": "Why Choose",
   "benefitsHighlight": "Infinity?",
-  "benefitsDescription": "We do not just deliver code. We deliver a robust, scalable tool for sales and positioning.",
+  "benefitsDescription": "Everything a business website needs to be found and bring in enquiries.",
   "benefits": {
     "globalPresence": {
       "title": "Reachable anywhere",
@@ -67,28 +67,28 @@
     }
   },
   "processBadge": "Process",
-  "processTitle": "From Concept to ",
-  "processHighlight": "Launch",
-  "processDescription": "Our process is agile and transparent. You follow every stage, and we make sure the result exceeds your expectations.",
+  "processTitle": "From first chat",
+  "processHighlight": "to live website",
+  "processDescription": "No jargon and no runaround: you deal with a real person from start to finish.",
   "steps": {
     "briefing": {
-      "title": "Briefing & Strategy",
-      "text": "A deep dive into your business and goals."
+      "title": "A quick chat",
+      "text": "Tell us what you do, where you work and what you want the site to bring in: calls, quote requests or bookings."
     },
     "design": {
-      "title": "UI/UX Design",
-      "text": "High-fidelity prototypes created for your approval."
+      "title": "Preview within 24 hours",
+      "text": "You get a link to a preview with your business name, your services and your reviews."
     },
     "development": {
-      "title": "Full-Code Development",
-      "text": "Clean code built with Next.js and TypeScript."
+      "title": "Tweaks your way",
+      "text": "Tell us what to change in the text, photos and colours, and we adjust it."
     },
     "testDeploy": {
-      "title": "Testing & Deployment",
-      "text": "Rigorous testing and launch into production."
+      "title": "Your site goes live",
+      "text": "Once you approve it, we publish the site and check everything on mobile and desktop."
     }
   },
-  "performanceTitle": "High-Performance Code",
+  "performanceTitle": "Fast and secure",
   "ctaTitle": "Want to see how",
   "ctaHighlight": "your site would look?",
   "ctaDescription": "Request your free preview. Within 24 hours you get the link.",

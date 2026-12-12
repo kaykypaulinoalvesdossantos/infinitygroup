@@ -39,7 +39,7 @@
   "benefitsBadge": "Diferenciais",
   "benefitsTitle": "Por que escolher a",
   "benefitsHighlight": "Infinity?",
-  "benefitsDescription": "Não entregamos apenas código. Entregamos uma ferramenta de vendas e posicionamento robusta e escalável.",
+  "benefitsDescription": "Tudo o que um site de empresa precisa para ser encontrado e gerar contatos.",
   "benefits": {
     "globalPresence": {
       "title": "Acessível de qualquer lugar",
@@ -67,28 +67,28 @@
     }
   },
   "processBadge": "Processo",
-  "processTitle": "Do Conceito ao",
-  "processHighlight": "Lançamento",
-  "processDescription": "Nosso processo é ágil e transparente. Você acompanha cada etapa, garantindo que o resultado supere suas expectativas.",
+  "processTitle": "Do primeiro contato",
+  "processHighlight": "ao site no ar",
+  "processDescription": "Sem enrolação: você fala com uma pessoa de verdade do começo ao fim.",
   "steps": {
     "briefing": {
-      "title": "Briefing & Estratégia",
-      "text": "Análise profunda do seu negócio e objetivos."
+      "title": "Conversa rápida",
+      "text": "Você conta o que faz, onde atende e o que quer que o site traga: ligações, orçamentos ou agendamentos."
     },
     "design": {
-      "title": "UI/UX Design",
-      "text": "Criação de protótipos de alta fidelidade para aprovação."
+      "title": "Prévia em até 24 horas",
+      "text": "Você recebe o link de uma prévia com o seu nome, seus serviços e suas avaliações."
     },
     "development": {
-      "title": "Desenvolvimento Full-Code",
-      "text": "Programação limpa com Next.js e TypeScript."
+      "title": "Ajustes do seu jeito",
+      "text": "Você diz o que mudar em textos, fotos e cores, e a gente ajusta."
     },
     "testDeploy": {
-      "title": "Testes & Deploy",
-      "text": "Validação rigorosa e publicação em produção."
+      "title": "Site no ar",
+      "text": "Depois da sua aprovação, publicamos o site e conferimos tudo no celular e no computador."
     }
   },
-  "performanceTitle": "Código de Alta Performance",
+  "performanceTitle": "Rápido e seguro",
   "ctaTitle": "Quer ver como ficaria",
   "ctaHighlight": "o seu site?",
   "ctaDescription": "Peça sua prévia grátis. Em até 24 horas você recebe o link.",

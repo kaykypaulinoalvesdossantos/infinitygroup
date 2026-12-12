@@ -39,7 +39,7 @@
   "benefitsBadge": "Diferenciales",
   "benefitsTitle": "¿Por qué elegir a ",
   "benefitsHighlight": "Infinity?",
-  "benefitsDescription": "No entregamos solo código. Entregamos una herramienta sólida y escalable de ventas y posicionamiento.",
+  "benefitsDescription": "Todo lo que un sitio de empresa necesita para ser encontrado y generar contactos.",
   "benefits": {
     "globalPresence": {
       "title": "Accesible desde cualquier lugar",
@@ -67,28 +67,28 @@
     }
   },
   "processBadge": "Proceso",
-  "processTitle": "Del concepto al ",
-  "processHighlight": "lanzamiento",
-  "processDescription": "Nuestro proceso es ágil y transparente. Usted acompaña cada etapa y garantizamos que el resultado supere sus expectativas.",
+  "processTitle": "Del primer contacto",
+  "processHighlight": "al sitio publicado",
+  "processDescription": "Sin rodeos: hablas con una persona real de principio a fin.",
   "steps": {
     "briefing": {
-      "title": "Briefing y estrategia",
-      "text": "Análisis profundo de su negocio y sus objetivos."
+      "title": "Una charla rápida",
+      "text": "Nos cuentas a qué te dedicas, dónde trabajas y qué quieres que traiga el sitio: llamadas, presupuestos o reservas."
     },
     "design": {
-      "title": "Diseño UI/UX",
-      "text": "Creación de prototipos de alta fidelidad para su aprobación."
+      "title": "Vista previa en 24 horas",
+      "text": "Recibes el enlace de una vista previa con tu nombre, tus servicios y tus reseñas."
     },
     "development": {
-      "title": "Desarrollo full-code",
-      "text": "Programación limpia con Next.js y TypeScript."
+      "title": "Ajustes a tu gusto",
+      "text": "Nos dices qué cambiar en textos, fotos y colores, y lo ajustamos."
     },
     "testDeploy": {
-      "title": "Pruebas y despliegue",
-      "text": "Validación rigurosa y publicación en producción."
+      "title": "Sitio publicado",
+      "text": "Cuando lo apruebas, publicamos el sitio y revisamos todo en el móvil y en el ordenador."
     }
   },
-  "performanceTitle": "Código de alto rendimiento",
+  "performanceTitle": "Rápido y seguro",
   "ctaTitle": "¿Quiere ver cómo quedaría",
   "ctaHighlight": "su sitio?",
   "ctaDescription": "Pida su vista previa gratis. En hasta 24 horas recibe el enlace.",

@@ -4,14 +4,14 @@ import { useState, useEffect, useRef } from "react"
 import Link from "next/link"
 import Image from "next/image"
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion"
-import { ArrowRight, MessageCircle } from "lucide-react"
+import { ArrowRight } from "lucide-react"
 import { useTranslations } from "next-intl"
 
 const slides = [
     {
         id: 1,
-        ctaLink: "https://wa.me/5511945332464",
-        image: "/images/home-page/grok-video-f45cdb8e-36a8-4d57-8ffb-23fed21fefb0-poster.webp",
+        ctaLink: "/servicos/websites",
+        image: "/images/home-page/grok-video-66a5cf4c-482d-4ba5-8161-f9438b5056f7-poster.webp",
         gradient: "bg-gradient-to-b from-blue-950/90 via-blue-950/75 to-blue-950/60 md:bg-gradient-to-r md:from-blue-950/90 md:via-blue-900/50 md:to-transparent"
     },
     {
@@ -23,7 +23,7 @@ const slides = [
     {
         id: 3,
         ctaLink: "/portfolio",
-        image: "/images/home-page/grok-video-66a5cf4c-482d-4ba5-8161-f9438b5056f7-poster.webp",
+        image: "/images/home-page/grok-video-f45cdb8e-36a8-4d57-8ffb-23fed21fefb0-poster.webp",
         gradient: "bg-gradient-to-b from-indigo-950/90 via-indigo-950/75 to-indigo-950/60 md:bg-gradient-to-r md:from-indigo-950/90 md:via-indigo-900/50 md:to-transparent"
     }
 ]
@@ -136,7 +136,6 @@ export default function HeroSection() {
                             href={slide.ctaLink}
                             className="btn-premium group w-full text-base sm:w-auto sm:text-lg"
                         >
-                            {slide.id === 1 && <MessageCircle className="w-5 h-5" />}
                             {t(`slides.${slide.id}.cta`)}
                             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                         </Link>
