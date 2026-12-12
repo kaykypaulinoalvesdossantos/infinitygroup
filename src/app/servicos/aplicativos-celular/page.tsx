@@ -13,6 +13,7 @@ import {
   Fingerprint,
   Star,
 } from "lucide-react"
+import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from '@/components/ui/optimized-image'
 import { TbBrandReactNative, TbBrandKotlin } from "react-icons/tb"
@@ -20,13 +21,14 @@ import { SiSwift, SiFlutter, SiFirebase } from "react-icons/si"
 import { FaApple, FaAndroid } from "react-icons/fa"
 
 export default function AplicativosCelularPage() {
+  const t = useTranslations("ServiceMobileApps")
   const benefits = [
-    { icon: <Zap className="w-6 h-6" />, title: "Performance Nativa", desc: "Acesso direto ao hardware do dispositivo para máxima velocidade e fluidez." },
-    { icon: <Globe className="w-6 h-6" />, title: "Modo Offline", desc: "Funcionalidades vitais mesmo sem conexão com a internet." },
-    { icon: <Lock className="w-6 h-6" />, title: "Segurança Avançada", desc: "Integração com FaceID, TouchID e armazenamento criptografado." },
-    { icon: <Bell className="w-6 h-6" />, title: "Engajamento Real", desc: "Push Notifications com taxas de abertura 5x maiores que e-mail." },
-    { icon: <Layers className="w-6 h-6" />, title: "UX/UI Premium", desc: "Interfaces seguindo as diretrizes de design Apple e Google." },
-    { icon: <RefreshCw className="w-6 h-6" />, title: "Escalabilidade", desc: "Arquitetura modular pronta para milhares de usuários." },
+    { icon: <Zap className="w-6 h-6" />, title: t("benefits.nativePerformance.title"), desc: t("benefits.nativePerformance.desc") },
+    { icon: <Globe className="w-6 h-6" />, title: t("benefits.offline.title"), desc: t("benefits.offline.desc") },
+    { icon: <Lock className="w-6 h-6" />, title: t("benefits.security.title"), desc: t("benefits.security.desc") },
+    { icon: <Bell className="w-6 h-6" />, title: t("benefits.engagement.title"), desc: t("benefits.engagement.desc") },
+    { icon: <Layers className="w-6 h-6" />, title: t("benefits.uxui.title"), desc: t("benefits.uxui.desc") },
+    { icon: <RefreshCw className="w-6 h-6" />, title: t("benefits.scalability.title"), desc: t("benefits.scalability.desc") },
   ]
 
   const technologies = [
@@ -38,10 +40,10 @@ export default function AplicativosCelularPage() {
   ]
 
   const steps = [
-    { step: "01", title: "Descoberta e Prototipagem", text: "Definição de escopo e Wireframes de alta fidelidade." },
-    { step: "02", title: "Desenvolvimento Ágil", text: "Entregas quinzenais para acompanhar a evolução." },
-    { step: "03", title: "Garantia de Qualidade", text: "Testes automatizados em dezenas de dispositivos." },
-    { step: "04", title: "Lançamento e Crescimento", text: "Publicação nas lojas e monitoramento de métricas." },
+    { step: "01", title: t("steps.discovery.title"), text: t("steps.discovery.text") },
+    { step: "02", title: t("steps.development.title"), text: t("steps.development.text") },
+    { step: "03", title: t("steps.quality.title"), text: t("steps.quality.text") },
+    { step: "04", title: t("steps.launch.title"), text: t("steps.launch.text") },
   ]
 
   return (
@@ -73,22 +75,22 @@ export default function AplicativosCelularPage() {
             </div>
 
             <h1 className="font-bold text-5xl lg:text-7xl text-white mb-8 leading-tight drop-shadow-lg">
-              Apps Nativos de <br />
-              <span className="text-primary">Alta Performance</span>
+              {t("heroTitle")} <br />
+              <span className="text-primary">{t("heroHighlight")}</span>
             </h1>
             <p className="text-xl text-slate-200 font-medium mb-12 leading-relaxed max-w-2xl mx-auto drop-shadow-md">
-              Transformamos ideias complexas em experiências mobile fluidas e intuitivas. Aplicativos que engajam, convertem e rodam suavemente.
+              {t("heroDescription")}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary-hover text-primary-foreground font-bold h-14 px-10 rounded-xl shadow-lg shadow-blue-500/30 text-lg border-0">
                 <Link href="/orcamento">
-                  Iniciar Projeto <ArrowRight className="ml-2" />
+                  {t("startProject")} <ArrowRight className="ml-2" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 hover:text-white font-bold h-14 px-10 rounded-xl text-lg">
                 <Link href="#tecnologias">
-                  Ver Tecnologias
+                  {t("seeTech")}
                 </Link>
               </Button>
             </div>
@@ -120,13 +122,13 @@ export default function AplicativosCelularPage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-              Vantagens
+              {t("benefitsBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Por que investir em um <span className="text-primary">App Mobile?</span>
+              {t("benefitsTitle")} <span className="text-primary">{t("benefitsHighlight")}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Esteja no bolso do seu cliente 24 horas por dia. Apps nativos oferecem recursos que nenhum site consegue.
+              {t("benefitsDescription")}
             </p>
           </div>
 
@@ -159,13 +161,13 @@ export default function AplicativosCelularPage() {
             {/* Steps */}
             <div>
               <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-                Metodologia
+                {t("processBadge")}
               </span>
               <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-8">
-                Do Conceito à <span className="text-primary">App Store</span>
+                {t("processTitle")} <span className="text-primary">App Store</span>
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed mb-10">
-                Nossa esteira de desenvolvimento ágil garante entregas rápidas e qualidade de código impecável.
+                {t("processDescription")}
               </p>
 
               <div className="space-y-6">
@@ -188,11 +190,11 @@ export default function AplicativosCelularPage() {
               <div className="grid grid-cols-2 gap-4">
                 {/* Main Image */}
                 <div className="col-span-2 relative h-[280px] rounded-2xl overflow-hidden shadow-xl">
-                  <OptimizedImage src="/images/coceitoapp.webp" alt="Desenvolvimento de aplicativos" width={600} height={400} className="w-full h-full object-cover" />
+                  <OptimizedImage src="/images/coceitoapp.webp" alt={t("processImageAlt")} width={600} height={400} className="w-full h-full object-cover" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                   <div className="absolute bottom-6 left-6">
                     <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full mb-2">React Native</span>
-                    <h4 className="font-bold text-xl text-white">Desenvolvimento Mobile</h4>
+                    <h4 className="font-bold text-xl text-white">{t("mobileDevTitle")}</h4>
                   </div>
                 </div>
 
@@ -212,7 +214,7 @@ export default function AplicativosCelularPage() {
                 {/* Feature Card */}
                 <div className="bg-background p-6 rounded-2xl border border-border">
                   <Fingerprint className="w-10 h-10 text-primary mb-4" />
-                  <h4 className="font-bold text-lg text-foreground mb-2">Biometria</h4>
+                  <h4 className="font-bold text-lg text-foreground mb-2">{t("biometricsTitle")}</h4>
                   <p className="text-sm text-muted-foreground">FaceID & TouchID</p>
                 </div>
               </div>
@@ -226,13 +228,13 @@ export default function AplicativosCelularPage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-              Tecnologias
+              {t("techBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Stack <span className="text-primary">Tecnológico</span>
+              {t("techTitle")} <span className="text-primary">{t("techHighlight")}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Utilizamos as ferramentas mais modernas para performance nativa e desenvolvimento ágil.
+              {t("techDescription")}
             </p>
           </div>
 
@@ -261,13 +263,13 @@ export default function AplicativosCelularPage() {
 
             <div className="relative z-10 max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
-                Tem uma ideia de <span className="text-primary">App?</span>
+                {t("ctaTitle")} <span className="text-primary">{t("ctaHighlight")}</span>
               </h2>
               <p className="text-lg text-slate-200 mb-10 leading-relaxed">
-                O mercado mobile cresce todos os dias. Não deixe para depois. Vamos tirar seu projeto do papel.
+                {t("ctaDescription")}
               </p>
               <Button asChild size="lg" className="bg-card text-primary hover:bg-muted font-bold h-auto min-h-14 md:h-16 w-full sm:w-auto whitespace-normal px-6 md:px-12 rounded-xl text-lg md:text-xl shadow-2xl">
-                <Link href="/orcamento">Falar com Especialista <ArrowRight className="ml-2" /></Link>
+                <Link href="/orcamento">{t("talkExpert")} <ArrowRight className="ml-2" /></Link>
               </Button>
             </div>
           </div>

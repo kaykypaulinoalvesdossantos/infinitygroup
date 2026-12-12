@@ -1,0 +1,55 @@
+{
+  "ui": {
+    "getStarted": "Comenzar ahora",
+    "viewDemo": "Ver demostración",
+    "heroImageAlt": "Equipo usando el panel de Infinity CRM",
+    "floatingStat": "Aumento promedio en la conversión de ventas",
+    "featuresTitle": "Todo lo que necesitas en un solo lugar",
+    "featuresLead": "Una suite completa de herramientas diseñada específicamente para la realidad de las operadoras de telecomunicaciones.",
+    "changeEyebrow": "¿Por qué cambiar?",
+    "changeTitle": "La evolución de tu operación",
+    "traditional": "Operación tradicional",
+    "withInfinity": "Con Infinity CRM",
+    "finalTitle": "¿Listo para escalar tus resultados?",
+    "finalText": "Prueba la plataforma que está revolucionando el mercado de telecomunicaciones.",
+    "requestDemo": "Solicitar demostración"
+  },
+  "products": {
+    "infinity-crm": {
+      "description": "Centraliza ventas, comisiones y leads en una sola plataforma. Infinity CRM es la solución definitiva para revendedores que quieren crecer con organización y previsibilidad.",
+      "stats": [
+        { "number": "2.500+", "label": "Ventas/mes" },
+        { "number": "45%", "label": "Aumento en conversión" },
+        { "number": "15h", "label": "Ahorro semanal" },
+        { "number": "3 días", "label": "Reducción en el BKO" }
+      ],
+      "features": [
+        { "title": "Gestión de equipos", "description": "Entorno dedicado para cada vendedor, con control de jerarquía, metas y comisiones automáticas." },
+        { "title": "Automatización de ventas", "description": "Flujos de trabajo inteligentes que avisan sobre seguimientos, renovaciones y oportunidades de upsell." },
+        { "title": "BKO integrado", "description": "Conecta ventas y back office en un único flujo. Elimina las hojas de cálculo y los errores de comunicación manual." },
+        { "title": "Gestión financiera", "description": "Control completo de cuentas por cobrar, pagos de comisiones y flujo de caja de la operación." },
+        { "title": "Seguridad de datos", "description": "Protección total de tu base de clientes con niveles de acceso granulares y registros de auditoría." },
+        { "title": "Multioperadora", "description": "Gestiona Vivo, Claro, Tim y otras operadoras en una única interfaz estandarizada." }
+      ],
+      "beforeAfter": {
+        "before": [
+          "Hojas de cálculo desorganizadas y descentralizadas",
+          "Leads perdidos por falta de seguimiento",
+          "BKO sin visibilidad del estado real",
+          "Comisiones calculadas manualmente",
+          "Los informes tardan días en generarse",
+          "Dificultad para gestionar varias operadoras"
+        ],
+        "after": [
+          "Sistema centralizado y 100% automatizado",
+          "Agendamientos y recordatorios inteligentes",
+          "Estado en tiempo real con historial",
+          "Cálculo automático de comisiones",
+          "Paneles instantáneos 24/7",
+          "Configuración por operadora"
+        ]
+      },
+      "benefits": ["Configuración en 24 h", "Sin permanencia", "Soporte 24/7", "Migración gratuita"]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "badge": "Trabajemos juntos",
+  "title": "Solicite un",
+  "titleHighlight": "presupuesto",
+  "intro": "Complete el formulario a continuación para recibir una consultoría técnica inicial y una propuesta personalizada para su negocio.",
+  "contactTitle": "Hable con nosotros",
+  "phone": "Teléfono",
+  "startChat": "Iniciar conversación",
+  "email": "Correo electrónico",
+  "location": "Ubicación",
+  "locationValue": "São Paulo, SP - Brasil",
+  "socialAria": "Infinity Groups en {network}",
+  "guaranteeTitle": "Garantía Infinity",
+  "guarantee1": "Respuesta en hasta 24 horas hábiles",
+  "guarantee2": "NDA y confidencialidad absoluta",
+  "guarantee3": "Especialistas senior",
+  "personalData": "Sus datos",
+  "aboutProject": "Sobre el proyecto",
+  "fullName": "Nombre completo",
+  "fullNamePlaceholder": "Ingrese su nombre",
+  "corporateEmail": "Correo corporativo",
+  "phoneLabel": "WhatsApp / Teléfono",
+  "projectType": "Tipo de proyecto",
+  "selectPlaceholder": "Seleccione...",
+  "projectTypes": {
+    "website": "Sitio web / Landing page",
+    "ecommerce": "E-commerce",
+    "mobile-app": "Aplicación móvil",
+    "system": "Sistema web / Dashboard",
+    "automation": "Automatización / IA"
+  },
+  "investment": "Inversión estimada",
+  "budgets": {
+    "low": {
+      "label": "Hasta R$ 5k",
+      "desc": "Proyectos iniciales"
+    },
+    "medium": {
+      "label": "R$ 5k - R$ 15k",
+      "desc": "Proyectos robustos"
+    },
+    "high": {
+      "label": "Más de R$ 15k",
+      "desc": "Gran escala"
+    }
+  },
+  "challengeDescription": "Describa el desafío",
+  "descriptionPlaceholder": "Describa los objetivos principales, las funcionalidades deseadas y referencias...",
+  "sending": "Enviando su solicitud...",
+  "submit": "Solicitar propuesta gratuita",
+  "privacy": "Sus datos están protegidos. No enviamos spam.",
+  "successTitle": "¡Solicitud recibida!",
+  "successText": "Gracias por su interés. Nuestro equipo técnico ya fue notificado y se pondrá en contacto pronto.",
+  "newQuote": "Enviar otra solicitud",
+  "errorTitle": "Error al enviar",
+  "errorText": "No pudimos enviar su solicitud en este momento. Por favor, revise su conexión.",
+  "retry": "Intentar de nuevo",
+  "errors": {
+    "projectType": "Seleccione el tipo de proyecto.",
+    "phone": "Ingrese un teléfono válido con código de área, ej.: (11) 99999-9999."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Proyectos que generaron resultados",
+  "subtitle": "Cada proyecto es único, desarrollado para resolver desafíos específicos del negocio.",
+  "challenge": "Desafío",
+  "solution": "Solución",
+  "result": "Resultado",
+  "viewCase": "Ver caso completo",
+  "viewAll": "Ver todos los proyectos",
+  "projects": {
+    "1": {
+      "title": "Plataforma de gestión empresarial",
+      "industry": "Consultoría",
+      "challenge": "Automatizar procesos manuales e integrar datos de múltiples fuentes.",
+      "solution": "Desarrollamos una plataforma web a medida con paneles en tiempo real e integraciones vía API.",
+      "result": "Reducción del 60% en el tiempo de las operaciones administrativas."
+    },
+    "2": {
+      "title": "E-commerce B2B",
+      "industry": "Comercio minorista",
+      "challenge": "Crear una tienda virtual enfocada en ventas corporativas con gestión de pedidos complejos.",
+      "solution": "Plataforma e-commerce con sistema de cotizaciones, aprobaciones e integración con ERP.",
+      "result": "Aumento del 120% en las ventas online durante el primer año."
+    },
+    "3": {
+      "title": "Aplicación móvil para field service",
+      "industry": "Telecomunicaciones",
+      "challenge": "Movilizar equipos de campo con acceso offline y sincronización de datos.",
+      "solution": "App híbrida para Android e iOS con funciones offline y geolocalización.",
+      "result": "Mejora del 45% en la eficiencia operativa de los equipos."
+    }
+  }
+}

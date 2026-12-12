@@ -2,14 +2,16 @@
 
 import { motion } from "framer-motion"
 import { Building2, Smartphone, Hospital, ShoppingCart, Headphones } from "lucide-react"
+import { useTranslations } from "next-intl"
 
 export default function TrustSection() {
+    const t = useTranslations("TrustSection")
     const segments = [
-        { name: "Tecnologia", icon: <Smartphone className="h-6 w-6" /> },
-        { name: "Telecom", icon: <Headphones className="h-6 w-6" /> },
-        { name: "Saúde", icon: <Hospital className="h-6 w-6" /> },
-        { name: "Varejo", icon: <ShoppingCart className="h-6 w-6" /> },
-        { name: "Serviços", icon: <Building2 className="h-6 w-6" /> },
+        { key: "technology", icon: <Smartphone className="h-6 w-6" /> },
+        { key: "telecom", icon: <Headphones className="h-6 w-6" /> },
+        { key: "health", icon: <Hospital className="h-6 w-6" /> },
+        { key: "retail", icon: <ShoppingCart className="h-6 w-6" /> },
+        { key: "services", icon: <Building2 className="h-6 w-6" /> },
     ]
 
     return (
@@ -24,10 +26,10 @@ export default function TrustSection() {
                     className="text-center mb-12"
                 >
                     <p className="text-sm font-semibold text-corporate-blue uppercase tracking-wide mb-2">
-                        Confiança Corporativa
+                        {t("eyebrow")}
                     </p>
                     <h2 className="text-3xl font-bold text-corporate-black">
-                        Empresas que confiam em soluções digitais
+                        {t("title")}
                     </h2>
                 </motion.div>
 
@@ -52,7 +54,7 @@ export default function TrustSection() {
                                 {segment.icon}
                             </div>
                             <span className="text-sm font-semibold text-corporate-black text-center">
-                                {segment.name}
+                                {t(`segments.${segment.key}`)}
                             </span>
                         </motion.div>
                     ))}
@@ -66,7 +68,7 @@ export default function TrustSection() {
                     viewport={{ once: true }}
                     className="text-center text-sm text-corporate-textLight mt-8"
                 >
-                    Atendemos empresas de diversos segmentos com soluções personalizadas
+                    {t("note")}
                 </motion.p>
             </div>
         </section>

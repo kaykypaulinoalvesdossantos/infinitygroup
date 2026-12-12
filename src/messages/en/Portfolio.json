@@ -1,0 +1,115 @@
+{
+  "skipToCases": "Skip to case studies",
+  "heroTitle": "Our",
+  "heroHighlight": "Masterpieces",
+  "heroText": "We turn complex challenges into high-impact digital solutions. Explore the case studies shaping the market.",
+  "filters": {
+    "all": "All Projects",
+    "website": "Web Platforms",
+    "ecommerce": "E-commerce",
+    "mobile": "Mobile Apps"
+  },
+  "successBadge": "Success Story",
+  "impact": "Impact",
+  "viewCase": "View case study: {title}",
+  "emptyTitle": "No projects found",
+  "emptyText": "Try selecting another filter category.",
+  "ctaTitle": "Could your business be our next",
+  "ctaHighlight": "Success Story?",
+  "ctaText": "We do not just build software. We build digital assets that generate real value for your business.",
+  "ctaButton": "Start a Project",
+  "items": {
+    "noble-smoke": {
+      "fullDescription": "Online store for a high-end tobacconist. The site showcases catalogues for cigars, hookahs, flavours and accessories, with a look built around luxury and exclusivity.",
+      "results": "+120% in monthly sales"
+    },
+    "union-du-pain": {
+      "fullDescription": "Corporate website and digital catalogue for an artisan French bakery. The site highlights naturally leavened breads, viennoiserie and traditional baking methods.",
+      "results": "+200% in online orders"
+    },
+    "terapia-do-bolo": {
+      "fullDescription": "An online showcase for homemade and artisan cakes. The focus is on simplicity, flavour and the fond memories a good cake with coffee can bring.",
+      "results": "Reduced customer service time"
+    },
+    "agd": {
+      "fullDescription": "Corporate website presenting the services and expertise of AGD. The focus is on credibility, service portfolio and attracting B2B clients.",
+      "results": "+50% in qualified lead generation"
+    },
+    "arte-formatti": {
+      "fullDescription": "Portfolio and corporate website for a joinery workshop and bespoke furniture company. The site highlights finish quality, completed projects and the range of styles.",
+      "results": "+80% of quotes converted into projects"
+    },
+    "grippa-spa": {
+      "fullDescription": "Website for a spa and wellness centre. It presents massage services, aesthetic treatments and relaxation therapies, focused on the calm of the space.",
+      "results": "+150% in bookings made through the site"
+    },
+    "masa-viva": {
+      "fullDescription": "Website for a pizzeria focused on natural fermentation (Masa Viva) and carefully selected ingredients. It showcases the menu, the artisan technique and the restaurant atmosphere.",
+      "results": "Growth in direct orders"
+    },
+    "jaco-academia": {
+      "fullDescription": "Website for a gym, presenting its membership plans, the classes on offer (weight training, group classes) and the facilities.",
+      "results": "+20% in new memberships"
+    },
+    "marcenaria-ee": {
+      "fullDescription": "Website focused on presenting the services of a traditional joinery workshop committed to quality. It showcases the portfolio of kitchens, cabinets, wardrobes and panelling.",
+      "results": "Steady growth in B2C client acquisition"
+    },
+    "mx-performance": {
+      "fullDescription": "Online store for sports supplements, focused on high-quality products such as whey protein, creatine and pre-workouts, designed to boost the performance of athletes.",
+      "results": "+150% in online sales"
+    },
+    "hera-verde": {
+      "fullDescription": "Corporate website for a landscaping shop and service, presenting its products, services and plant care tips, with a natural and relaxing look.",
+      "results": "+200% in quote requests"
+    },
+    "terra-nova": {
+      "fullDescription": "Website for the Terra Nova restaurant, highlighting the menu and the welcoming atmosphere and making bookings easy. It focuses on local cuisine made with carefully selected ingredients.",
+      "results": "+80% in advance bookings"
+    },
+    "cafe-porque-sou-cult": {
+      "fullDescription": "Online presence for a specialty coffee shop, showcasing its selected beans, drinks menu and the shop's cosy, cult atmosphere.",
+      "results": "Top placement in local searches"
+    },
+    "the-coffee": {
+      "fullDescription": "Landing page for The Coffee SS, built around a fast-paced, modern lifestyle and showcasing the menu and the convenience of ordering and collecting.",
+      "results": "+60% in mobile visits"
+    },
+    "cao-della": {
+      "fullDescription": "Online store for the luxury pet market, offering accessories, beds and care items with exclusive designs for dogs.",
+      "results": "+300% monthly growth"
+    },
+    "sentimental-cafe": {
+      "fullDescription": "Website for Sentimental Café, showcasing its coffee and homemade sweets menu in a space focused on customer comfort and wellbeing.",
+      "results": "Strong community engagement"
+    },
+    "saint-german": {
+      "fullDescription": "Corporate website for the Saint German artisan bakery, presenting its range of breads and sweets and accepting special orders for events.",
+      "results": "-50% in service time"
+    },
+    "acc-telecom": {
+      "fullDescription": "Complete digital restructuring focused on SEO and B2B lead conversion for the telecommunications sector.",
+      "results": "+200% in qualified leads"
+    },
+    "super-telecom": {
+      "fullDescription": "A centralised platform for managing plans, self-service and digital fibre optic sales.",
+      "results": "40% reduction in CAC"
+    },
+    "emilie-banko": {
+      "fullDescription": "Premium shopping experience with real-time stock integration and a transparent checkout.",
+      "results": "+300% in online revenue"
+    },
+    "grupoatk": {
+      "fullDescription": "Corporate portal to consolidate the brand and present an enterprise services portfolio.",
+      "results": "Consolidated brand authority"
+    },
+    "jh-telecom": {
+      "fullDescription": "High-conversion landing pages integrated with the sales team's funnel.",
+      "results": "+150% sales pipeline"
+    },
+    "bko-consultoria": {
+      "fullDescription": "A unified system that lets consultants manage offers from multiple operators in a single interface.",
+      "results": "Operational centralisation"
+    }
+  }
+}

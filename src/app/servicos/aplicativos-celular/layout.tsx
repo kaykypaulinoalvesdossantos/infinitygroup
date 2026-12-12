@@ -1,10 +1,10 @@
+import { getTranslations } from "next-intl/server"
 import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = createPageMetadata(
-  "Desenvolvimento de aplicativos mobile",
-  "Aplicativos iOS e Android com experiência fluida, arquitetura escalável e integração aos sistemas do seu negócio.",
-  "/servicos/aplicativos-celular",
-)
+export async function generateMetadata() {
+  const t = await getTranslations("ServiceMeta")
+  return createPageMetadata(t("aplicativos-celular.title"), t("aplicativos-celular.description"), "/servicos/aplicativos-celular")
+}
 
 export default function AplicativosLayout({ children }: { children: React.ReactNode }) {
   return children

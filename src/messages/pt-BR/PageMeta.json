@@ -1,0 +1,26 @@
+{
+  "loja": {
+    "title": "Loja NFC",
+    "description": "Cartões de visita NFC, plaquinhas NFC e brindes personalizados. Escolha os produtos e faça seu pedido direto pelo WhatsApp."
+  },
+  "marketing": {
+    "title": "Marketing digital orientado a dados",
+    "description": "Estratégia, mídia, conteúdo e tecnologia conectados para aumentar aquisição, conversão e previsibilidade comercial."
+  },
+  "orcamento": {
+    "title": "Solicite um orçamento",
+    "description": "Conte seu desafio para a Infinity Groups e receba uma avaliação técnica inicial para seu site, sistema, aplicativo, e-commerce ou automação."
+  },
+  "portfolio": {
+    "title": "Portfólio e cases de sucesso",
+    "description": "Explore sites, sistemas, aplicativos e automações desenvolvidos pela Infinity Groups para empresas de diferentes setores."
+  },
+  "produtos": {
+    "title": "Produtos digitais",
+    "description": "Conheça os produtos proprietários da Infinity Groups para automatizar vendas, organizar operações e acompanhar resultados em tempo real."
+  },
+  "sobre": {
+    "title": "Sobre a Infinity Groups",
+    "description": "Conheça a Infinity Groups, nossa forma de trabalhar e como transformamos desafios empresariais em produtos digitais seguros e escaláveis."
+  }
+}

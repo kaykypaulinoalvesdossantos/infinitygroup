@@ -1,0 +1,74 @@
+{
+  "heroHighlight": "Automate",
+  "heroLine1": "the grind.",
+  "heroLine2": "Scale Your Profit.",
+  "heroDescription": "Let your bots work 24/7 while you focus on growth. Integrate CRM, ERP and marketing into one seamless flow.",
+  "requestAnalysis": "Request an Analysis",
+  "seeBenefits": "See Benefits",
+  "benefitsBadge": "Benefits",
+  "benefitsTitle": "Where Do You",
+  "benefitsHighlight": "Win?",
+  "benefitsDescription": "Every minute spent copying data is a minute not spent selling. Let us transform your operation.",
+  "benefits": {
+    "hours": {
+      "title": "30+ Hours a Week",
+      "desc": "Stop the copy and paste and focus on strategy. Your team will thank you."
+    },
+    "humanError": {
+      "title": "Zero Human Error",
+      "desc": "Bots do not tire, mistype or take holidays."
+    },
+    "realtime": {
+      "title": "Real-Time Data",
+      "desc": "Dashboards updated automatically with every sale or lead."
+    },
+    "ai": {
+      "title": "Integrated AI",
+      "desc": "Chatbots, data classification and predictive analysis with OpenAI."
+    },
+    "scalability": {
+      "title": "Scalability",
+      "desc": "Processes that grow with your business without adding headcount."
+    },
+    "integration": {
+      "title": "Full Integration",
+      "desc": "Connect CRM, ERP, marketing and finance in one continuous flow."
+    }
+  },
+  "processBadge": "Methodology",
+  "processTitle": "We Map, Design and ",
+  "processHighlight": "Implement",
+  "processDescription": "It is not just about connecting APIs. We understand your process, pinpoint bottlenecks and build an architecture that scales.",
+  "steps": {
+    "mapping": {
+      "title": "Process Mapping",
+      "text": "We identify bottlenecks and automation opportunities in your workflow."
+    },
+    "dataArchitecture": {
+      "title": "Data Architecture",
+      "text": "We design the integration structure between your systems."
+    },
+    "development": {
+      "title": "RPA/BPA Development",
+      "text": "We build the automation bots and scripts."
+    },
+    "monitoring": {
+      "title": "24/7 Monitoring",
+      "text": "Continuous oversight and failure alerts."
+    }
+  },
+  "processImageAlt": "Process automation",
+  "roiLabel": "Average Annual Savings",
+  "flowTitle": "Smart Workflows",
+  "flowDesc": "Connected processes",
+  "toolsTitle": "Tools of ",
+  "toolsHighlight": "Power",
+  "toolsBadge": "Tools",
+  "toolsDescription": "We work with the leading automation platforms on the market.",
+  "ctaBadge": "Stop Losing Money",
+  "ctaTitle": "Your competitors are already ",
+  "ctaHighlight": "automated.",
+  "ctaTail": "What about you?",
+  "ctaDescription": "Every minute spent copying data from spreadsheets is a minute not spent selling. Let us transform your operation today.",
+  "ctaButton": "I Want to Automate Everything"
+}

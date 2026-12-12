@@ -1,0 +1,74 @@
+{
+  "heroHighlight": "Automatice",
+  "heroLine1": "lo tedioso.",
+  "heroLine2": "Escale sus ganancias.",
+  "heroDescription": "Deje que sus robots trabajen 24/7 mientras usted se concentra en crecer. Integre CRM, ERP y marketing en un flujo continuo.",
+  "requestAnalysis": "Solicitar un análisis",
+  "seeBenefits": "Ver beneficios",
+  "benefitsBadge": "Beneficios",
+  "benefitsTitle": "¿Dónde",
+  "benefitsHighlight": "gana usted?",
+  "benefitsDescription": "Cada minuto que se gasta copiando datos es un minuto menos vendiendo. Vamos a transformar su operación.",
+  "benefits": {
+    "hours": {
+      "title": "Más de 30 h semanales",
+      "desc": "Elimine el copiar y pegar y concéntrese en la estrategia. Su equipo lo agradecerá."
+    },
+    "humanError": {
+      "title": "Cero errores humanos",
+      "desc": "Los robots no se cansan, no cometen errores de tecleo y no tienen vacaciones."
+    },
+    "realtime": {
+      "title": "Datos en tiempo real",
+      "desc": "Paneles actualizados automáticamente con cada venta o lead."
+    },
+    "ai": {
+      "title": "IA integrada",
+      "desc": "Chatbots, clasificación de datos y análisis predictivo con OpenAI."
+    },
+    "scalability": {
+      "title": "Escalabilidad",
+      "desc": "Procesos que crecen con su negocio sin aumentar la plantilla."
+    },
+    "integration": {
+      "title": "Integración total",
+      "desc": "Conecte CRM, ERP, marketing y finanzas en un flujo continuo."
+    }
+  },
+  "processBadge": "Metodología",
+  "processTitle": "Mapeamos, diseñamos e ",
+  "processHighlight": "implementamos",
+  "processDescription": "No se trata solo de conectar APIs. Entendemos su proceso, identificamos cuellos de botella y creamos una arquitectura que escala.",
+  "steps": {
+    "mapping": {
+      "title": "Mapeo de procesos",
+      "text": "Identificamos cuellos de botella y oportunidades de automatización en su flujo de trabajo."
+    },
+    "dataArchitecture": {
+      "title": "Arquitectura de datos",
+      "text": "Diseñamos la estructura de integración entre sistemas."
+    },
+    "development": {
+      "title": "Desarrollo RPA/BPA",
+      "text": "Construimos los robots y scripts de automatización."
+    },
+    "monitoring": {
+      "title": "Monitoreo 24/7",
+      "text": "Seguimiento continuo y alertas de fallas."
+    }
+  },
+  "processImageAlt": "Automatización de procesos",
+  "roiLabel": "Ahorro anual promedio",
+  "flowTitle": "Flujos inteligentes",
+  "flowDesc": "Procesos conectados",
+  "toolsTitle": "Herramientas de ",
+  "toolsHighlight": "poder",
+  "toolsBadge": "Herramientas",
+  "toolsDescription": "Trabajamos con las plataformas líderes del mercado de automatización.",
+  "ctaBadge": "Deje de perder dinero",
+  "ctaTitle": "Su competencia ya está ",
+  "ctaHighlight": "automatizada.",
+  "ctaTail": "¿Y usted?",
+  "ctaDescription": "Cada minuto que se gasta copiando datos de hojas de cálculo es un minuto menos vendiendo. Vamos a transformar su operación hoy.",
+  "ctaButton": "Quiero automatizar todo"
+}

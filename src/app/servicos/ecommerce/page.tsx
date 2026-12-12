@@ -12,33 +12,35 @@ import {
   Truck,
   CheckCircle2,
 } from "lucide-react"
+import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from '@/components/ui/optimized-image'
 
 export default function EcommercePage() {
+  const t = useTranslations("ServiceEcommerce")
   const benefits = [
-    { icon: <ShoppingCart className="w-6 h-6" />, title: "Experiência de Compra", desc: "Interface intuitiva projetada para reduzir atrito e aumentar conversão." },
-    { icon: <CreditCard className="w-6 h-6" />, title: "Pagamentos Flexíveis", desc: "Integração com Stripe, Pagar.me, Mercado Pago e mais." },
-    { icon: <TrendingUp className="w-6 h-6" />, title: "Escalabilidade", desc: "Arquitetura robusta para suportar picos de tráfego (Black Friday)." },
-    { icon: <Package className="w-6 h-6" />, title: "Gestão de Estoque", desc: "Controle total do inventário com alertas e integração ERP." },
-    { icon: <Shield className="w-6 h-6" />, title: "Segurança Total", desc: "SSL, proteção contra fraudes, LGPD e PCI DSS compliance." },
-    { icon: <Truck className="w-6 h-6" />, title: "Logística Inteligente", desc: "Cálculo automático de frete e integração com transportadoras." },
+    { icon: <ShoppingCart className="w-6 h-6" />, title: t("benefits.experience.title"), desc: t("benefits.experience.desc") },
+    { icon: <CreditCard className="w-6 h-6" />, title: t("benefits.payments.title"), desc: t("benefits.payments.desc") },
+    { icon: <TrendingUp className="w-6 h-6" />, title: t("benefits.scalability.title"), desc: t("benefits.scalability.desc") },
+    { icon: <Package className="w-6 h-6" />, title: t("benefits.inventory.title"), desc: t("benefits.inventory.desc") },
+    { icon: <Shield className="w-6 h-6" />, title: t("benefits.security.title"), desc: t("benefits.security.desc") },
+    { icon: <Truck className="w-6 h-6" />, title: t("benefits.logistics.title"), desc: t("benefits.logistics.desc") },
   ]
 
   const technologies = [
-    { name: "Shopify", desc: "Plataforma Líder Global" },
-    { name: "WooCommerce", desc: "Flexibilidade WordPress" },
-    { name: "VTEX", desc: "Solução Enterprise" },
-    { name: "Magento", desc: "Open Source Robusto" },
-    { name: "Stripe", desc: "Pagamentos Globais" },
-    { name: "Mercado Pago", desc: "Líder na América Latina" },
+    { name: "Shopify", desc: t("platforms.shopify.desc") },
+    { name: "WooCommerce", desc: t("platforms.woocommerce.desc") },
+    { name: "VTEX", desc: t("platforms.vtex.desc") },
+    { name: "Magento", desc: t("platforms.magento.desc") },
+    { name: "Stripe", desc: t("platforms.stripe.desc") },
+    { name: "Mercado Pago", desc: t("platforms.mercadoPago.desc") },
   ]
 
   const steps = [
-    { step: "01", title: "Loja Online", text: "Design responsivo e UX otimizada para conversão." },
-    { step: "02", title: "Carrinho & Checkout", text: "Fluxo de compra simplificado e seguro." },
-    { step: "03", title: "Pagamento Aprovado", text: "Múltiplos gateways e anti-fraude." },
-    { step: "04", title: "Entrega Realizada", text: "Rastreamento automático e notificações." },
+    { step: "01", title: t("steps.store.title"), text: t("steps.store.text") },
+    { step: "02", title: t("steps.cart.title"), text: t("steps.cart.text") },
+    { step: "03", title: t("steps.payment.title"), text: t("steps.payment.text") },
+    { step: "04", title: t("steps.delivery.title"), text: t("steps.delivery.text") },
   ]
 
   return (
@@ -60,22 +62,22 @@ export default function EcommercePage() {
             className="max-w-4xl mx-auto"
           >
             <h1 className="font-bold text-5xl lg:text-7xl text-white mb-8 leading-tight drop-shadow-lg">
-              Venda Mais com <br />
-              <span className="text-primary">Inteligência Digital</span>
+              {t("heroTitle")} <br />
+              <span className="text-primary">{t("heroHighlight")}</span>
             </h1>
             <p className="text-xl text-slate-200 font-medium mb-12 leading-relaxed max-w-2xl mx-auto drop-shadow-md">
-              Desenvolvemos lojas virtuais de alta conversão, integradas às melhores ferramentas do mercado e otimizadas para escalar suas vendas.
+              {t("heroDescription")}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary-hover text-primary-foreground font-bold h-14 px-10 rounded-xl shadow-lg shadow-blue-500/30 text-lg border-0">
                 <Link href="/orcamento">
-                  Criar Minha Loja <ArrowRight className="ml-2" />
+                  {t("createStore")} <ArrowRight className="ml-2" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 hover:text-white font-bold h-14 px-10 rounded-xl text-lg">
                 <Link href="#beneficios">
-                  Ver Benefícios
+                  {t("seeBenefits")}
                 </Link>
               </Button>
             </div>
@@ -107,13 +109,13 @@ export default function EcommercePage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-              Vantagens
+              {t("benefitsBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Por que um <span className="text-primary">E-commerce Próprio?</span>
+              {t("benefitsTitle")} <span className="text-primary">{t("benefitsHighlight")}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Depender de marketplaces limita seu crescimento. Tenha controle total sobre sua marca, dados e lucros.
+              {t("benefitsDescription")}
             </p>
           </div>
 
@@ -146,13 +148,13 @@ export default function EcommercePage() {
             {/* Steps */}
             <div>
               <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-                Jornada de Compra
+                {t("processBadge")}
               </span>
               <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-8">
-                Do Visitante ao <span className="text-primary">Cliente Fiel</span>
+                {t("processTitle")} <span className="text-primary">{t("processHighlight")}</span>
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed mb-10">
-                Nossa metodologia foca em cada etapa da jornada, guiando o usuário intuitivamente até a compra.
+                {t("processDescription")}
               </p>
 
               <div className="space-y-6">
@@ -175,10 +177,10 @@ export default function EcommercePage() {
               <div className="grid grid-cols-2 gap-4">
                 {/* Main Image */}
                 <div className="col-span-2 relative h-[280px] rounded-2xl overflow-hidden shadow-xl">
-                  <OptimizedImage src="/images/ecommerce.webp" alt="Painel de e-commerce" width={600} height={400} className="w-full h-full object-cover" />
+                  <OptimizedImage src="/images/ecommerce.webp" alt={t("processImageAlt")} width={600} height={400} className="w-full h-full object-cover" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                   <div className="absolute bottom-6 left-6">
-                    <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full mb-2">Vendas Hoje</span>
+                    <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full mb-2">{t("salesLabel")}</span>
                     <h4 className="font-bold text-2xl text-white">R$ 12.450,00</h4>
                   </div>
                   <div className="absolute top-6 right-6 bg-success text-success-foreground text-sm font-bold px-3 py-1 rounded-full flex items-center gap-1">
@@ -188,16 +190,16 @@ export default function EcommercePage() {
 
                 {/* Checklist */}
                 <div className="bg-background p-6 rounded-2xl border border-border col-span-2">
-                  <h4 className="font-bold text-lg text-foreground mb-4">O que entregamos:</h4>
+                  <h4 className="font-bold text-lg text-foreground mb-4">{t("deliverablesTitle")}</h4>
                   <ul className="space-y-3">
                     <li className="flex items-center gap-2 text-muted-foreground">
-                      <CheckCircle2 className="w-5 h-5 text-green-500" /> Design Centrado no Usuário (UX/UI)
+                      <CheckCircle2 className="w-5 h-5 text-green-500" /> {t("deliverUx")}
                     </li>
                     <li className="flex items-center gap-2 text-muted-foreground">
-                      <CheckCircle2 className="w-5 h-5 text-green-500" /> Recuperação de Carrinhos Abandonados
+                      <CheckCircle2 className="w-5 h-5 text-green-500" /> {t("deliverCart")}
                     </li>
                     <li className="flex items-center gap-2 text-muted-foreground">
-                      <CheckCircle2 className="w-5 h-5 text-green-500" /> Painel Administrativo Intuitivo
+                      <CheckCircle2 className="w-5 h-5 text-green-500" /> {t("deliverAdmin")}
                     </li>
                   </ul>
                 </div>
@@ -212,13 +214,13 @@ export default function EcommercePage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-              Plataformas
+              {t("techBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Tecnologias de <span className="text-primary">Ponta</span>
+              {t("techTitle")} <span className="text-primary">{t("techHighlight")}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Integramos seu e-commerce com as plataformas e serviços mais robustos do mundo.
+              {t("techDescription")}
             </p>
           </div>
 
@@ -245,13 +247,13 @@ export default function EcommercePage() {
 
             <div className="relative z-10 max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
-                Pronto para <span className="text-primary">Escalar suas Vendas?</span>
+                {t("ctaTitle")} <span className="text-primary">{t("ctaHighlight")}</span>
               </h2>
               <p className="text-lg text-slate-200 mb-10 leading-relaxed">
-                Transforme sua ideia em uma máquina de vendas online. Agende uma consultoria gratuita.
+                {t("ctaDescription")}
               </p>
               <Button asChild size="lg" className="bg-card text-primary hover:bg-muted font-bold h-auto min-h-14 md:h-16 w-full sm:w-auto whitespace-normal px-6 md:px-12 rounded-xl text-lg md:text-xl shadow-2xl">
-                <Link href="/orcamento">Iniciar Projeto Agora <ArrowRight className="ml-2" /></Link>
+                <Link href="/orcamento">{t("startProject")} <ArrowRight className="ml-2" /></Link>
               </Button>
             </div>
           </div>

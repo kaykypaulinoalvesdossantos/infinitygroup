@@ -1,0 +1,39 @@
+{
+  "heroImageAlt": "Tecnologia e transformação digital",
+  "heroTitle": "Produtos Exclusivos <brand>Infinity</brand>",
+  "heroLead": "Soluções proprietárias criadas pela Infinity Groups para impulsionar empresas que buscam alta performance, automação inteligente e crescimento exponencial.",
+  "heroLeadDetail": "Cada produto é desenvolvido com tecnologia de ponta, integração total e foco em resultados reais.",
+  "explore": "Explorar Produtos",
+  "talkToSpecialist": "Falar com um Especialista",
+  "goToContent": "Ir para o conteúdo",
+  "ecosystemTitle": "Explore o Ecossistema Infinity",
+  "ecosystemSubtitle": "A solução definitiva para escalar sua operação.",
+  "featured": "Destaque",
+  "logoAlt": "Infinity CRM Logo",
+  "products": {
+    "infinity-crm": {
+      "description": "Gestão completa para operadoras e equipes comerciais. Automatize processos de vendas, relacionamento e suporte com dashboards inteligentes e relatórios em tempo real.",
+      "highlights": ["Automação de Funil", "Integração Omnichannel", "IA de Recomendação"],
+      "primaryCta": "Ver Detalhes",
+      "secondaryCta": "Experimentar Demo"
+    }
+  },
+  "newBadge": "Novidade",
+  "nfcTitle": "Além de software, também temos produtos NFC",
+  "nfcText": "Cartões de visita, plaquinhas e brindes NFC personalizados para a sua marca. Peça direto pelo WhatsApp.",
+  "nfcCta": "Conhecer a Loja NFC",
+  "whyEyebrow": "Por que somos diferentes",
+  "whyTitle": "Tecnologia Infinity, resultado comprovado.",
+  "whyLead": "Soluções 100% desenvolvidas no Brasil, com suporte especializado e arquitetura escalável. Transformamos desafios corporativos em oportunidades de crescimento através da inovação digital.",
+  "whyList": [
+    "Cloud Native e segurança de nível corporativo",
+    "Consultoria técnica e suporte contínuo",
+    "Integração total entre produtos do ecossistema Infinity"
+  ],
+  "supportImageAlt": "Equipe Infinity",
+  "supportTitle": "Suporte Especializado",
+  "supportText": "Time brasileiro focado no seu sucesso",
+  "ctaTitle": "Quer levar o poder do ecossistema Infinity para sua empresa?",
+  "ctaText": "Fale com um especialista e descubra qual solução exclusiva da Infinity melhor atende ao seu negócio.",
+  "ctaButton": "Falar com Especialista"
+}

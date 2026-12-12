@@ -3,27 +3,14 @@
 import { motion } from "framer-motion"
 import { FileText, TrendingUp, Lightbulb, ArrowRight } from "lucide-react"
 import Link from "next/link"
+import { useTranslations } from "next-intl"
 
 export default function ContentSection() {
+    const t = useTranslations("ContentSection")
     const articles = [
-        {
-            icon: <Lightbulb className="h-6 w-6" />,
-            category: "Insights",
-            title: "Como escolher a stack certa para seu projeto",
-            description: "Decisões técnicas que impactam o sucesso do seu produto digital."
-        },
-        {
-            icon: <FileText className="h-6 w-6" />,
-            category: "Segurança",
-            title: "Segurança em aplicações corporativas",
-            description: "Práticas essenciais para proteger dados críticos do negócio."
-        },
-        {
-            icon: <TrendingUp className="h-6 w-6" />,
-            category: "Escalabilidade",
-            title: "Escalabilidade: quando e como investir",
-            description: "Prepare sua infraestrutura para o crescimento sustentável."
-        },
+        { icon: <Lightbulb className="h-6 w-6" />, key: "insights" },
+        { icon: <FileText className="h-6 w-6" />, key: "security" },
+        { icon: <TrendingUp className="h-6 w-6" />, key: "scalability" },
     ]
 
     return (
@@ -38,13 +25,13 @@ export default function ContentSection() {
                     className="text-center mb-16"
                 >
                     <p className="text-sm font-semibold text-corporate-blue uppercase tracking-wide mb-2">
-                        Conhecimento
+                        {t("eyebrow")}
                     </p>
                     <h2 className="text-4xl lg:text-5xl font-bold text-corporate-black mb-4">
-                        Conteúdos que ajudam sua empresa a evoluir
+                        {t("title")}
                     </h2>
                     <p className="text-xl text-corporate-textGray max-w-2xl mx-auto">
-                        Insights, tendências e tecnologia aplicada ao negócio
+                        {t("subtitle")}
                     </p>
                 </motion.div>
 
@@ -67,22 +54,22 @@ export default function ContentSection() {
 
                                     {/* Category */}
                                     <span className="inline-block text-xs font-semibold text-corporate-blue uppercase tracking-wide">
-                                        {article.category}
+                                        {t(`articles.${article.key}.category`)}
                                     </span>
 
                                     {/* Title */}
                                     <h3 className="text-xl font-semibold text-corporate-black group-hover:text-corporate-blue transition-colors">
-                                        {article.title}
+                                        {t(`articles.${article.key}.title`)}
                                     </h3>
 
                                     {/* Description */}
                                     <p className="text-base text-corporate-textGray leading-relaxed">
-                                        {article.description}
+                                        {t(`articles.${article.key}.description`)}
                                     </p>
 
                                     {/* CTA */}
                                     <div className="flex items-center gap-2 text-corporate-blue text-sm font-medium pt-2">
-                                        Ler artigo
+                                        {t("readArticle")}
                                         <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                                     </div>
                                 </div>
@@ -99,7 +86,7 @@ export default function ContentSection() {
                     viewport={{ once: true }}
                     className="text-center text-sm text-corporate-textLight mt-12"
                 >
-                    Mais do que uma software house. Somos uma referência em soluções digitais.
+                    {t("footerNote")}
                 </motion.p>
             </div>
         </section>

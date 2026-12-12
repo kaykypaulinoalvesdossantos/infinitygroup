@@ -1,10 +1,10 @@
+import { getTranslations } from "next-intl/server"
 import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = createPageMetadata(
-  "Marketing digital orientado a dados",
-  "Estratégia, mídia, conteúdo e tecnologia conectados para aumentar aquisição, conversão e previsibilidade comercial.",
-  "/marketing",
-)
+export async function generateMetadata() {
+  const t = await getTranslations("PageMeta")
+  return createPageMetadata(t("marketing.title"), t("marketing.description"), "/marketing")
+}
 
 export default function MarketingLayout({ children }: { children: React.ReactNode }) {
   return children

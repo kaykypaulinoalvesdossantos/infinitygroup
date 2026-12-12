@@ -1,0 +1,126 @@
+{
+  "heroEyebrow": "Tienda Infinity",
+  "heroTitle": "Tecnología <accent>NFC</accent> para tu marca",
+  "heroLead": "Tarjetas, placas y artículos promocionales NFC personalizados con tu marca. Cada producto se fabrica a medida y haces tu pedido directamente por WhatsApp, sin complicaciones.",
+  "viewProducts": "Ver productos",
+  "orderViaWhatsApp": "Pedir por WhatsApp",
+  "cardTitle": "Tu contacto con un toque",
+  "cardSubtitle": "Tarjeta NFC personalizada",
+  "cardBadge": "Un toque y listo",
+  "catalogTitle": "Elige tus productos NFC",
+  "catalogLead": "Arma tu pedido y envíalo todo de una vez por WhatsApp. Los precios se consultan según la cantidad y la personalización.",
+  "filterGroup": "Filtrar por categoría",
+  "filter": {
+    "all": "Todos"
+  },
+  "categories": {
+    "cartoes": {
+      "label": "Tarjetas NFC",
+      "description": "Tarjetas de presentación que comparten tu contacto con un toque."
+    },
+    "plaquinhas": {
+      "label": "Placas NFC",
+      "description": "Placas para mostrador, mesa y vitrina con enlace directo."
+    },
+    "brindes": {
+      "label": "Artículos promocionales NFC",
+      "description": "Llaveros, tags, adhesivos y pulseras para campañas y eventos."
+    }
+  },
+  "products": {
+    "cartao-visita-nfc": {
+      "description": "Tarjeta de PVC personalizada con chip NFC. Comparte tu contacto, redes sociales o enlace con un toque del celular.",
+      "highlights": ["Impresión a color en PVC", "Chip NFC programado con tu enlace", "Anverso y reverso personalizados"],
+      "badge": "Más pedida"
+    },
+    "cartao-nfc-premium": {
+      "description": "Acabado en metal o mate para una presentación impactante. Ideal para ejecutivos y marcas de alto nivel.",
+      "highlights": ["Acabado mate o metálico", "Grabado láser opcional", "Chip NFC de alta sensibilidad"]
+    },
+    "plaquinha-avaliacao-google": {
+      "description": "Tu cliente acerca el celular y va directo a tu página de reseñas en Google.",
+      "highlights": ["Enlace directo a tus reseñas en Google", "Material resistente para mostrador y vitrina", "El cliente no necesita instalar nada"],
+      "badge": "Ideal para comercios"
+    },
+    "plaquinha-nfc-multiuso": {
+      "description": "Un toque abre tu Instagram, el Wi-Fi, el menú digital o cualquier enlace que necesites.",
+      "highlights": ["Instagram, Wi-Fi, menú o enlace", "Contenido actualizable en cualquier momento", "Ideal para restaurantes y tiendas"]
+    },
+    "chaveiro-nfc": {
+      "description": "Un obsequio útil que lleva tu marca al día a día del cliente, con tu contacto siempre a un toque de distancia.",
+      "highlights": ["Formato compacto y resistente", "Personalización en anverso y reverso", "Ideal para acciones de fidelización"]
+    },
+    "tag-adesivo-nfc": {
+      "description": "Adhesivos NFC para pegar en productos, envases, equipos o en la parte trasera del celular.",
+      "highlights": ["Se adhiere a cualquier superficie lisa", "Ideal para envases y productos", "Contenido fácil de actualizar"]
+    },
+    "pulseira-nfc": {
+      "description": "Pulsera de silicona con chip NFC para acreditación, eventos y acceso rápido a la información.",
+      "highlights": ["Silicona cómoda y personalizable", "Ideal para eventos y acreditaciones", "Ajuste fácil a la muñeca"]
+    }
+  },
+  "priceOnRequest": "Precio a consultar",
+  "quoteNote": "Solicita tu cotización sin compromiso",
+  "quantityGroup": "Cantidad de {name}",
+  "decreaseQuantity": "Disminuir cantidad",
+  "increaseQuantity": "Aumentar cantidad",
+  "orderOnWhatsApp": "Pedir por WhatsApp",
+  "removeFromOrder": "En el pedido (quitar)",
+  "addToOrder": "Agregar al pedido",
+  "howTitleEyebrow": "Cómo funciona",
+  "howTitle": "Del catálogo a tu producto en tres pasos",
+  "steps": [
+    {
+      "title": "Elige los productos",
+      "text": "Explora el catálogo, selecciona los modelos y define las cantidades."
+    },
+    {
+      "title": "Escríbenos por WhatsApp",
+      "text": "Envía tu pedido por WhatsApp y resuelve tus dudas sobre precios y personalización."
+    },
+    {
+      "title": "Producimos, programamos y entregamos",
+      "text": "Creamos el diseño, programamos el chip NFC con tu contenido y enviamos el pedido."
+    }
+  ],
+  "techEyebrow": "Tecnología",
+  "techTitle": "¿Qué es NFC?",
+  "techText1": "NFC es una tecnología de comunicación por proximidad. Un chip pequeño, incrustado en el producto, guarda un enlace o una información, y el celular lo lee al acercarlo.",
+  "techText2": "En la práctica, tu cliente acerca el celular y accede al instante a tu contacto, tus redes, tu menú o tu página de reseñas.",
+  "compatibilityTitle": "Compatibilidad",
+  "compatibilityList": [
+    "Funciona sin aplicación: basta con acercar el celular.",
+    "Compatible con iPhone XS o más reciente.",
+    "Compatible con la mayoría de los Android con NFC activado.",
+    "El enlace grabado se puede cambiar después."
+  ],
+  "faqTitle": "Preguntas frecuentes",
+  "faqs": [
+    {
+      "question": "¿Hay un pedido mínimo?",
+      "answer": "No. Puedes pedir cotización por cualquier cantidad directamente por WhatsApp, sin compromiso."
+    },
+    {
+      "question": "¿Cuál es el plazo de producción?",
+      "answer": "El plazo depende del producto, la cantidad y la personalización. Consulta por WhatsApp la previsión para tu pedido."
+    },
+    {
+      "question": "¿Puedo personalizar con el logotipo de mi empresa?",
+      "answer": "Sí. Los productos se pueden personalizar con tu marca. Envía tu logotipo por WhatsApp y confirma los detalles antes de la producción."
+    },
+    {
+      "question": "¿Puedo cambiar el enlace después?",
+      "answer": "En general sí: el contenido grabado en el chip se puede actualizar sin cambiar el producto. Confirma por WhatsApp lo que aplica al modelo elegido."
+    },
+    {
+      "question": "¿Entregan en todo Brasil?",
+      "answer": "Consulta por WhatsApp las condiciones y el plazo de entrega para tu región."
+    }
+  ],
+  "finalTitle": "¿Listo para hacer tu pedido?",
+  "finalText": "Elige tus productos o habla directamente con nuestro equipo por WhatsApp.",
+  "orderSummary": "Resumen del pedido",
+  "orderCount": "{count, plural, one {# artículo} other {# artículos}} en el pedido",
+  "clearOrder": "Limpiar",
+  "sendOrder": "Enviar pedido por WhatsApp"
+}

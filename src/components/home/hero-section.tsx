@@ -5,31 +5,23 @@ import Link from "next/link"
 import Image from "next/image"
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion"
 import { ArrowRight, MessageCircle } from "lucide-react"
+import { useTranslations } from "next-intl"
 
 const slides = [
     {
         id: 1,
-        title: "Transformação Digital Inteligente",
-        description: "Elevamos sua empresa ao próximo nível com arquitetura de software escalável, inteligência artificial e design premium.",
-        cta: "Iniciar transformação",
         ctaLink: "https://wa.me/5511945332464",
         image: "/images/home-page/grok-video-f45cdb8e-36a8-4d57-8ffb-23fed21fefb0-poster.webp",
         gradient: "bg-gradient-to-b from-blue-950/90 via-blue-950/75 to-blue-950/60 md:bg-gradient-to-r md:from-blue-950/90 md:via-blue-900/50 md:to-transparent"
     },
     {
         id: 2,
-        title: "Soluções Enterprise de Alta Performance",
-        description: "Desenvolvimento robusto para grandes operações. Segurança, performance e confiabilidade para o seu core business.",
-        cta: "Conhecer soluções",
         ctaLink: "#solutions",
         image: "/images/home-page/grok-video-4e2ef7c4-b3c2-4568-828e-4f9e644a29ee-poster.webp",
         gradient: "bg-gradient-to-b from-slate-950/90 via-slate-950/75 to-slate-950/60 md:bg-gradient-to-r md:from-slate-950/90 md:via-slate-900/50 md:to-transparent"
     },
     {
         id: 3,
-        title: "Automação que Gera Resultados",
-        description: "Reduza custos operacionais e elimine ineficiências com nossas soluções avançadas de automação de processos.",
-        cta: "Ver cases de sucesso",
         ctaLink: "/portfolio",
         image: "/images/home-page/grok-video-66a5cf4c-482d-4ba5-8161-f9438b5056f7-poster.webp",
         gradient: "bg-gradient-to-b from-indigo-950/90 via-indigo-950/75 to-indigo-950/60 md:bg-gradient-to-r md:from-indigo-950/90 md:via-indigo-900/50 md:to-transparent"
@@ -40,6 +32,7 @@ const AUTOPLAY_INTERVAL = 6000
 const SWIPE_THRESHOLD = 50
 
 export default function HeroSection() {
+    const t = useTranslations("HeroSection")
     const [currentSlide, setCurrentSlide] = useState(0)
     const [isHovered, setIsHovered] = useState(false)
     const [isFocusWithin, setIsFocusWithin] = useState(false)
@@ -108,7 +101,7 @@ export default function HeroSection() {
                     >
                         <Image
                             src={slide.image}
-                            alt={slide.title}
+                            alt={t(`slides.${slide.id}.title`)}
                             fill
                             priority={currentSlide === 0}
                             sizes="100vw"
@@ -131,11 +124,11 @@ export default function HeroSection() {
                     className="w-full max-w-4xl space-y-6 md:space-y-8"
                 >
                     <h1 className="text-display font-bold text-white leading-[1.1] tracking-tight md:drop-shadow-lg">
-                        {slide.title}
+                        {t(`slides.${slide.id}.title`)}
                     </h1>
 
                     <p className="max-w-2xl text-base font-normal leading-relaxed text-white/90 md:drop-shadow-md sm:text-xl md:text-2xl">
-                        {slide.description}
+                        {t(`slides.${slide.id}.description`)}
                     </p>
 
                     <div className="flex w-full flex-wrap gap-4 pt-2 md:pt-4">
@@ -144,7 +137,7 @@ export default function HeroSection() {
                             className="btn-premium group w-full text-base sm:w-auto sm:text-lg"
                         >
                             {slide.id === 1 && <MessageCircle className="w-5 h-5" />}
-                            {slide.cta}
+                            {t(`slides.${slide.id}.cta`)}
                             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                         </Link>
                     </div>
@@ -162,7 +155,7 @@ export default function HeroSection() {
                                 type="button"
                                 onClick={() => goToSlide(index)}
                                 className="group relative flex items-center justify-center rounded-full p-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
-                                aria-label={`Ir para o slide ${index + 1}`}
+                                aria-label={t("goToSlide", { number: index + 1 })}
                                 aria-current={isActive ? "true" : undefined}
                             >
                                 <span
@@ -186,7 +179,7 @@ export default function HeroSection() {
                         href="#about-summary"
                         onClick={scrollToAbout}
                         className="block relative w-full h-full"
-                        aria-label="Scroll Down"
+                        aria-label={t("scrollDown")}
                     >
                         {/* SVG Curve */}
                         <svg

@@ -1,10 +1,10 @@
+import { getTranslations } from "next-intl/server"
 import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = createPageMetadata(
-  "Portfólio e cases de sucesso",
-  "Explore sites, sistemas, aplicativos e automações desenvolvidos pela Infinity Groups para empresas de diferentes setores.",
-  "/portfolio",
-)
+export async function generateMetadata() {
+  const t = await getTranslations("PageMeta")
+  return createPageMetadata(t("portfolio.title"), t("portfolio.description"), "/portfolio")
+}
 
 export default function PortfolioLayout({ children }: { children: React.ReactNode }) {
   return children

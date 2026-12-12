@@ -1,0 +1,62 @@
+{
+  "badge": "Work with us",
+  "title": "Request a",
+  "titleHighlight": "Quote",
+  "intro": "Complete the form below to receive an initial technical consultation and a proposal tailored to your business.",
+  "contactTitle": "Get in touch",
+  "phone": "Phone",
+  "startChat": "Start a chat",
+  "email": "Email",
+  "location": "Location",
+  "locationValue": "São Paulo, SP - Brazil",
+  "socialAria": "Infinity Groups on {network}",
+  "guaranteeTitle": "The Infinity Guarantee",
+  "guarantee1": "Reply within 24 business hours",
+  "guarantee2": "NDA and complete confidentiality",
+  "guarantee3": "Senior specialists",
+  "personalData": "Your Details",
+  "aboutProject": "About the Project",
+  "fullName": "Full Name",
+  "fullNamePlaceholder": "Enter your name",
+  "corporateEmail": "Business Email",
+  "phoneLabel": "WhatsApp / Phone",
+  "projectType": "Project Type",
+  "selectPlaceholder": "Select...",
+  "projectTypes": {
+    "website": "Website / Landing Page",
+    "ecommerce": "E-commerce",
+    "mobile-app": "Mobile App",
+    "system": "Web System / Dashboard",
+    "automation": "Automation / AI"
+  },
+  "investment": "Estimated Investment",
+  "budgets": {
+    "low": {
+      "label": "Up to R$ 5k",
+      "desc": "Starter Projects"
+    },
+    "medium": {
+      "label": "R$ 5k - R$ 15k",
+      "desc": "Established Projects"
+    },
+    "high": {
+      "label": "Above R$ 15k",
+      "desc": "Large Scale"
+    }
+  },
+  "challengeDescription": "Describe the Challenge",
+  "descriptionPlaceholder": "Describe your main goals, the features you need and any references...",
+  "sending": "Sending your request...",
+  "submit": "Request a Free Proposal",
+  "privacy": "Your details are protected. We never send spam.",
+  "successTitle": "Request Received!",
+  "successText": "Thank you for your interest. Our technical team has been notified and will be in touch shortly.",
+  "newQuote": "Send another request",
+  "errorTitle": "Something went wrong",
+  "errorText": "We could not send your request right now. Please check your connection and try again.",
+  "retry": "Try Again",
+  "errors": {
+    "projectType": "Please select a project type.",
+    "phone": "Please enter a valid phone number with area code, e.g. (11) 99999-9999."
+  }
+}

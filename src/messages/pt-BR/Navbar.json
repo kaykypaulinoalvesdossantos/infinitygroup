@@ -1,0 +1,22 @@
+{
+  "navAria": "Navegação principal",
+  "logoLabel": "Infinity Groups — página inicial",
+  "products": "Produtos",
+  "store": "Loja",
+  "services": "Serviços",
+  "serviceItems": {
+    "websites": "Desenvolvimento de Web Site",
+    "mobileApps": "Aplicativos Móveis",
+    "software": "Desenvolvimento de Software",
+    "automations": "Automações",
+    "ecommerce": "E-commerce",
+    "digitalMarketing": "Marketing Digital"
+  },
+  "portfolio": "Portfólio",
+  "about": "Sobre",
+  "clientArea": "Área do Cliente",
+  "contactUs": "Falar conosco",
+  "openMenu": "Abrir menu",
+  "closeMenu": "Fechar menu",
+  "languageLabel": "Idioma"
+}

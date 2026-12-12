@@ -1,0 +1,93 @@
+{
+  "heroTitle": "Venda más con",
+  "heroHighlight": "inteligencia digital",
+  "heroDescription": "Desarrollamos tiendas virtuales de alta conversión, integradas con las mejores herramientas del mercado y optimizadas para escalar sus ventas.",
+  "createStore": "Crear mi tienda",
+  "seeBenefits": "Ver beneficios",
+  "benefitsBadge": "Ventajas",
+  "benefitsTitle": "¿Por qué tener un ",
+  "benefitsHighlight": "e-commerce propio?",
+  "benefitsDescription": "Depender de los marketplaces limita su crecimiento. Tenga control total sobre su marca, sus datos y sus ganancias.",
+  "benefits": {
+    "experience": {
+      "title": "Experiencia de compra",
+      "desc": "Interfaz intuitiva diseñada para reducir la fricción y aumentar la conversión."
+    },
+    "payments": {
+      "title": "Pagos flexibles",
+      "desc": "Integración con Stripe, Pagar.me, Mercado Pago y más."
+    },
+    "scalability": {
+      "title": "Escalabilidad",
+      "desc": "Arquitectura robusta para soportar picos de tráfico, como el Black Friday."
+    },
+    "inventory": {
+      "title": "Gestión de inventario",
+      "desc": "Control total del inventario con alertas e integración con ERP."
+    },
+    "security": {
+      "title": "Seguridad total",
+      "desc": "SSL, protección contra fraudes, LGPD y cumplimiento de PCI DSS."
+    },
+    "logistics": {
+      "title": "Logística inteligente",
+      "desc": "Cálculo automático del envío e integración con transportistas."
+    }
+  },
+  "processBadge": "Recorrido de compra",
+  "processTitle": "Del visitante al ",
+  "processHighlight": "cliente fiel",
+  "processDescription": "Nuestra metodología se centra en cada etapa del recorrido y guía al usuario de forma intuitiva hasta la compra.",
+  "steps": {
+    "store": {
+      "title": "Tienda en línea",
+      "text": "Diseño responsivo y UX optimizada para la conversión."
+    },
+    "cart": {
+      "title": "Carrito y checkout",
+      "text": "Un proceso de compra simple y seguro."
+    },
+    "payment": {
+      "title": "Pago aprobado",
+      "text": "Múltiples pasarelas de pago y prevención de fraude."
+    },
+    "delivery": {
+      "title": "Entrega realizada",
+      "text": "Seguimiento automático y notificaciones."
+    }
+  },
+  "processImageAlt": "Panel de e-commerce",
+  "salesLabel": "Ventas de hoy",
+  "deliverablesTitle": "Lo que entregamos:",
+  "deliverUx": "Diseño centrado en el usuario (UX/UI)",
+  "deliverCart": "Recuperación de carritos abandonados",
+  "deliverAdmin": "Panel administrativo intuitivo",
+  "techBadge": "Plataformas",
+  "techTitle": "Tecnologías de ",
+  "techHighlight": "vanguardia",
+  "techDescription": "Integramos su e-commerce con las plataformas y servicios más robustos del mundo.",
+  "platforms": {
+    "shopify": {
+      "desc": "Plataforma líder global"
+    },
+    "woocommerce": {
+      "desc": "Flexibilidad de WordPress"
+    },
+    "vtex": {
+      "desc": "Solución enterprise"
+    },
+    "magento": {
+      "desc": "Código abierto robusto"
+    },
+    "stripe": {
+      "desc": "Pagos globales"
+    },
+    "mercadoPago": {
+      "desc": "Líder en América Latina"
+    }
+  },
+  "ctaTitle": "¿Listo para ",
+  "ctaHighlight": "escalar sus ventas?",
+  "ctaDescription": "Convierta su idea en una máquina de ventas en línea. Agende una consultoría gratuita.",
+  "startProject": "Iniciar proyecto ahora"
+}

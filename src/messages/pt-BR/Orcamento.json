@@ -1,0 +1,62 @@
+{
+  "badge": "Vamos trabalhar juntos",
+  "title": "Solicite um",
+  "titleHighlight": "Orçamento",
+  "intro": "Preencha o formulário abaixo para receber uma consultoria técnica inicial e uma proposta personalizada para o seu negócio.",
+  "contactTitle": "Fale com a gente",
+  "phone": "Telefone",
+  "startChat": "Iniciar conversa",
+  "email": "E-mail",
+  "location": "Localização",
+  "locationValue": "São Paulo, SP - Brasil",
+  "socialAria": "Infinity Groups no {network}",
+  "guaranteeTitle": "Garantia Infinity",
+  "guarantee1": "Retorno em até 24h úteis",
+  "guarantee2": "NDA e Sigilo Absoluto",
+  "guarantee3": "Especialistas Sênior",
+  "personalData": "Seus Dados",
+  "aboutProject": "Sobre o Projeto",
+  "fullName": "Nome Completo",
+  "fullNamePlaceholder": "Digite seu nome",
+  "corporateEmail": "E-mail Corporativo",
+  "phoneLabel": "WhatsApp / Telefone",
+  "projectType": "Tipo de Projeto",
+  "selectPlaceholder": "Selecione...",
+  "projectTypes": {
+    "website": "Website / Landing Page",
+    "ecommerce": "E-commerce",
+    "mobile-app": "Aplicativo Mobile",
+    "system": "Sistema Web / Dashboard",
+    "automation": "Automação / IA"
+  },
+  "investment": "Estimativa de Investimento",
+  "budgets": {
+    "low": {
+      "label": "Até R$ 5k",
+      "desc": "Projetos Iniciais"
+    },
+    "medium": {
+      "label": "R$ 5k - R$ 15k",
+      "desc": "Projetos Robustos"
+    },
+    "high": {
+      "label": "Acima de R$ 15k",
+      "desc": "Grandes Escalas"
+    }
+  },
+  "challengeDescription": "Descrição do Desafio",
+  "descriptionPlaceholder": "Descreva os objetivos principais, funcionalidades desejadas e referências...",
+  "sending": "Enviando solicitação...",
+  "submit": "Solicitar Proposta Gratuita",
+  "privacy": "Seus dados estão protegidos. Não enviamos spam.",
+  "successTitle": "Solicitação Recebida!",
+  "successText": "Obrigado pelo interesse. Nossa equipe técnica já foi notificada e entrará em contato em breve.",
+  "newQuote": "Enviar novo orçamento",
+  "errorTitle": "Erro no envio",
+  "errorText": "Não foi possível enviar sua solicitação no momento. Por favor, verifique sua conexão.",
+  "retry": "Tentar Novamente",
+  "errors": {
+    "projectType": "Selecione o tipo de projeto.",
+    "phone": "Informe um telefone válido com DDD, ex.: (11) 99999-9999."
+  }
+}

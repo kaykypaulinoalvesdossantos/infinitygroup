@@ -1,10 +1,10 @@
+import { getTranslations } from "next-intl/server"
 import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = createPageMetadata(
-  "Criação de sites profissionais",
-  "Sites rápidos, responsivos e otimizados para SEO, criados para comunicar valor, gerar oportunidades e converter em qualquer dispositivo.",
-  "/servicos/websites",
-)
+export async function generateMetadata() {
+  const t = await getTranslations("ServiceMeta")
+  return createPageMetadata(t("websites.title"), t("websites.description"), "/servicos/websites")
+}
 
 export default function WebsitesLayout({ children }: { children: React.ReactNode }) {
   return children

@@ -1,0 +1,126 @@
+{
+  "heroEyebrow": "Loja Infinity",
+  "heroTitle": "Tecnologia <accent>NFC</accent> para a sua marca",
+  "heroLead": "Cartões, plaquinhas e brindes NFC personalizados com a sua marca. Cada produto é feito sob medida e você faz o pedido direto pelo WhatsApp, sem complicação.",
+  "viewProducts": "Ver produtos",
+  "orderViaWhatsApp": "Pedir pelo WhatsApp",
+  "cardTitle": "Seu contato em um toque",
+  "cardSubtitle": "Cartão NFC personalizado",
+  "cardBadge": "Um toque e pronto",
+  "catalogTitle": "Escolha seus produtos NFC",
+  "catalogLead": "Monte seu pedido e envie tudo de uma vez pelo WhatsApp. Os valores são sob consulta, de acordo com a quantidade e a personalização.",
+  "filterGroup": "Filtrar por categoria",
+  "filter": {
+    "all": "Todos"
+  },
+  "categories": {
+    "cartoes": {
+      "label": "Cartões NFC",
+      "description": "Cartões de visita que compartilham seu contato com um toque."
+    },
+    "plaquinhas": {
+      "label": "Plaquinhas NFC",
+      "description": "Plaquinhas para balcão, mesa e vitrine com link direto."
+    },
+    "brindes": {
+      "label": "Brindes NFC",
+      "description": "Chaveiros, tags, adesivos e pulseiras para ações e eventos."
+    }
+  },
+  "products": {
+    "cartao-visita-nfc": {
+      "description": "Cartão de PVC personalizado com chip NFC. Compartilhe seu contato, redes sociais ou link com um toque no celular.",
+      "highlights": ["Impressão colorida em PVC", "Chip NFC programado com o seu link", "Frente e verso personalizados"],
+      "badge": "Mais pedido"
+    },
+    "cartao-nfc-premium": {
+      "description": "Acabamento em metal ou fosco para uma apresentação marcante. Ideal para executivos e marcas de alto padrão.",
+      "highlights": ["Acabamento fosco ou metálico", "Gravação a laser opcional", "Chip NFC de alta sensibilidade"]
+    },
+    "plaquinha-avaliacao-google": {
+      "description": "Seu cliente encosta o celular e vai direto para a sua página de avaliações no Google.",
+      "highlights": ["Link direto para avaliações no Google", "Material resistente para balcão e vitrine", "Cliente não precisa instalar nada"],
+      "badge": "Ideal para comércio"
+    },
+    "plaquinha-nfc-multiuso": {
+      "description": "Um toque abre o seu Instagram, o Wi-Fi, o cardápio digital ou qualquer link que você precisar.",
+      "highlights": ["Instagram, Wi-Fi, cardápio ou link", "Conteúdo atualizável a qualquer momento", "Ótima para restaurantes e lojas"]
+    },
+    "chaveiro-nfc": {
+      "description": "Brinde útil que leva a sua marca para o dia a dia do cliente, com o seu contato sempre a um toque de distância.",
+      "highlights": ["Formato compacto e resistente", "Personalização frente e verso", "Ótimo para ações de relacionamento"]
+    },
+    "tag-adesivo-nfc": {
+      "description": "Adesivos NFC para colar em produtos, embalagens, equipamentos ou no verso do celular.",
+      "highlights": ["Cola em qualquer superfície lisa", "Ideal para embalagens e produtos", "Conteúdo fácil de atualizar"]
+    },
+    "pulseira-nfc": {
+      "description": "Pulseira de silicone com chip NFC para credenciamento, eventos e acesso rápido a informações.",
+      "highlights": ["Silicone confortável e personalizável", "Ideal para eventos e credenciamento", "Ajuste fácil ao pulso"]
+    }
+  },
+  "priceOnRequest": "Sob consulta",
+  "quoteNote": "Peça sua cotação sem compromisso",
+  "quantityGroup": "Quantidade de {name}",
+  "decreaseQuantity": "Diminuir quantidade",
+  "increaseQuantity": "Aumentar quantidade",
+  "orderOnWhatsApp": "Pedir no WhatsApp",
+  "removeFromOrder": "No pedido (remover)",
+  "addToOrder": "Adicionar ao pedido",
+  "howTitleEyebrow": "Como funciona",
+  "howTitle": "Do catálogo ao seu produto em três passos",
+  "steps": [
+    {
+      "title": "Escolha os produtos",
+      "text": "Navegue pelo catálogo, selecione os modelos e defina as quantidades."
+    },
+    {
+      "title": "Fale com a gente no WhatsApp",
+      "text": "Envie o pedido pelo WhatsApp e tire suas dúvidas sobre valores e personalização."
+    },
+    {
+      "title": "Produzimos, programamos e entregamos",
+      "text": "Criamos a arte, gravamos o chip NFC com o seu conteúdo e enviamos o pedido."
+    }
+  ],
+  "techEyebrow": "Tecnologia",
+  "techTitle": "O que é NFC?",
+  "techText1": "NFC é uma tecnologia de comunicação por aproximação. Um chip pequeno, colocado dentro do produto, guarda um link ou uma informação, e o celular lê tudo ao encostar.",
+  "techText2": "Na prática, seu cliente encosta o celular e acessa seu contato, suas redes, seu cardápio ou sua página de avaliações na hora.",
+  "compatibilityTitle": "Compatibilidade",
+  "compatibilityList": [
+    "Funciona sem precisar de aplicativo: basta encostar o celular.",
+    "Compatível com iPhone XS ou mais novo.",
+    "Compatível com a maioria dos Android com NFC ativado.",
+    "O link gravado pode ser alterado depois."
+  ],
+  "faqTitle": "Perguntas frequentes",
+  "faqs": [
+    {
+      "question": "Existe pedido mínimo?",
+      "answer": "Não. Você pode pedir a cotação de qualquer quantidade direto pelo WhatsApp, sem compromisso."
+    },
+    {
+      "question": "Qual é o prazo de produção?",
+      "answer": "O prazo depende do produto, da quantidade e da personalização. Consulte no WhatsApp a previsão para o seu pedido."
+    },
+    {
+      "question": "Posso personalizar com o logo da minha empresa?",
+      "answer": "Sim. Os produtos podem ser personalizados com a sua marca. Envie seu logo pelo WhatsApp e confirme os detalhes antes da produção."
+    },
+    {
+      "question": "Posso mudar o link depois?",
+      "answer": "Em geral sim: o conteúdo gravado no chip pode ser atualizado sem trocar o produto. Confirme no WhatsApp o que vale para o modelo escolhido."
+    },
+    {
+      "question": "Vocês entregam para todo o Brasil?",
+      "answer": "Consulte no WhatsApp as condições e o prazo de entrega para a sua região."
+    }
+  ],
+  "finalTitle": "Pronto para fazer seu pedido?",
+  "finalText": "Escolha seus produtos ou fale direto com a nossa equipe pelo WhatsApp.",
+  "orderSummary": "Resumo do pedido",
+  "orderCount": "{count, plural, one {# item} other {# itens}} no pedido",
+  "clearOrder": "Limpar",
+  "sendOrder": "Enviar pedido no WhatsApp"
+}

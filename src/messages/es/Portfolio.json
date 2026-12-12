@@ -1,0 +1,115 @@
+{
+  "skipToCases": "Ir a los casos",
+  "heroTitle": "Nuestras",
+  "heroHighlight": "obras maestras",
+  "heroText": "Transformamos desafíos complejos en soluciones digitales de alto impacto. Explore los casos que están definiendo el mercado.",
+  "filters": {
+    "all": "Todos los proyectos",
+    "website": "Plataformas web",
+    "ecommerce": "E-commerce",
+    "mobile": "Apps móviles"
+  },
+  "successBadge": "Caso de éxito",
+  "impact": "Impacto",
+  "viewCase": "Ver caso: {title}",
+  "emptyTitle": "No se encontraron proyectos",
+  "emptyText": "Pruebe seleccionando otra categoría de filtro.",
+  "ctaTitle": "¿Y si su empresa es el próximo",
+  "ctaHighlight": "Caso de éxito?",
+  "ctaText": "No solo desarrollamos software. Construimos activos digitales que generan valor real para su negocio.",
+  "ctaButton": "Iniciar proyecto",
+  "items": {
+    "noble-smoke": {
+      "fullDescription": "Tienda online para una tabacalera de alto nivel. El sitio presenta catálogos de puros, narguiles, esencias y accesorios, con una estética orientada al lujo y la exclusividad.",
+      "results": "+120% en ventas mensuales"
+    },
+    "union-du-pain": {
+      "fullDescription": "Sitio institucional y catálogo digital para una panadería artesanal de estilo francés. El sitio destaca los panes de fermentación natural, la viennoiserie y los métodos tradicionales de preparación.",
+      "results": "+200% en pedidos en línea"
+    },
+    "terapia-do-bolo": {
+      "fullDescription": "Una vitrina en línea para la venta de tortas caseras y artesanales. El foco está en la sencillez, el sabor y los recuerdos afectivos que puede traer una buena torta con café.",
+      "results": "Reducción del tiempo de atención"
+    },
+    "agd": {
+      "fullDescription": "Sitio corporativo que presenta los servicios y la experiencia de AGD. El foco está en la credibilidad, el portafolio de servicios y la captación de clientes B2B.",
+      "results": "+50% en generación de leads calificados"
+    },
+    "arte-formatti": {
+      "fullDescription": "Portafolio y sitio institucional de una carpintería y empresa de muebles a medida. El sitio destaca la calidad del acabado, los proyectos realizados y la versatilidad de estilos.",
+      "results": "+80% de presupuestos convertidos en proyectos"
+    },
+    "grippa-spa": {
+      "fullDescription": "Sitio web para un spa y centro de bienestar. Presenta los servicios de masajes, tratamientos estéticos y terapias relajantes, con foco en la tranquilidad del ambiente.",
+      "results": "+150% en reservas realizadas desde el sitio"
+    },
+    "masa-viva": {
+      "fullDescription": "Sitio para una pizzería enfocada en la fermentación natural (Masa Viva) y en ingredientes seleccionados. Destaca el menú, la técnica artesanal y el ambiente del restaurante.",
+      "results": "Aumento en el flujo de pedidos directos"
+    },
+    "jaco-academia": {
+      "fullDescription": "Sitio para un gimnasio que presenta los planes, las modalidades ofrecidas (musculación, clases colectivas) y la infraestructura del lugar.",
+      "results": "+20% en nuevas inscripciones"
+    },
+    "marcenaria-ee": {
+      "fullDescription": "Sitio enfocado en presentar los servicios de una carpintería tradicional comprometida con la calidad. Muestra el portafolio de cocinas, gabinetes, closets y paneles.",
+      "results": "Crecimiento constante en la captación de clientes B2C"
+    },
+    "mx-performance": {
+      "fullDescription": "Tienda online de suplementos deportivos, enfocada en productos de alta calidad como proteína whey, creatina y pre-entrenos, diseñada para impulsar el rendimiento de los atletas.",
+      "results": "+150% en ventas en línea"
+    },
+    "hera-verde": {
+      "fullDescription": "Sitio institucional para una tienda y servicio de paisajismo, que presenta sus productos, servicios y consejos de cuidado de plantas, con un aspecto natural y relajante.",
+      "results": "+200% en solicitudes de presupuesto"
+    },
+    "terra-nova": {
+      "fullDescription": "Sitio para el restaurante Terra Nova, que destaca el menú y el ambiente acogedor, y facilita las reservas. Se centra en la cocina local con ingredientes seleccionados.",
+      "results": "+80% en reservas anticipadas"
+    },
+    "cafe-porque-sou-cult": {
+      "fullDescription": "Presencia en línea para una cafetería especializada, que presenta sus granos seleccionados, el menú de bebidas y el ambiente acogedor y 'cult' del local.",
+      "results": "Primeros lugares en búsquedas locales"
+    },
+    "the-coffee": {
+      "fullDescription": "Landing page para The Coffee SS, enfocada en un estilo de vida rápido y moderno, que presenta el menú y la comodidad de pedir y retirar.",
+      "results": "+60% de visitas desde el celular"
+    },
+    "cao-della": {
+      "fullDescription": "Tienda online enfocada en el mercado pet de lujo, que ofrece accesorios, camas y artículos de cuidado con diseños exclusivos para perros.",
+      "results": "+300% de crecimiento mensual"
+    },
+    "sentimental-cafe": {
+      "fullDescription": "Sitio para Sentimental Café, que destaca su menú de cafés y dulces caseros en un ambiente enfocado en la comodidad y el bienestar del cliente.",
+      "results": "Fuerte participación de la comunidad"
+    },
+    "saint-german": {
+      "fullDescription": "Sitio institucional para la panadería artesanal Saint German, que presenta su variedad de panes y dulces y acepta pedidos especiales para eventos.",
+      "results": "-50% en tiempo de atención"
+    },
+    "acc-telecom": {
+      "fullDescription": "Reestructuración digital completa enfocada en SEO y conversión de leads B2B para el sector de telecomunicaciones.",
+      "results": "+200% en leads calificados"
+    },
+    "super-telecom": {
+      "fullDescription": "Plataforma centralizada para la gestión de planes, autoservicio y ventas digitales de fibra óptica.",
+      "results": "Reducción del 40% en el CAC"
+    },
+    "emilie-banko": {
+      "fullDescription": "Experiencia de compra premium con integración de inventario en tiempo real y checkout transparente.",
+      "results": "+300% en facturación online"
+    },
+    "grupoatk": {
+      "fullDescription": "Portal institucional para consolidar la marca y presentar el portafolio de servicios empresariales.",
+      "results": "Autoridad de marca consolidada"
+    },
+    "jh-telecom": {
+      "fullDescription": "Landing pages de alta conversión integradas al embudo de ventas del equipo comercial.",
+      "results": "+150% en el pipeline de ventas"
+    },
+    "bko-consultoria": {
+      "fullDescription": "Sistema unificado para que los consultores gestionen ofertas de múltiples operadoras en una sola interfaz.",
+      "results": "Centralización operativa"
+    }
+  }
+}

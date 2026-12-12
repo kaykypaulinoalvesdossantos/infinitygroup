@@ -2,8 +2,10 @@
 "use client"
 
 import { motion } from "framer-motion"
+import { useTranslations } from "next-intl"
 
 export default function DifferentialsSection() {
+    const t = useTranslations("DifferentialsSection")
     return (
         <section className="w-full md:min-h-[85vh] py-16 md:py-24 bg-card flex items-center justify-center overflow-hidden relative border-t border-border">
 
@@ -22,10 +24,10 @@ export default function DifferentialsSection() {
                     className="text-center mb-12 md:mb-20 max-w-4xl mx-auto"
                 >
                     <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-8 uppercase tracking-tight leading-tight">
-                        Tecnologia que Gera <span className="inline-block text-link">Receita e Escala</span>
+                        {t("titleBefore")} <span className="inline-block text-link">{t("titleHighlight")}</span>
                     </h2>
                     <p className="text-lg md:text-xl text-muted-foreground font-medium max-w-3xl mx-auto leading-relaxed">
-                        Unimos engenharia de software de elite com estratégias de growth hacking. Não entregamos apenas código, entregamos resultados de negócio.
+                        {t("description")}
                     </p>
                 </motion.div>
 
@@ -38,11 +40,10 @@ export default function DifferentialsSection() {
                             <IsoBuildingIcon />
                         </div>
                         <h3 className="text-2xl font-bold text-foreground mb-4">
-                            Centros de
-                            <br />Excelência
+                            {t("items.centers.title1")}<br />{t("items.centers.title2")}
                         </h3>
                         <p className="text-muted-foreground text-sm leading-relaxed max-w-[300px] mx-auto">
-                            Equipes multidisciplinares focadas em organização de processos e arquitetura escalável para suportar o crescimento da sua operação.
+                            {t("items.centers.description")}
                         </p>
                     </div>
 
@@ -52,11 +53,10 @@ export default function DifferentialsSection() {
                             <IsoChartIcon />
                         </div>
                         <h3 className="text-2xl font-bold text-foreground mb-4">
-                            Performance &
-                            <br />Growth Hacking
+                            {t("items.performance.title1")}<br />{t("items.performance.title2")}
                         </h3>
                         <p className="text-muted-foreground text-sm leading-relaxed max-w-[300px] mx-auto">
-                            Estratégias orientadas a dados e ROI. Transformamos tecnologia em uma alavanca de vendas e eficiência operacional.
+                            {t("items.performance.description")}
                         </p>
                     </div>
 
@@ -66,11 +66,10 @@ export default function DifferentialsSection() {
                             <IsoChipIcon />
                         </div>
                         <h3 className="text-2xl font-bold text-foreground mb-4">
-                            IA Nativa &
-                            <br />Automação
+                            {t("items.ai.title1")}<br />{t("items.ai.title2")}
                         </h3>
                         <p className="text-muted-foreground text-sm leading-relaxed max-w-[300px] mx-auto">
-                            Reduza custos e elimine ineficiências. Nossas soluções já nascem com inteligência artificial para colocar seu negócio à frente.
+                            {t("items.ai.description")}
                         </p>
                     </div>
 

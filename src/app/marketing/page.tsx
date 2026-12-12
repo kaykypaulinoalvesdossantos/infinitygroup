@@ -12,26 +12,28 @@ import {
   Megaphone,
   Smartphone,
 } from "lucide-react"
+import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from '@/components/ui/optimized-image'
 import { FaMeta, FaGoogle, FaLinkedin, FaTiktok } from "react-icons/fa6"
 import { SiGoogleanalytics, SiSemrush, SiHubspot, SiGoogleads } from "react-icons/si"
 
 export default function MarketingPage() {
+  const t = useTranslations("MarketingPage")
   const services = [
-    { icon: <Target className="h-6 w-6" />, title: "Tráfego Pago", desc: "Campanhas ultra-segmentadas no Meta e Google para gerar leads qualificados." },
-    { icon: <Search className="h-6 w-6" />, title: "SEO Técnico", desc: "Posicionamento orgânico no Google com otimização on-page e conteúdo." },
-    { icon: <Users className="h-6 w-6" />, title: "Social Media", desc: "Gestão estratégica para criar comunidade e autoridade para sua marca." },
-    { icon: <Megaphone className="h-6 w-6" />, title: "Inbound Marketing", desc: "Atraia e converta leads com fluxos de nutrição automatizados." },
-    { icon: <BarChart3 className="h-6 w-6" />, title: "B.I. & Analytics", desc: "Dashboards em tempo real para monitorar ROI e custo por aquisição." },
-    { icon: <Smartphone className="h-6 w-6" />, title: "Conversion (CRO)", desc: "Otimização de páginas para transformar visitantes em clientes." },
+    { icon: <Target className="h-6 w-6" />, title: t("services.paidTraffic.title"), desc: t("services.paidTraffic.desc") },
+    { icon: <Search className="h-6 w-6" />, title: t("services.seo.title"), desc: t("services.seo.desc") },
+    { icon: <Users className="h-6 w-6" />, title: t("services.socialMedia.title"), desc: t("services.socialMedia.desc") },
+    { icon: <Megaphone className="h-6 w-6" />, title: t("services.inbound.title"), desc: t("services.inbound.desc") },
+    { icon: <BarChart3 className="h-6 w-6" />, title: t("services.bi.title"), desc: t("services.bi.desc") },
+    { icon: <Smartphone className="h-6 w-6" />, title: t("services.cro.title"), desc: t("services.cro.desc") },
   ]
 
   const methodology = [
-    { step: "01", title: "Tração", text: "Atração de visitantes qualificados em massa via Ads e SEO." },
-    { step: "02", title: "Ativação", text: "Experiência de onboarding que demonstra valor imediato." },
-    { step: "03", title: "Retenção", text: "Estratégias de LTV para manter o cliente comprando." },
-    { step: "04", title: "Receita", text: "Otimização de checkout e pricing para maximizar margem." },
+    { step: "01", title: t("methodology.traction.title"), text: t("methodology.traction.text") },
+    { step: "02", title: t("methodology.activation.title"), text: t("methodology.activation.text") },
+    { step: "03", title: t("methodology.retention.title"), text: t("methodology.retention.text") },
+    { step: "04", title: t("methodology.revenue.title"), text: t("methodology.revenue.text") },
   ]
 
   return (
@@ -54,27 +56,27 @@ export default function MarketingPage() {
           >
             <div className="flex justify-center mb-6">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white/90 font-medium text-sm">
-                <TrendingUp size={16} /> Crescimento e Performance
+                <TrendingUp size={16} /> {t("heroBadge")}
               </span>
             </div>
 
             <h1 className="font-bold text-5xl lg:text-7xl text-white mb-8 leading-tight drop-shadow-lg">
-              Domine o <span className="text-primary">Digital.</span> <br />
-              Venda com Precisão.
+              {t("heroTitle")} <span className="text-primary">{t("heroHighlight")}</span> <br />
+              {t("heroTitleEnd")}
             </h1>
             <p className="text-xl text-slate-200 font-medium mb-12 leading-relaxed max-w-2xl mx-auto drop-shadow-md">
-              Transformamos dados em receita. Estratégias de tráfego, SEO e conteúdo desenhadas para uma única meta: ROI Positivo.
+              {t("heroDescription")}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary-hover text-primary-foreground font-bold h-14 px-10 rounded-xl shadow-lg shadow-blue-500/30 text-lg border-0">
                 <Link href="/orcamento">
-                  Acelerar Meu Negócio <ArrowRight className="ml-2" />
+                  {t("heroCta")} <ArrowRight className="ml-2" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 hover:text-white font-bold h-14 px-10 rounded-xl text-lg">
                 <Link href="#servicos">
-                  Ver Estratégias
+                  {t("seeStrategies")}
                 </Link>
               </Button>
             </div>
@@ -106,13 +108,13 @@ export default function MarketingPage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-              Estratégias
+              {t("servicesBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Arsenal de <span className="text-primary">Crescimento</span>
+              {t("servicesTitle")} <span className="text-primary">{t("servicesHighlight")}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Utilizamos um mix de canais validados para encontrar seu cliente onde ele estiver.
+              {t("servicesDescription")}
             </p>
           </div>
 
@@ -145,13 +147,13 @@ export default function MarketingPage() {
             {/* Steps */}
             <div>
               <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-                Metodologia
+                {t("methodologyBadge")}
               </span>
               <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-8">
-                O Funil de <span className="text-primary">Vendas Infinito</span>
+                {t("methodologyTitle")} <span className="text-primary">{t("methodologyHighlight")}</span>
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed mb-10">
-                Não acreditamos em mágica. Acreditamos em processos data-driven que cobrem toda a jornada do cliente.
+                {t("methodologyDescription")}
               </p>
 
               <div className="space-y-6">
@@ -176,7 +178,7 @@ export default function MarketingPage() {
                 <div className="col-span-2 relative h-[280px] rounded-2xl overflow-hidden shadow-xl">
                   <OptimizedImage
                     src="/images/marketing_funnel.png"
-                    alt="Funil de vendas"
+                    alt={t("funnelImageAlt")}
                     width={600}
                     height={400}
                     className="w-full h-full object-cover"
@@ -191,13 +193,13 @@ export default function MarketingPage() {
                 {/* Stat Card 1 */}
                 <div className="bg-background p-6 rounded-2xl border border-border flex flex-col items-center justify-center text-center">
                   <h4 className="font-bold text-4xl text-primary mb-2">+150%</h4>
-                  <span className="text-sm text-muted-foreground font-medium">Leads Qualificados</span>
+                  <span className="text-sm text-muted-foreground font-medium">{t("statLeads")}</span>
                 </div>
 
                 {/* Stat Card 2 */}
                 <div className="bg-background p-6 rounded-2xl border border-border flex flex-col items-center justify-center text-center">
                   <TrendingUp className="w-10 h-10 text-primary mb-2" />
-                  <span className="text-sm text-muted-foreground font-medium">Escala Previsível</span>
+                  <span className="text-sm text-muted-foreground font-medium">{t("statScale")}</span>
                 </div>
               </div>
             </div>
@@ -210,7 +212,7 @@ export default function MarketingPage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-8">
-              Plataformas que <span className="text-primary">Dominamos</span>
+              {t("technologiesTitle")} <span className="text-primary">{t("technologiesHighlight")}</span>
             </h2>
             <div className="flex flex-wrap justify-center gap-8 md:gap-12 opacity-80 max-w-4xl mx-auto grayscale hover:grayscale-0 transition-all duration-500">
               <FaMeta size={48} className="text-[#0668E1] md:hover:scale-110 transition-transform" title="Meta Ads" />
@@ -234,16 +236,16 @@ export default function MarketingPage() {
 
             <div className="relative z-10 max-w-3xl mx-auto">
               <span className="inline-block px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white/90 font-bold text-sm mb-6">
-                PARE DE QUEIMAR DINHEIRO
+                {t("ctaBadge")}
               </span>
               <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
-                Quantos clientes você perdeu <span className="text-primary">hoje?</span>
+                {t("ctaTitle")} <span className="text-primary">{t("ctaHighlight")}</span>
               </h2>
               <p className="text-lg text-slate-200 mb-10 leading-relaxed">
-                Tráfego sem estratégia é doação. Vamos criar uma máquina de vendas previsível para o seu negócio.
+                {t("ctaDescription")}
               </p>
               <Button asChild size="lg" className="bg-card text-primary hover:bg-muted font-bold h-auto min-h-14 md:h-16 w-full sm:w-auto whitespace-normal px-6 md:px-12 rounded-xl text-lg md:text-xl shadow-2xl">
-                <Link href="/orcamento">Quero Escalar Minhas Vendas <ArrowRight className="ml-2" /></Link>
+                <Link href="/orcamento">{t("ctaButton")} <ArrowRight className="ml-2" /></Link>
               </Button>
             </div>
           </div>

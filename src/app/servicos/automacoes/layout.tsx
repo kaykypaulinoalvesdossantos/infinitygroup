@@ -1,10 +1,10 @@
+import { getTranslations } from "next-intl/server"
 import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = createPageMetadata(
-  "Automação empresarial e inteligência artificial",
-  "Automatize tarefas, conecte sistemas e reduza erros com integrações, RPA e inteligência artificial aplicados à sua operação.",
-  "/servicos/automacoes",
-)
+export async function generateMetadata() {
+  const t = await getTranslations("ServiceMeta")
+  return createPageMetadata(t("automacoes.title"), t("automacoes.description"), "/servicos/automacoes")
+}
 
 export default function AutomacoesLayout({ children }: { children: React.ReactNode }) {
   return children

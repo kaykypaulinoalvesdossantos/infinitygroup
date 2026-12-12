@@ -1,0 +1,26 @@
+{
+  "loja": {
+    "title": "NFC Shop",
+    "description": "NFC business cards, NFC review plaques and personalised gifts. Choose your products and order directly on WhatsApp."
+  },
+  "marketing": {
+    "title": "Data-driven digital marketing",
+    "description": "Strategy, media, content and technology connected to grow acquisition, conversion and sales predictability."
+  },
+  "orcamento": {
+    "title": "Request a quote",
+    "description": "Tell Infinity Groups about your challenge and get an initial technical assessment for your website, system, app, e-commerce or automation."
+  },
+  "portfolio": {
+    "title": "Portfolio and success stories",
+    "description": "Explore websites, systems, apps and automations built by Infinity Groups for companies across different industries."
+  },
+  "produtos": {
+    "title": "Digital products",
+    "description": "Discover Infinity Groups' own products to automate sales, organise operations and track results in real time."
+  },
+  "sobre": {
+    "title": "About Infinity Groups",
+    "description": "Meet Infinity Groups, how we work and how we turn business challenges into secure, scalable digital products."
+  }
+}

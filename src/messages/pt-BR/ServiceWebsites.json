@@ -1,0 +1,65 @@
+{
+  "heroTitle": "Websites que",
+  "heroHighlight": "Geram Resultados",
+  "heroDescription": "Construímos plataformas digitais de alta performance projetadas para posicionar sua marca como autoridade e converter visitantes em clientes.",
+  "requestQuote": "Solicitar Orçamento",
+  "seeBenefits": "Ver Benefícios",
+  "processImageAlt": "Processo de Desenvolvimento",
+  "benefitsBadge": "Diferenciais",
+  "benefitsTitle": "Por que escolher a",
+  "benefitsHighlight": "Infinity?",
+  "benefitsDescription": "Não entregamos apenas código. Entregamos uma ferramenta de vendas e posicionamento robusta e escalável.",
+  "benefits": {
+    "globalPresence": {
+      "title": "Presença Global",
+      "desc": "Seu negócio acessível 24/7 com infraestrutura distribuída globalmente."
+    },
+    "seo": {
+      "title": "SEO Nativo",
+      "desc": "Estrutura otimizada para Google desde a primeira linha de código."
+    },
+    "mobileFirst": {
+      "title": "Mobile First",
+      "desc": "Design responsivo que funciona perfeitamente em qualquer dispositivo."
+    },
+    "security": {
+      "title": "Segurança Máxima",
+      "desc": "Proteção contra ataques, SSL avançado e boas práticas de segurança."
+    },
+    "uxui": {
+      "title": "UX/UI Premium",
+      "desc": "Interfaces intuitivas desenhadas para guiar o usuário até a conversão."
+    },
+    "performance": {
+      "title": "Performance Extrema",
+      "desc": "Carregamento instantâneo com Next.js, React e tecnologias modernas."
+    }
+  },
+  "processBadge": "Processo",
+  "processTitle": "Do Conceito ao",
+  "processHighlight": "Lançamento",
+  "processDescription": "Nosso processo é ágil e transparente. Você acompanha cada etapa, garantindo que o resultado supere suas expectativas.",
+  "steps": {
+    "briefing": {
+      "title": "Briefing & Estratégia",
+      "text": "Análise profunda do seu negócio e objetivos."
+    },
+    "design": {
+      "title": "UI/UX Design",
+      "text": "Criação de protótipos de alta fidelidade para aprovação."
+    },
+    "development": {
+      "title": "Desenvolvimento Full-Code",
+      "text": "Programação limpa com Next.js e TypeScript."
+    },
+    "testDeploy": {
+      "title": "Testes & Deploy",
+      "text": "Validação rigorosa e publicação em produção."
+    }
+  },
+  "performanceTitle": "Código de Alta Performance",
+  "ctaTitle": "Pronto para",
+  "ctaHighlight": "Evoluir Digitalmente?",
+  "ctaDescription": "Não deixe sua empresa no passado. Tenha um website que reflete a qualidade do seu negócio.",
+  "startProject": "Iniciar Projeto Agora"
+}

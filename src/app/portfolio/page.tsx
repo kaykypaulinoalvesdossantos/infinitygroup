@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import { useTranslations } from "next-intl"
 import { motion, AnimatePresence } from "framer-motion"
 import { ArrowRight, Filter, Layers, Smartphone, Monitor, ShoppingCart, CheckCircle2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -556,15 +557,16 @@ const portfolioItems = [
 ]
 
 export default function PortfolioPage() {
+  const t = useTranslations("Portfolio")
   const [filter, setFilter] = useState("all")
 
   const filteredItems = filter === "all" ? portfolioItems : portfolioItems.filter((item) => item.category === filter)
 
   const categories = [
-    { id: 'all', label: 'Todos os Projetos', icon: Layers },
-    { id: 'website', label: 'Plataformas Web', icon: Monitor },
-    { id: 'ecommerce', label: 'E-commerce', icon: ShoppingCart },
-    { id: 'mobile', label: 'Apps Mobile', icon: Smartphone },
+    { id: 'all', label: t("filters.all"), icon: Layers },
+    { id: 'website', label: t("filters.website"), icon: Monitor },
+    { id: 'ecommerce', label: t("filters.ecommerce"), icon: ShoppingCart },
+    { id: 'mobile', label: t("filters.mobile"), icon: Smartphone },
   ].filter((cat) => cat.id === "all" || portfolioItems.some((item) => item.category === cat.id))
 
   return (
@@ -593,11 +595,10 @@ export default function PortfolioPage() {
             className="max-w-4xl mx-auto"
           >
             <h1 className="font-bold text-5xl lg:text-7xl text-white mb-6 leading-tight drop-shadow-lg">
-              Nossas <span className="text-primary">Obras Primas</span>
+              {t("heroTitle")} <span className="text-primary">{t("heroHighlight")}</span>
             </h1>
             <p className="text-xl text-foreground-subtle font-medium mb-10 leading-relaxed drop-shadow-md max-w-2xl mx-auto">
-              Transformamos desafios complexos em soluções digitais de alto impacto. Explore os cases que estão definindo o mercado.
-            </p>
+              {t("heroText")}</p>
           </motion.div>
         </div>
 
@@ -605,7 +606,7 @@ export default function PortfolioPage() {
         <div className="absolute bottom-0 left-0 right-0 z-20 flex items-end justify-center pointer-events-none">
           <div className="flex-1 h-[70px] bg-background -mr-0.5 relative z-20" />
           <div className="relative shrink-0 w-[505px] h-[70px] pointer-events-auto z-10">
-            <a href="#cases" aria-label="Ir para os cases" className="block relative w-full h-full">
+            <a href="#cases" aria-label={t("skipToCases")} className="block relative w-full h-full">
               <svg
                 version="1.1"
                 xmlns="http://www.w3.org/2000/svg"
@@ -682,7 +683,7 @@ export default function PortfolioPage() {
                     {/* Floating Badge */}
                     <div className="absolute top-4 right-4">
                       <span className="bg-card/90 backdrop-blur text-primary text-xs font-bold px-3 py-1.5 rounded-full shadow-sm flex items-center gap-1">
-                        <CheckCircle2 size={12} aria-hidden="true" /> Case de Sucesso
+                        <CheckCircle2 size={12} aria-hidden="true" /> {t("successBadge")}
                       </span>
                     </div>
                   </div>
@@ -697,7 +698,7 @@ export default function PortfolioPage() {
                         </Link>
                       </h3>
                       <p className="text-muted-foreground text-sm leading-relaxed line-clamp-3">
-                        {project.fullDescription}
+                        {t(`items.${project.id}.fullDescription`)}
                       </p>
                     </div>
 
@@ -712,12 +713,12 @@ export default function PortfolioPage() {
 
                       <div className="pt-6 border-t border-border flex items-center justify-between">
                         <div>
-                          <span className="text-[10px] text-primary font-bold uppercase tracking-widest block mb-1">Impacto</span>
-                          <span className="text-foreground font-bold text-sm">{project.results}</span>
+                          <span className="text-[10px] text-primary font-bold uppercase tracking-widest block mb-1">{t("impact")}</span>
+                          <span className="text-foreground font-bold text-sm">{t(`items.${project.id}.results`)}</span>
                         </div>
                         <Link
                           href={`/portfolio/${project.id}`}
-                          aria-label={`Ver case ${project.title}`}
+                          aria-label={t("viewCase", { title: project.title })}
                           className="relative z-10 w-10 h-10 rounded-full bg-primary text-primary-foreground flex items-center justify-center shadow-lg shadow-blue-500/30 md:hover:scale-110 transition-transform"
                         >
                           <ArrowRight size={18} aria-hidden="true" />
@@ -735,8 +736,8 @@ export default function PortfolioPage() {
               <div className="w-16 h-16 bg-muted rounded-full flex items-center justify-center text-foreground-subtle mb-4">
                 <Filter size={24} />
               </div>
-              <h3 className="font-bold text-foreground text-xl">Nenhum projeto encontrado</h3>
-              <p className="text-muted-foreground">Tente selecionar outra categoria de filtro.</p>
+              <h3 className="font-bold text-foreground text-xl">{t("emptyTitle")}</h3>
+              <p className="text-muted-foreground">{t("emptyText")}</p>
             </div>
           )}
 
@@ -752,13 +753,12 @@ export default function PortfolioPage() {
 
             <div className="relative z-10 max-w-2xl mx-auto">
               <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
-                Sua empresa no próximo <span className="text-blue-300">Case de Sucesso?</span>
+                {t("ctaTitle")} <span className="text-blue-300">{t("ctaHighlight")}</span>
               </h2>
               <p className="text-lg text-white/80 mb-10 leading-relaxed">
-                Não desenvolvemos apenas software. Construímos ativos digitais que geram valor real para o seu negócio.
-              </p>
+                {t("ctaText")}</p>
               <Button asChild size="lg" className="bg-card text-primary hover:bg-muted font-bold h-auto min-h-14 md:h-16 w-full sm:w-auto whitespace-normal px-6 md:px-12 rounded-xl text-lg md:text-xl shadow-2xl">
-                <Link href="/orcamento">Iniciar Projeto <ArrowRight className="ml-2" /></Link>
+                <Link href="/orcamento">{t("ctaButton")} <ArrowRight className="ml-2" /></Link>
               </Button>
             </div>
           </div>

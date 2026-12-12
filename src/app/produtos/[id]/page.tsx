@@ -4,90 +4,42 @@ import { notFound } from "next/navigation"
 import Link from "next/link"
 import { motion, useScroll, useTransform } from "framer-motion"
 import { ArrowLeft, ExternalLink, CheckCircle2, Users, Zap, MessageSquare, DollarSign, Shield, Globe, X, ChevronRight, Play } from "lucide-react"
+import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from "@/components/ui/optimized-image"
 import { useRef } from "react"
 
-// Dados completos dos produtos (Preserved Data)
+// Dados do produto (textos em messages/<locale>/ProdutoDetalhe.json, em products.<id>)
 const productsData: Record<string, any> = {
     "infinity-crm": {
         id: "infinity-crm",
         name: "Infinity CRM",
         tagline: "Gestão Completa para Operadoras de Telecom",
-        description: "Centralize vendas, comissões e leads em uma única plataforma. O Infinity CRM é a solução definitiva para revendas que querem escalar com organização e previsibilidade.",
         image: "/images/logo_produtos/Foto do zap.png",
         externalLink: "https://infinitygroupscrm.com.br/",
         status: "Disponível",
 
         features: [
-            {
-                icon: <Users size={24} />,
-                title: "Gestão de Equipes",
-                description: "Ambiente dedicado para cada vendedor com controle de hierarquia, metas e comissionamento automático."
-            },
-            {
-                icon: <Zap size={24} />,
-                title: "Automação de Vendas",
-                description: "Workflows inteligentes que notificam sobre follow-ups, renovações e oportunidades de upsell."
-            },
-            {
-                icon: <MessageSquare size={24} />,
-                title: "BKO Integrado",
-                description: "Conecte vendas e backoffice em um fluxo único. Elimine planilhas e erros de comunicação manual."
-            },
-            {
-                icon: <DollarSign size={24} />,
-                title: "Gestão Financeira",
-                description: "Controle completo de contas a receber, repasses de comissões e fluxo de caixa da operação."
-            },
-            {
-                icon: <Shield size={24} />,
-                title: "Segurança de Dados",
-                description: "Proteção total da sua base de clientes com níveis de acesso granulares e logs de auditoria."
-            },
-            {
-                icon: <Globe size={24} />,
-                title: "Multi-Operadoras",
-                description: "Gerencie Vivo, Claro, Tim e outras operadoras em uma única interface padronizada."
-            }
+            { icon: <Users size={24} /> },
+            { icon: <Zap size={24} /> },
+            { icon: <MessageSquare size={24} /> },
+            { icon: <DollarSign size={24} /> },
+            { icon: <Shield size={24} /> },
+            { icon: <Globe size={24} /> }
         ],
-
-        stats: [
-            { number: "2.500+", label: "Vendas/Mês" },
-            { number: "45%", label: "Aumento em Conversão" },
-            { number: "15h", label: "Economia Semanal" },
-            { number: "3 dias", label: "Redução no BKO" }
-        ],
-
-        beforeAfter: {
-            before: [
-                "Planilhas desorganizadas e descentralizadas",
-                "Leads perdidos por falta de follow-up",
-                "BKO sem visibilidade do status real",
-                "Comissões calculadas manualmente",
-                "Relatórios demoram dias para gerar",
-                "Dificuldade multioperadoras"
-            ],
-            after: [
-                "Sistema centralizado e 100% automatizado",
-                "Agendamentos e lembretes inteligentes",
-                "Status em tempo real com histórico",
-                "Cálculo automático de comissões",
-                "Dashboards instantâneos 24/7",
-                "Configuração por operadora"
-            ]
-        },
-
-        benefits: [
-            "Setup em 24h",
-            "Sem fidelidade",
-            "Suporte 24/7",
-            "Migração Gratuita"
-        ]
     }
 }
 
+type ProductCopy = {
+    description: string
+    stats: { number: string; label: string }[]
+    features: { title: string; description: string }[]
+    beforeAfter: { before: string[]; after: string[] }
+    benefits: string[]
+}
+
 export default function ProductDetailPage({ params }: { params: { id: string } }) {
+    const t = useTranslations("ProdutoDetalhe")
     const product = productsData[params.id]
     const containerRef = useRef(null)
     const { scrollYProgress } = useScroll({ target: containerRef })
@@ -96,6 +48,8 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
     if (!product) {
         notFound()
     }
+
+    const copy = t.raw(`products.${product.id}`) as ProductCopy
 
     return (
         <main ref={containerRef} className="flex flex-col w-full bg-card selection:bg-info min-h-screen">
@@ -133,7 +87,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                         </div>
 
                         <p className="text-xl md:text-2xl text-muted-foreground mb-8 font-light leading-relaxed">
-                            {product.description}
+                            {copy.description}
                         </p>
 
                         <div className="flex flex-col sm:flex-row gap-4">
@@ -142,7 +96,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                                 className="h-14 px-8 text-lg bg-primary hover:bg-primary-hover text-primary-foreground rounded-full shadow-lg shadow-blue-600/20 transition-all md:hover:scale-105"
                             >
                                 <a href={product.externalLink} target="_blank" rel="noopener noreferrer">
-                                    Começar Agora <ChevronRight className="ml-2 w-5 h-5" />
+                                    {t("ui.getStarted")} <ChevronRight className="ml-2 w-5 h-5" />
                                 </a>
                             </Button>
                             <Button
@@ -151,13 +105,13 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                                 className="h-14 px-8 text-lg border-2 border-input text-muted-foreground hover:border-info-border hover:bg-info rounded-full"
                             >
                                 <Link href="/orcamento">
-                                    <Play className="mr-2 w-4 h-4 fill-current" /> Ver Demonstração
+                                    <Play className="mr-2 w-4 h-4 fill-current" /> {t("ui.viewDemo")}
                                 </Link>
                             </Button>
                         </div>
 
                         <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm font-medium text-muted-foreground">
-                            {product.benefits.map((benefit: string, i: number) => (
+                            {copy.benefits.map((benefit: string, i: number) => (
                                 <div key={i} className="flex items-center gap-2">
                                     <CheckCircle2 className="w-4 h-4 text-green-500" />
                                     {benefit}
@@ -179,7 +133,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                             <div className="w-full h-full flex items-center justify-center bg-muted relative">
                                 <OptimizedImage
                                     src="/images/crm/dashboard-team.png"
-                                    alt="Equipe utilizando o Dashboard Infinity CRM"
+                                    alt={t("ui.heroImageAlt")}
                                     width={800}
                                     height={600}
                                     className="w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-105"
@@ -194,7 +148,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                         >
                             <div className="text-4xl font-bold text-blue-600 mb-1">45%</div>
                             <div className="text-xs text-muted-foreground font-medium uppercase tracking-wide">
-                                Aumento médio em conversão de vendas
+                                {t("ui.floatingStat")}
                             </div>
                         </motion.div>
                     </motion.div>
@@ -205,7 +159,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
             <section className="bg-slate-900 py-16 text-white">
                 <div className="container-premium">
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x-0 md:divide-x divide-white/10">
-                        {product.stats.map((stat: any, idx: number) => (
+                        {copy.stats.map((stat, idx: number) => (
                             <div key={idx} className="text-center px-4">
                                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">{stat.number}</div>
                                 <div className="text-sm text-slate-300 font-medium uppercase tracking-wider">{stat.label}</div>
@@ -220,10 +174,10 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                 <div className="container-premium">
                     <div className="text-center max-w-2xl mx-auto mb-12 md:mb-20">
                         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
-                            Tudo o que você precisa em um só lugar
+                            {t("ui.featuresTitle")}
                         </h2>
                         <p className="text-lg text-muted-foreground">
-                            Uma suíte completa de ferramentas desenhada especificamente para a realidade das operadoras de telecom.
+                            {t("ui.featuresLead")}
                         </p>
                     </div>
 
@@ -241,9 +195,9 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                                 <div className="w-14 h-14 rounded-xl bg-info text-info-foreground flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-primary-foreground transition-colors duration-300">
                                     {feature.icon}
                                 </div>
-                                <h3 className="text-xl font-bold text-foreground mb-3">{feature.title}</h3>
+                                <h3 className="text-xl font-bold text-foreground mb-3">{copy.features[idx].title}</h3>
                                 <p className="text-muted-foreground leading-relaxed">
-                                    {feature.description}
+                                    {copy.features[idx].description}
                                 </p>
                             </motion.div>
                         ))}
@@ -255,9 +209,9 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
             <section className="py-24 bg-card overflow-hidden">
                 <div className="container-premium">
                     <div className="text-center max-w-3xl mx-auto mb-12 md:mb-20">
-                        <span className="text-blue-600 font-bold tracking-wider text-sm uppercase mb-4 block">Porque Mudar?</span>
+                        <span className="text-blue-600 font-bold tracking-wider text-sm uppercase mb-4 block">{t("ui.changeEyebrow")}</span>
                         <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6">
-                            A evolução da sua operação
+                            {t("ui.changeTitle")}
                         </h2>
                     </div>
 
@@ -272,10 +226,10 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                         <div className="bg-muted rounded-3xl p-6 md:p-10 border border-border">
                             <h3 className="text-2xl font-bold text-foreground-subtle mb-8 flex items-center gap-3">
                                 <span className="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center text-muted-foreground"><X size={16} /></span>
-                                Operação Tradicional
+                                {t("ui.traditional")}
                             </h3>
                             <ul className="space-y-6">
-                                {product.beforeAfter.before.map((item: string, i: number) => (
+                                {copy.beforeAfter.before.map((item: string, i: number) => (
                                     <li key={i} className="flex items-start gap-4 text-muted-foreground">
                                         <X className="w-5 h-5 text-red-400 flex-shrink-0 mt-0.5" />
                                         <span className="font-medium">{item}</span>
@@ -289,10 +243,10 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                             <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-blue-500 to-indigo-500" />
                             <h3 className="text-2xl font-bold text-foreground mb-8 flex items-center gap-3">
                                 <span className="w-8 h-8 rounded-full bg-info flex items-center justify-center text-blue-600"><CheckCircle2 size={16} /></span>
-                                Com Infinity CRM
+                                {t("ui.withInfinity")}
                             </h3>
                             <ul className="space-y-6">
-                                {product.beforeAfter.after.map((item: string, i: number) => (
+                                {copy.beforeAfter.after.map((item: string, i: number) => (
                                     <li key={i} className="flex items-start gap-4 text-foreground">
                                         <CheckCircle2 className="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" />
                                         <span className="font-semibold">{item}</span>
@@ -317,10 +271,10 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
 
                         <div className="relative z-10 max-w-3xl mx-auto">
                             <h2 className="text-3xl md:text-5xl font-bold mb-8">
-                                Pronto para escalar seus resultados?
+                                {t("ui.finalTitle")}
                             </h2>
                             <p className="text-xl text-blue-100 mb-12">
-                                Experimente a plataforma que está revolucionando o mercado de telecomunicações.
+                                {t("ui.finalText")}
                             </p>
                             <div className="flex flex-col sm:flex-row justify-center gap-4">
                                 <Button
@@ -329,7 +283,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                                     className="bg-card text-blue-600 hover:bg-info h-auto min-h-[56px] md:h-16 w-full sm:w-auto whitespace-normal px-6 md:px-12 rounded-full font-bold text-lg shadow-lg"
                                 >
                                     <a href={product.externalLink} target="_blank" rel="noopener noreferrer">
-                                        Solicitar Demonstração
+                                        {t("ui.requestDemo")}
                                     </a>
                                 </Button>
                             </div>

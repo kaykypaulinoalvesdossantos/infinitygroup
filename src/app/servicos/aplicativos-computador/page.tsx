@@ -13,6 +13,7 @@ import {
   Code2,
   Server
 } from "lucide-react"
+import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from '@/components/ui/optimized-image'
 import { IoLogoElectron } from "react-icons/io5"
@@ -20,13 +21,14 @@ import { SiDotnet, SiSqlite, SiPostgresql, SiDocker, SiPython } from "react-icon
 import { FaWindows, FaLinux, FaApple } from "react-icons/fa"
 
 export default function AplicativosComputadorPage() {
+  const t = useTranslations("ServiceDesktopApps")
   const benefits = [
-    { icon: <Cpu className="w-6 h-6" />, title: "Performance Bruta", desc: "Acesso direto à CPU e GPU para processamento pesado sem latência de rede." },
-    { icon: <Shield className="w-6 h-6" />, title: "Segurança Máxima", desc: "Dados armazenados localmente ou em rede fechada, longe de vulnerabilidades web." },
-    { icon: <HardDrive className="w-6 h-6" />, title: "Modo Offline Real", desc: "Funcionalidade total mesmo sem conexão com a internet." },
-    { icon: <Target className="w-6 h-6" />, title: "Produtividade", desc: "Interfaces otimizadas para workflows complexos e uso intensivo." },
-    { icon: <Layers className="w-6 h-6" />, title: "Integração Profunda", desc: "Comunicação direta com impressoras, scanners e hardware." },
-    { icon: <Code2 className="w-6 h-6" />, title: "Estabilidade", desc: "Softwares estáveis que não quebram com atualizações de navegador." },
+    { icon: <Cpu className="w-6 h-6" />, title: t("benefits.rawPerformance.title"), desc: t("benefits.rawPerformance.desc") },
+    { icon: <Shield className="w-6 h-6" />, title: t("benefits.security.title"), desc: t("benefits.security.desc") },
+    { icon: <HardDrive className="w-6 h-6" />, title: t("benefits.offline.title"), desc: t("benefits.offline.desc") },
+    { icon: <Target className="w-6 h-6" />, title: t("benefits.productivity.title"), desc: t("benefits.productivity.desc") },
+    { icon: <Layers className="w-6 h-6" />, title: t("benefits.integration.title"), desc: t("benefits.integration.desc") },
+    { icon: <Code2 className="w-6 h-6" />, title: t("benefits.stability.title"), desc: t("benefits.stability.desc") },
   ]
 
   const technologies = [
@@ -39,10 +41,10 @@ export default function AplicativosComputadorPage() {
   ]
 
   const steps = [
-    { step: "01", title: "Análise de Requisitos", text: "Mapeamento detalhado de fluxos de trabalho e regras de negócio." },
-    { step: "02", title: "Arquitetura & Prototipagem", text: "Definição de stack tecnológica e design de interface." },
-    { step: "03", title: "Desenvolvimento Ágil", text: "Sprints focadas em funcionalidades com entregas frequentes." },
-    { step: "04", title: "QA & Deploy", text: "Testes automatizados e instalação assistida." },
+    { step: "01", title: t("steps.requirements.title"), text: t("steps.requirements.text") },
+    { step: "02", title: t("steps.architecture.title"), text: t("steps.architecture.text") },
+    { step: "03", title: t("steps.development.title"), text: t("steps.development.text") },
+    { step: "04", title: t("steps.qa.title"), text: t("steps.qa.text") },
   ]
 
   return (
@@ -77,22 +79,22 @@ export default function AplicativosComputadorPage() {
             </div>
 
             <h1 className="font-bold text-5xl lg:text-7xl text-white mb-8 leading-tight drop-shadow-lg">
-              Software Desktop de <br />
-              <span className="text-primary">Alta Performance</span>
+              {t("heroTitle")} <br />
+              <span className="text-primary">{t("heroHighlight")}</span>
             </h1>
             <p className="text-xl text-slate-200 font-medium mb-12 leading-relaxed max-w-2xl mx-auto drop-shadow-md">
-              Desenvolvemos soluções robustas que operam offline, integram-se profundamente ao hardware e processam dados massivos com eficiência.
+              {t("heroDescription")}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary-hover text-primary-foreground font-bold h-14 px-10 rounded-xl shadow-lg shadow-blue-500/30 text-lg border-0">
                 <Link href="/orcamento">
-                  Solicitar Orçamento <ArrowRight className="ml-2" />
+                  {t("requestQuote")} <ArrowRight className="ml-2" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 hover:text-white font-bold h-14 px-10 rounded-xl text-lg">
                 <Link href="#tecnologias">
-                  Ver Tecnologias
+                  {t("seeTech")}
                 </Link>
               </Button>
             </div>
@@ -124,13 +126,13 @@ export default function AplicativosComputadorPage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-              Vantagens
+              {t("benefitsBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Por que investir em <span className="text-primary">Desktop?</span>
+              {t("benefitsTitle")} <span className="text-primary">{t("benefitsHighlight")}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Para operações críticas que exigem performance bruta, segurança local e estabilidade total.
+              {t("benefitsDescription")}
             </p>
           </div>
 
@@ -164,22 +166,22 @@ export default function AplicativosComputadorPage() {
             <div className="relative">
               <div className="grid grid-cols-2 gap-4">
                 <div className="col-span-2 relative h-[280px] rounded-2xl overflow-hidden shadow-xl">
-                  <OptimizedImage src="/images/programador-pc.webp" alt="Desenvolvimento Desktop" width={600} height={400} className="w-full h-full object-cover" />
+                  <OptimizedImage src="/images/programador-pc.webp" alt={t("processImageAlt")} width={600} height={400} className="w-full h-full object-cover" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                   <div className="absolute bottom-6 left-6">
                     <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full mb-2">System.Architecture</span>
-                    <h4 className="font-bold text-xl text-white">Engenharia de Software</h4>
+                    <h4 className="font-bold text-xl text-white">{t("imageTitle")}</h4>
                   </div>
                 </div>
                 <div className="bg-background p-6 rounded-2xl border border-border">
                   <Database className="w-10 h-10 text-primary mb-4" />
-                  <h4 className="font-bold text-lg text-foreground mb-2">Banco de Dados</h4>
-                  <p className="text-sm text-muted-foreground">Arquitetura para alta disponibilidade.</p>
+                  <h4 className="font-bold text-lg text-foreground mb-2">{t("dbTitle")}</h4>
+                  <p className="text-sm text-muted-foreground">{t("dbDesc")}</p>
                 </div>
                 <div className="bg-background p-6 rounded-2xl border border-border">
                   <Server className="w-10 h-10 text-primary mb-4" />
-                  <h4 className="font-bold text-lg text-foreground mb-2">Infraestrutura</h4>
-                  <p className="text-sm text-muted-foreground">Deploy automatizado e manutenção.</p>
+                  <h4 className="font-bold text-lg text-foreground mb-2">{t("infraTitle")}</h4>
+                  <p className="text-sm text-muted-foreground">{t("infraDesc")}</p>
                 </div>
               </div>
             </div>
@@ -187,13 +189,13 @@ export default function AplicativosComputadorPage() {
             {/* Steps */}
             <div>
               <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-                Metodologia
+                {t("processBadge")}
               </span>
               <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-8">
-                Ciclo de <span className="text-primary">Vida Completo</span>
+                {t("processTitle")} <span className="text-primary">{t("processHighlight")}</span>
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed mb-10">
-                Do levantamento de requisitos ao suporte pós-implementação, garantimos que seu software evolua junto com seu negócio.
+                {t("processDescription")}
               </p>
 
               <div className="space-y-6">
@@ -219,13 +221,13 @@ export default function AplicativosComputadorPage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-              Tecnologias
+              {t("techBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Stack <span className="text-primary">Poderosa</span>
+              {t("techTitle")} <span className="text-primary">{t("techHighlight")}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Utilizamos as linguagens e frameworks mais estáveis do mercado para garantir longevidade e performance.
+              {t("techDescription")}
             </p>
           </div>
 
@@ -254,13 +256,13 @@ export default function AplicativosComputadorPage() {
 
             <div className="relative z-10 max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
-                Pronto para Elevar sua <span className="text-primary">Operação?</span>
+                {t("ctaTitle")} <span className="text-primary">{t("ctaHighlight")}</span>
               </h2>
               <p className="text-lg text-slate-200 mb-10 leading-relaxed">
-                Vamos construir o software que vai ser o coração da sua empresa. Performance, segurança e controle total.
+                {t("ctaDescription")}
               </p>
               <Button asChild size="lg" className="bg-card text-primary hover:bg-muted font-bold h-auto min-h-14 md:h-16 w-full sm:w-auto whitespace-normal px-6 md:px-12 rounded-xl text-lg md:text-xl shadow-2xl">
-                <Link href="/orcamento">Falar com Especialista <ArrowRight className="ml-2" /></Link>
+                <Link href="/orcamento">{t("talkExpert")} <ArrowRight className="ml-2" /></Link>
               </Button>
             </div>
           </div>

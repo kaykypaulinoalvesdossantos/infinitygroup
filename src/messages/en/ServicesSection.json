@@ -1,0 +1,27 @@
+{
+  "title": "What We Do",
+  "subtitle": "Technology solutions designed to solve real business challenges",
+  "learnMore": "Learn more",
+  "services": {
+    "software": {
+      "title": "Software Development",
+      "description": "Bespoke systems, corporate platforms and ERPs tailored to your business."
+    },
+    "web": {
+      "title": "Web & Mobile Applications",
+      "description": "Modern, secure and high-performance applications for web and mobile devices."
+    },
+    "automation": {
+      "title": "Process Automation",
+      "description": "Automating internal workflows and integrations to reduce operating costs."
+    },
+    "ecommerce": {
+      "title": "E-commerce and Platforms",
+      "description": "Digital platforms focused on conversion, stability and scalable growth."
+    },
+    "consulting": {
+      "title": "Technology Consulting",
+      "description": "Support in defining architecture, technology stack and digital transformation strategy."
+    }
+  }
+}

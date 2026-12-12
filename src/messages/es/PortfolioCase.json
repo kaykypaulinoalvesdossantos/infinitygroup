@@ -1,0 +1,314 @@
+{
+  "clientLabel": "Cliente",
+  "serviceLabel": "Servicio",
+  "deliverablesLabel": "Entregables",
+  "deliverables": "Web, Mobile, Design",
+  "viewOnline": "Ver proyecto en línea",
+  "galleryAlt": "{title} - imagen {number}",
+  "challengeTitle": "El desafío",
+  "solutionTitle": "La solución",
+  "impactTitle": "Impacto generado",
+  "techTitle": "Tecnologías",
+  "ctaTitle": "¿Le gustó este proyecto?",
+  "ctaButton": "Quiero un proyecto así",
+  "items": {
+    "noble-smoke": {
+      "fullDescription": "Tienda online para una tabacalera de alto nivel. El sitio presenta catálogos de puros, narguiles, esencias y accesorios, con una estética orientada al lujo y la exclusividad.",
+      "results": "+120% en ventas mensuales",
+      "challenge": "Presentar un catálogo diverso de tabaquería de forma elegante, respetando las regulaciones y atrayendo a un público enfocado en productos premium.",
+      "solution": "Desarrollo de un sitio con diseño sofisticado (modo oscuro), categorización inteligente de productos y verificación de edad, para garantizar un recorrido fluido.",
+      "features": [
+        "Catálogo digital",
+        "Verificación de edad",
+        "Diseño premium"
+      ]
+    },
+    "union-du-pain": {
+      "fullDescription": "Sitio institucional y catálogo digital para una panadería artesanal de estilo francés. El sitio destaca los panes de fermentación natural, la viennoiserie y los métodos tradicionales de preparación.",
+      "results": "+200% en pedidos en línea",
+      "challenge": "Transmitir la tradición y la calidad artesanal de los productos franceses en el entorno digital, incentivando las visitas a la tienda física y los pedidos.",
+      "solution": "Creamos un sitio centrado en lo visual (fotografías de alta calidad de los productos), con una sección de pedidos y un menú digital claro y atractivo.",
+      "features": [
+        "Menú digital",
+        "Sección de pedidos",
+        "Diseño fotográfico"
+      ]
+    },
+    "terapia-do-bolo": {
+      "fullDescription": "Una vitrina en línea para la venta de tortas caseras y artesanales. El foco está en la sencillez, el sabor y los recuerdos afectivos que puede traer una buena torta con café.",
+      "results": "Reducción del tiempo de atención",
+      "challenge": "Facilitar los pedidos en línea de tortas para el día a día y los eventos, organizando el catálogo por sabores y tamaños disponibles.",
+      "solution": "Una landing page enfocada en la conversión, con catálogo visual directo y botón de pedidos integrado a WhatsApp para agilizar la atención.",
+      "features": [
+        "Catálogo visual",
+        "Integración con WhatsApp",
+        "Landing page optimizada"
+      ]
+    },
+    "agd": {
+      "fullDescription": "Sitio corporativo que presenta los servicios y la experiencia de AGD. El foco está en la credibilidad, el portafolio de servicios y la captación de clientes B2B.",
+      "results": "+50% en generación de leads calificados",
+      "challenge": "Posicionar la marca como una socia estratégica de negocios confiable, clara sobre las soluciones que ofrece y enfocada en captar leads calificados.",
+      "solution": "Diseño corporativo moderno y responsivo, enfocado en explicar los servicios, presentar resultados y clientes, y formularios de contacto optimizados.",
+      "features": [
+        "Portafolio B2B",
+        "Diseño corporativo",
+        "Captación de leads"
+      ]
+    },
+    "arte-formatti": {
+      "fullDescription": "Portafolio y sitio institucional de una carpintería y empresa de muebles a medida. El sitio destaca la calidad del acabado, los proyectos realizados y la versatilidad de estilos.",
+      "results": "+80% de presupuestos convertidos en proyectos",
+      "challenge": "Mostrar el portafolio de proyectos de forma que resalte el diseño y la calidad de los muebles a medida, generando la confianza necesaria para cerrar proyectos de alto valor.",
+      "solution": "Creamos galerías de proyectos por ambiente (cocinas, dormitorios, salas), integrando testimonios y llamados a la acción claros para agendar presupuestos.",
+      "features": [
+        "Galería de proyectos",
+        "Testimonios",
+        "Agendamiento en línea"
+      ]
+    },
+    "grippa-spa": {
+      "fullDescription": "Sitio web para un spa y centro de bienestar. Presenta los servicios de masajes, tratamientos estéticos y terapias relajantes, con foco en la tranquilidad del ambiente.",
+      "results": "+150% en reservas realizadas desde el sitio",
+      "challenge": "Transmitir calma, profesionalismo y los beneficios de los tratamientos en el entorno digital, además de facilitar la reserva de horarios para los clientes.",
+      "solution": "Diseño con tonos suaves, tipografía elegante, descripción detallada de cada procedimiento y un sistema de contacto simple para reservas y compra de bonos.",
+      "features": [
+        "Diseño suave",
+        "Menú de servicios",
+        "Reserva simplificada"
+      ]
+    },
+    "masa-viva": {
+      "fullDescription": "Sitio para una pizzería enfocada en la fermentación natural (Masa Viva) y en ingredientes seleccionados. Destaca el menú, la técnica artesanal y el ambiente del restaurante.",
+      "results": "Aumento en el flujo de pedidos directos",
+      "challenge": "Diferenciar la pizzería en el mercado local destacando la calidad de su masa de larga fermentación y facilitar el acceso al menú para pedidos de delivery o retiro.",
+      "solution": "Diseño que resalta la textura y el proceso artesanal, con integración directa al sistema de delivery (iFood/WhatsApp) y mapa de ubicación.",
+      "features": [
+        "Integración con delivery",
+        "Menú artesanal",
+        "Mapa de ubicación"
+      ]
+    },
+    "jaco-academia": {
+      "fullDescription": "Sitio para un gimnasio que presenta los planes, las modalidades ofrecidas (musculación, clases colectivas) y la infraestructura del lugar.",
+      "results": "+20% en nuevas inscripciones",
+      "challenge": "Presentar la infraestructura del gimnasio y los planes de forma clara, incentivando nuevas inscripciones y la reserva de clases de prueba.",
+      "solution": "Página dinámica con información sobre los profesores, horarios de clases, fotos del equipamiento y un proceso simple de pre-inscripción en línea.",
+      "features": [
+        "Planes dinámicos",
+        "Horario de clases",
+        "Pre-inscripción"
+      ]
+    },
+    "marcenaria-ee": {
+      "fullDescription": "Sitio enfocado en presentar los servicios de una carpintería tradicional comprometida con la calidad. Muestra el portafolio de cocinas, gabinetes, closets y paneles.",
+      "results": "Crecimiento constante en la captación de clientes B2C",
+      "challenge": "Digitalizar un negocio tradicional de carpintería y generar confianza mostrando trabajos anteriores para captar clientes que buscan servicios a medida.",
+      "solution": "Creamos un sitio enfocado en la visualización de antes y después y en los detalles de acabado, facilitando los presupuestos mediante llamados a WhatsApp.",
+      "features": [
+        "Portafolio de proyectos",
+        "Enfoque en el acabado",
+        "Contacto simplificado"
+      ]
+    },
+    "mx-performance": {
+      "fullDescription": "Tienda online de suplementos deportivos, enfocada en productos de alta calidad como proteína whey, creatina y pre-entrenos, diseñada para impulsar el rendimiento de los atletas.",
+      "results": "+150% en ventas en línea",
+      "challenge": "Crear una plataforma de venta directa al consumidor (D2C) que transmita confianza y energía, y que facilite la conversión de ventas para el público fitness.",
+      "solution": "Desarrollamos un e-commerce moderno y rápido, con un catálogo de productos optimizado, carrito de compras intuitivo y un diseño orientado a la conversión.",
+      "features": [
+        "Catálogo de productos",
+        "Carrito intuitivo",
+        "Optimización de conversión"
+      ]
+    },
+    "hera-verde": {
+      "fullDescription": "Sitio institucional para una tienda y servicio de paisajismo, que presenta sus productos, servicios y consejos de cuidado de plantas, con un aspecto natural y relajante.",
+      "results": "+200% en solicitudes de presupuesto",
+      "challenge": "Digitalizar la presentación del portafolio de paisajismo y facilitar el contacto de clientes que buscan servicios de jardinería o compra de plantas.",
+      "solution": "Creamos un sitio con diseño limpio, centrado en imágenes de alta calidad de arreglos y jardines, y formularios de contacto integrados para solicitar presupuestos.",
+      "features": [
+        "Catálogo de servicios",
+        "Diseño limpio",
+        "Generación de leads"
+      ]
+    },
+    "terra-nova": {
+      "fullDescription": "Sitio para el restaurante Terra Nova, que destaca el menú y el ambiente acogedor, y facilita las reservas. Se centra en la cocina local con ingredientes seleccionados.",
+      "results": "+80% en reservas anticipadas",
+      "challenge": "Atraer nuevos clientes en línea, mostrar el menú de forma apetitosa y simplificar el proceso de reserva de mesas.",
+      "solution": "Desarrollo de una vitrina digital con menú interactivo, galería de fotos de los platos e integración con un sistema de reservas en línea.",
+      "features": [
+        "Menú interactivo",
+        "Sistema de reservas",
+        "Galería de fotos"
+      ]
+    },
+    "cafe-porque-sou-cult": {
+      "fullDescription": "Presencia en línea para una cafetería especializada, que presenta sus granos seleccionados, el menú de bebidas y el ambiente acogedor y 'cult' del local.",
+      "results": "Primeros lugares en búsquedas locales",
+      "challenge": "Comunicar el posicionamiento premium y cultural de la marca, además de atraer tráfico local a la tienda física.",
+      "solution": "Creamos un sitio enfocado en el storytelling del origen de los granos, diseño minimalista y SEO local para captar clientes de la región.",
+      "features": [
+        "Storytelling de la marca",
+        "Menú digital",
+        "Optimización SEO local"
+      ]
+    },
+    "the-coffee": {
+      "fullDescription": "Landing page para The Coffee SS, enfocada en un estilo de vida rápido y moderno, que presenta el menú y la comodidad de pedir y retirar.",
+      "results": "+60% de visitas desde el celular",
+      "challenge": "Reflejar la agilidad y el minimalismo de la marca en el entorno digital, facilitando el acceso al menú para clientes en movimiento.",
+      "solution": "Interfaz súper limpia y rápida (mobile-first), que destaca las opciones de café y la ubicación de la tienda para el público urbano.",
+      "features": [
+        "Diseño mobile-first",
+        "Menú para llevar",
+        "Localizador de tiendas"
+      ]
+    },
+    "cao-della": {
+      "fullDescription": "Tienda online enfocada en el mercado pet de lujo, que ofrece accesorios, camas y artículos de cuidado con diseños exclusivos para perros.",
+      "results": "+300% de crecimiento mensual",
+      "challenge": "Entrar en el nicho pet premium con una tienda virtual que transmita sofisticación y seguridad a los tutores.",
+      "solution": "E-commerce robusto con navegación por categorías, énfasis en los detalles de los productos y un flujo de checkout optimizado.",
+      "features": [
+        "E-commerce",
+        "Categorización",
+        "Checkout optimizado"
+      ]
+    },
+    "sentimental-cafe": {
+      "fullDescription": "Sitio para Sentimental Café, que destaca su menú de cafés y dulces caseros en un ambiente enfocado en la comodidad y el bienestar del cliente.",
+      "results": "Fuerte participación de la comunidad",
+      "challenge": "Trasladar la esencia acogedora del espacio físico al entorno digital, atrayendo clientes a conocer las tortas y los cafés artesanales.",
+      "solution": "Diseño acogedor con colores cálidos, galería de fotos que abre el apetito e información clara sobre horarios y ubicación.",
+      "features": [
+        "Galería de fotos",
+        "Diseño acogedor",
+        "Menú digital"
+      ]
+    },
+    "saint-german": {
+      "fullDescription": "Sitio institucional para la panadería artesanal Saint German, que presenta su variedad de panes y dulces y acepta pedidos especiales para eventos.",
+      "results": "-50% en tiempo de atención",
+      "challenge": "Simplificar los pedidos de panes y tortas que antes se gestionaban manualmente por teléfono, además de modernizar la imagen de la marca.",
+      "solution": "Desarrollo de un catálogo digital atractivo con integración directa para pedidos por WhatsApp y formularios de encargo personalizados.",
+      "features": [
+        "Catálogo de productos",
+        "Integración con WhatsApp",
+        "Formulario de pedidos"
+      ]
+    },
+    "acc-telecom": {
+      "fullDescription": "Desarrollamos una plataforma institucional enfocada en el rendimiento y la conversión. El objetivo principal era transformar la presencia digital de ACC Telecom en un canal de ventas efectivo, integrando formularios inteligentes directamente con el CRM de la empresa.",
+      "results": "+200% en conversión de leads en los primeros 3 meses.",
+      "challenge": "La empresa dependía casi exclusivamente de la prospección activa (outbound) y no tenía un canal digital capaz de captar y calificar leads de forma pasiva. El sitio anterior era lento y no era responsivo, lo que generaba una alta tasa de rebote.",
+      "solution": "Creamos un ecosistema digital completo. Sitio ultrarrápido (Next.js), optimización de SEO local e integración vía API con el CRM para distribuir automáticamente los leads al equipo comercial.",
+      "features": [
+        "Dashboard de leads",
+        "Integración con CRM",
+        "SEO optimizado",
+        "Diseño mobile-first",
+        "Analytics en tiempo real"
+      ],
+      "category": "Sitio web institucional",
+      "testimonial": {
+        "content": "La automatización implementada por Infinity Groups transformó por completo nuestros procesos internos. Logramos atender a más clientes con el mismo equipo y aumentamos significativamente nuestras ventas.",
+        "role": "CEO, ACC Telecom",
+        "author": "Mariana Costa"
+      }
+    },
+    "super-telecom": {
+      "fullDescription": "Plataforma de autoatención para un proveedor de internet. Permite que el cliente consulte la viabilidad técnica por CEP y contrate el plan ideal sin intervención humana.",
+      "results": "+300% en ventas online directas.",
+      "challenge": "Alta dependencia de vendedores puerta a puerta y de call center. El cliente no podía comprar en línea de forma autónoma.",
+      "solution": "Integración con el ERP de la empresa para consultar la viabilidad técnica en tiempo real, basada en la geolocalización del cliente.",
+      "features": [
+        "Consulta de viabilidad (CEP)",
+        "Checkout transparente",
+        "Área del cliente",
+        "Firma digital",
+        "Pago recurrente"
+      ],
+      "category": "E-commerce de servicios",
+      "testimonial": {
+        "content": "Antes dependíamos 100% de vendedores puerta a puerta. Hoy, el 40% de nuestras ventas llega directamente desde el nuevo sitio.",
+        "role": "Director comercial",
+        "author": "Roberto Almeida"
+      }
+    },
+    "emilie-banko": {
+      "fullDescription": "Portal inmobiliario premium enfocado en el mercado de lujo. La plataforma ofrece una experiencia visual inmersiva con recorridos virtuales y un sistema de agendamiento de visitas totalmente automatizado.",
+      "results": "+120% en solicitudes de visita y reducción del 90% en el tiempo de atención.",
+      "challenge": "La gestión manual de los agendamientos por WhatsApp generaba conflictos de agenda y la pérdida de clientes de alto nivel que exigían una respuesta inmediata.",
+      "solution": "Desarrollo de un sistema de reserva y agendamiento en línea sincronizado en tiempo real. Interfaz minimalista enfocada en realzar las fotos de los inmuebles.",
+      "features": [
+        "Búsqueda avanzada",
+        "Agendamiento en línea",
+        "Gestión de propiedades",
+        "Tour virtual",
+        "Multi-idioma"
+      ],
+      "category": "Portal inmobiliario",
+      "testimonial": {
+        "content": "El sitio revolucionó mi negocio. La calidad de las imágenes y la facilidad de navegación atraen a muchos más clientes, y el sistema de agendamiento simplificó todo el proceso.",
+        "role": "Fundadora",
+        "author": "Emilie Banko"
+      }
+    },
+    "grupoatk": {
+      "fullDescription": "Portal B2B desarrollado para simplificar la presentación de un portafolio complejo de servicios de ingeniería y telecomunicaciones para grandes corporaciones.",
+      "results": "+80% de tasa de conversión en presupuestos.",
+      "challenge": "Dificultad para comunicar el valor y la complejidad técnica de los servicios a tomadores de decisión no técnicos.",
+      "solution": "Creación de infografías interactivas y calculadoras de ROI que traducen los aspectos técnicos en beneficios financieros claros.",
+      "features": [
+        "Infografías interactivas",
+        "Calculadora de ROI",
+        "Blog corporativo",
+        "Generación de propuestas en PDF"
+      ],
+      "category": "Portal corporativo",
+      "testimonial": {
+        "content": "La presentación del producto quedó increíblemente didáctica. La retroalimentación de los clientes mejoró mucho.",
+        "role": "Director técnico",
+        "author": "Carlos Silva"
+      }
+    },
+    "jh-telecom": {
+      "fullDescription": "Sistema completo para la gestión de socios comerciales, que ofrece material de marketing, enlace de afiliado y seguimiento de comisiones.",
+      "results": "+150% en nuevos socios en 3 meses.",
+      "challenge": "El proceso manual de registro de socios y pago de comisiones limitaba la expansión de la red.",
+      "solution": "Área de miembros totalmente automatizada, donde el socio se registra, descarga materiales y sigue sus ventas en tiempo real.",
+      "features": [
+        "Área de miembros",
+        "Gestión de comisiones",
+        "Centro de descargas",
+        "Capacitación en línea"
+      ],
+      "category": "Plataforma de socios",
+      "testimonial": {
+        "content": "El sistema de socios automatizó nuestra expansión. Hoy tenemos revendedores en todo el estado.",
+        "role": "CMO",
+        "author": "Carlos Mendes"
+      }
+    },
+    "bko-consultoria": {
+      "fullDescription": "Una plataforma de consultoría que redefinió cómo múltiples marcas de telecomunicaciones pueden coexistir armónicamente. Enfoque total en la claridad, la segmentación y la experiencia del usuario.",
+      "results": "Aumento significativo en la permanencia en el sitio y mayor claridad al elegir los planes.",
+      "challenge": "¿Cómo representar a gigantes como Vivo, Claro y TIM en un solo entorno sin generar saturación visual ni confundir al cliente?",
+      "solution": "Arquitectura de la información limpia. Desarrollamos un Hub de marcas donde cada operadora conserva su ecosistema visual, contenido en una interfaz minimalista y unificada.",
+      "features": [
+        "Hub multimarca",
+        "Diseño minimalista",
+        "Comparador de planes",
+        "SEO estratégico"
+      ],
+      "category": "Hub multimarca",
+      "testimonial": {
+        "content": "Infinity organizó nuestro portafolio de una forma que nunca imaginamos. Ahora el cliente entra, entiende y compra.",
+        "role": "Gestión estratégica",
+        "author": "Dirección de BKO"
+      }
+    }
+  }
+}

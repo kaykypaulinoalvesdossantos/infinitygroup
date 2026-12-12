@@ -3,29 +3,31 @@
 import { motion } from "framer-motion"
 import Image from "next/image"
 import { Quote, Star } from "lucide-react"
+import { useTranslations } from "next-intl"
 
 export default function TestimonialsSection() {
+    const t = useTranslations("TestimonialsSection")
     const testimonials = [
         {
-            quote: "A Infinity Groups transformou nosso negócio com um site incrível e automações que economizam horas por dia. O nível de entrega foi muito acima do mercado.",
+            quote: t("quote1"),
             author: "Auro Cedro Cruz",
-            role: "Diretor Comercial",
+            role: t("role1"),
             company: "ACC Telecom",
             image: "/images/testemuinho-home/acctelecom.avif",
             rating: 5
         },
         {
-            quote: "Profissionalismo impecável. O sistema que desenvolveram para nós é robusto, rápido e tem uma interface extremamente intuitiva.",
+            quote: t("quote2"),
             author: "Mariana Costa",
-            role: "CEO",
+            role: t("role2"),
             company: "JH Telecom",
             image: "/images/testemuinho-home/jhtelecom.avif",
             rating: 5
         },
         {
-            quote: "Nosso faturamento aumentou consideravelmente após o novo e-commerce. A equipe entendeu perfeitamente nossa necessidade estratégica.",
+            quote: t("quote3"),
             author: "Emilie Banko",
-            role: "Proprietária",
+            role: t("role3"),
             company: "Emilie Banko Imóveis",
             image: "/images/testemuinho-home/emili.avif",
             rating: 5
@@ -45,10 +47,10 @@ export default function TestimonialsSection() {
                 >
                     <div className="line-premium mx-auto mb-6" />
                     <h2 className="text-h2 text-foreground mb-6">
-                        Resultados que falam por si
+                        {t("title")}
                     </h2>
                     <p className="text-body-lg text-muted-foreground">
-                        O sucesso dos nossos clientes é a melhor prova da qualidade do nosso trabalho
+                        {t("subtitle")}
                     </p>
                 </motion.div>
 

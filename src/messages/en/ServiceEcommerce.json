@@ -1,0 +1,93 @@
+{
+  "heroTitle": "Sell More with",
+  "heroHighlight": "Digital Intelligence",
+  "heroDescription": "We build high-converting online stores, integrated with the best tools on the market and optimised to scale your sales.",
+  "createStore": "Create My Store",
+  "seeBenefits": "See Benefits",
+  "benefitsBadge": "Advantages",
+  "benefitsTitle": "Why Your Own ",
+  "benefitsHighlight": "E-commerce Store?",
+  "benefitsDescription": "Relying on marketplaces caps your growth. Take full control of your brand, data and profits.",
+  "benefits": {
+    "experience": {
+      "title": "Shopping Experience",
+      "desc": "An intuitive interface designed to reduce friction and lift conversion."
+    },
+    "payments": {
+      "title": "Flexible Payments",
+      "desc": "Integration with Stripe, Pagar.me, Mercado Pago and more."
+    },
+    "scalability": {
+      "title": "Scalability",
+      "desc": "Robust architecture built to handle traffic peaks such as Black Friday."
+    },
+    "inventory": {
+      "title": "Inventory Management",
+      "desc": "Full control of your stock, with alerts and ERP integration."
+    },
+    "security": {
+      "title": "Complete Security",
+      "desc": "SSL, fraud protection, LGPD and PCI DSS compliance."
+    },
+    "logistics": {
+      "title": "Smart Logistics",
+      "desc": "Automatic shipping calculation and integration with carriers."
+    }
+  },
+  "processBadge": "Customer Journey",
+  "processTitle": "From Visitor to ",
+  "processHighlight": "Loyal Customer",
+  "processDescription": "Our methodology focuses on every stage of the journey, guiding each visitor intuitively to purchase.",
+  "steps": {
+    "store": {
+      "title": "Online Store",
+      "text": "Responsive design and UX optimised for conversion."
+    },
+    "cart": {
+      "title": "Cart & Checkout",
+      "text": "A simple, secure purchase flow."
+    },
+    "payment": {
+      "title": "Payment Approved",
+      "text": "Multiple payment gateways and fraud prevention."
+    },
+    "delivery": {
+      "title": "Delivery Completed",
+      "text": "Automatic tracking and notifications."
+    }
+  },
+  "processImageAlt": "E-commerce dashboard",
+  "salesLabel": "Sales Today",
+  "deliverablesTitle": "What we deliver:",
+  "deliverUx": "User-Centred Design (UX/UI)",
+  "deliverCart": "Abandoned Cart Recovery",
+  "deliverAdmin": "Intuitive Admin Dashboard",
+  "techBadge": "Platforms",
+  "techTitle": "Cutting-Edge ",
+  "techHighlight": "Technology",
+  "techDescription": "We integrate your e-commerce store with the most robust platforms and services in the world.",
+  "platforms": {
+    "shopify": {
+      "desc": "Leading Global Platform"
+    },
+    "woocommerce": {
+      "desc": "WordPress Flexibility"
+    },
+    "vtex": {
+      "desc": "Enterprise Solution"
+    },
+    "magento": {
+      "desc": "Robust Open Source"
+    },
+    "stripe": {
+      "desc": "Global Payments"
+    },
+    "mercadoPago": {
+      "desc": "Leader in Latin America"
+    }
+  },
+  "ctaTitle": "Ready to ",
+  "ctaHighlight": "Scale Your Sales?",
+  "ctaDescription": "Turn your idea into an online sales machine. Book a free consultation.",
+  "startProject": "Start Your Project Now"
+}

@@ -12,6 +12,7 @@ import {
   RefreshCw,
   Database,
 } from "lucide-react"
+import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from '@/components/ui/optimized-image'
 import { TbBrandZapier } from "react-icons/tb"
@@ -19,13 +20,14 @@ import { SiNodered, SiUipath, SiPython, SiOpenai } from "react-icons/si"
 import { PiWebhooksLogoBold } from "react-icons/pi"
 
 export default function AutomacoesPage() {
+  const t = useTranslations("ServiceAutomations")
   const benefits = [
-    { icon: <Clock className="w-6 h-6" />, title: "30h+ Semanais", desc: "Elimine Ctrl+C/Ctrl+V e foque em estratégia. Seu time agradece." },
-    { icon: <Zap className="w-6 h-6" />, title: "Zero Erro Humano", desc: "Robôs não ficam cansados, não erram digitação e não tiram férias." },
-    { icon: <BarChart className="w-6 h-6" />, title: "Dados em Tempo Real", desc: "Dashboards atualizados automaticamente a cada venda ou lead." },
-    { icon: <Bot className="w-6 h-6" />, title: "IA Integrada", desc: "Chatbots, classificação de dados e análise preditiva com OpenAI." },
-    { icon: <RefreshCw className="w-6 h-6" />, title: "Escalabilidade", desc: "Processos que crescem junto com seu negócio sem adicionar headcount." },
-    { icon: <Database className="w-6 h-6" />, title: "Integração Total", desc: "Conecte CRM, ERP, Marketing e Financeiro em um fluxo contínuo." },
+    { icon: <Clock className="w-6 h-6" />, title: t("benefits.hours.title"), desc: t("benefits.hours.desc") },
+    { icon: <Zap className="w-6 h-6" />, title: t("benefits.humanError.title"), desc: t("benefits.humanError.desc") },
+    { icon: <BarChart className="w-6 h-6" />, title: t("benefits.realtime.title"), desc: t("benefits.realtime.desc") },
+    { icon: <Bot className="w-6 h-6" />, title: t("benefits.ai.title"), desc: t("benefits.ai.desc") },
+    { icon: <RefreshCw className="w-6 h-6" />, title: t("benefits.scalability.title"), desc: t("benefits.scalability.desc") },
+    { icon: <Database className="w-6 h-6" />, title: t("benefits.integration.title"), desc: t("benefits.integration.desc") },
   ]
 
   const technologies = [
@@ -38,10 +40,10 @@ export default function AutomacoesPage() {
   ]
 
   const steps = [
-    { step: "01", title: "Mapeamento de Processos", text: "Identificamos gargalos e oportunidades de automação no seu fluxo." },
-    { step: "02", title: "Arquitetura de Dados", text: "Desenhamos a estrutura de integração entre sistemas." },
-    { step: "03", title: "Desenvolvimento RPA/BPA", text: "Construímos os robôs e scripts de automação." },
-    { step: "04", title: "Monitoramento 24/7", text: "Acompanhamento contínuo e alertas de falhas." },
+    { step: "01", title: t("steps.mapping.title"), text: t("steps.mapping.text") },
+    { step: "02", title: t("steps.dataArchitecture.title"), text: t("steps.dataArchitecture.text") },
+    { step: "03", title: t("steps.development.title"), text: t("steps.development.text") },
+    { step: "04", title: t("steps.monitoring.title"), text: t("steps.monitoring.text") },
   ]
 
   return (
@@ -63,22 +65,22 @@ export default function AutomacoesPage() {
             className="max-w-4xl mx-auto"
           >
             <h1 className="font-bold text-5xl lg:text-7xl text-white mb-8 leading-tight drop-shadow-lg">
-              <span className="text-primary">Automatize</span> o Chato. <br />
-              Escale o Lucro.
+              <span className="text-primary">{t("heroHighlight")}</span> {t("heroLine1")} <br />
+              {t("heroLine2")}
             </h1>
             <p className="text-xl text-slate-200 font-medium mb-12 leading-relaxed max-w-2xl mx-auto drop-shadow-md">
-              Deixamos seus robôs trabalharem 24/7 enquanto você foca no crescimento. Integre CRM, ERP e Marketing em um fluxo contínuo.
+              {t("heroDescription")}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary-hover text-primary-foreground font-bold h-14 px-10 rounded-xl shadow-lg shadow-blue-500/30 text-lg border-0">
                 <Link href="/orcamento">
-                  Solicitar Análise <ArrowRight className="ml-2" />
+                  {t("requestAnalysis")} <ArrowRight className="ml-2" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 hover:text-white font-bold h-14 px-10 rounded-xl text-lg">
                 <Link href="#beneficios">
-                  Ver Benefícios
+                  {t("seeBenefits")}
                 </Link>
               </Button>
             </div>
@@ -110,13 +112,13 @@ export default function AutomacoesPage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-              Benefícios
+              {t("benefitsBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Onde você <span className="text-primary">Ganha?</span>
+              {t("benefitsTitle")} <span className="text-primary">{t("benefitsHighlight")}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Cada minuto gasto copiando dados é um minuto a menos vendendo. Vamos transformar sua operação.
+              {t("benefitsDescription")}
             </p>
           </div>
 
@@ -149,13 +151,13 @@ export default function AutomacoesPage() {
             {/* Steps */}
             <div>
               <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-                Metodologia
+                {t("processBadge")}
               </span>
               <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-8">
-                Mapeamos, Desenhamos e <span className="text-primary">Implementamos</span>
+                {t("processTitle")} <span className="text-primary">{t("processHighlight")}</span>
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed mb-10">
-                Não é apenas conectar APIs. Entendemos seu processo, identificamos gargalos e criamos uma arquitetura que escala.
+                {t("processDescription")}
               </p>
 
               <div className="space-y-6">
@@ -178,7 +180,7 @@ export default function AutomacoesPage() {
               <div className="grid grid-cols-2 gap-4">
                 {/* Main Image */}
                 <div className="col-span-2 relative h-[280px] rounded-2xl overflow-hidden shadow-xl">
-                  <OptimizedImage src="/images/processoatomação.webp" alt="Automação de Processos" width={600} height={400} className="w-full h-full object-cover" />
+                  <OptimizedImage src="/images/processoatomação.webp" alt={t("processImageAlt")} width={600} height={400} className="w-full h-full object-cover" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                   <div className="absolute bottom-6 left-6 flex gap-2">
                     <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full">BPA</span>
@@ -189,14 +191,14 @@ export default function AutomacoesPage() {
                 {/* ROI Card */}
                 <div className="bg-background p-6 rounded-2xl border border-border flex flex-col items-center justify-center text-center">
                   <h4 className="font-bold text-3xl sm:text-4xl whitespace-nowrap text-primary mb-2">R$ 84k</h4>
-                  <span className="text-sm text-muted-foreground font-medium">Economia Anual Média</span>
+                  <span className="text-sm text-muted-foreground font-medium">{t("roiLabel")}</span>
                 </div>
 
                 {/* Feature Card */}
                 <div className="bg-background p-6 rounded-2xl border border-border">
                   <Workflow className="w-10 h-10 text-primary mb-4" />
-                  <h4 className="font-bold text-lg text-foreground mb-2">Fluxos Inteligentes</h4>
-                  <p className="text-sm text-muted-foreground">Processos conectados</p>
+                  <h4 className="font-bold text-lg text-foreground mb-2">{t("flowTitle")}</h4>
+                  <p className="text-sm text-muted-foreground">{t("flowDesc")}</p>
                 </div>
               </div>
             </div>
@@ -209,13 +211,13 @@ export default function AutomacoesPage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-              Ferramentas
+              {t("toolsBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Ferramentas de <span className="text-primary">Poder</span>
+              {t("toolsTitle")} <span className="text-primary">{t("toolsHighlight")}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Trabalhamos com as plataformas líderes do mercado de automação.
+              {t("toolsDescription")}
             </p>
           </div>
 
@@ -244,16 +246,16 @@ export default function AutomacoesPage() {
 
             <div className="relative z-10 max-w-3xl mx-auto">
               <span className="inline-block px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white/90 font-bold text-sm mb-6">
-                Pare de Perder Dinheiro
+                {t("ctaBadge")}
               </span>
               <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
-                Sua concorrência já está <span className="text-primary">automatizada.</span> E você?
+                {t("ctaTitle")} <span className="text-primary">{t("ctaHighlight")}</span> {t("ctaTail")}
               </h2>
               <p className="text-lg text-slate-200 mb-10 leading-relaxed">
-                Cada minuto gasto copiando dados de planilhas é um minuto a menos vendendo. Vamos transformar sua operação hoje.
+                {t("ctaDescription")}
               </p>
               <Button asChild size="lg" className="bg-card text-primary hover:bg-muted font-bold h-auto min-h-14 md:h-16 w-full sm:w-auto whitespace-normal px-6 md:px-12 rounded-xl text-lg md:text-xl shadow-2xl">
-                <Link href="/orcamento">Quero Automatizar Tudo <ArrowRight className="ml-2" /></Link>
+                <Link href="/orcamento">{t("ctaButton")} <ArrowRight className="ml-2" /></Link>
               </Button>
             </div>
           </div>

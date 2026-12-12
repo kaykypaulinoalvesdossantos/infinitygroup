@@ -6,8 +6,10 @@ import { ArrowRight, CheckCircle2, BarChart3, Code2, Smartphone, Zap, Cpu, Searc
 import { OptimizedImage } from '@/components/ui/optimized-image'
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+import { useTranslations } from "next-intl"
 
 export default function SobrePage() {
+  const t = useTranslations("Sobre")
   return (
     <main className="flex flex-col w-full bg-card text-foreground selection:bg-primary/20">
 
@@ -34,18 +36,17 @@ export default function SobrePage() {
             className="max-w-4xl mx-auto"
           >
             <h1 className="font-bold text-5xl lg:text-7xl text-white mb-6 leading-tight drop-shadow-lg">
-              Sobre a <span className="text-primary">Infinity Groups</span>
+              {t("heroTitle")} <span className="text-primary">{t("heroBrand")}</span>
             </h1>
             <p className="text-lg md:text-2xl text-foreground-subtle font-medium mb-10 leading-relaxed drop-shadow-md max-w-3xl mx-auto">
-              Não somos apenas uma empresa de tecnologia. Somos arquitetos de soluções digitais que transformam o impossível em código, design e resultado.
-            </p>
+              {t("heroText")}</p>
 
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Button asChild size="lg" className="bg-primary hover:bg-primary-hover text-primary-foreground font-bold h-14 px-10 rounded-xl shadow-lg shadow-blue-500/20 text-lg border-0">
-                <Link href="#jornada">Conheça nossa Jornada</Link>
+                <Link href="#jornada">{t("ctaJourney")}</Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 hover:text-white hover:border-white/40 font-bold h-14 px-10 rounded-xl text-lg transition-all">
-                <Link href="/orcamento">Falar com um Especialista</Link>
+                <Link href="/orcamento">{t("ctaExpert")}</Link>
               </Button>
             </div>
           </motion.div>
@@ -58,7 +59,7 @@ export default function SobrePage() {
 
           {/* The Curve Itself */}
           <div className="relative shrink-0 w-[505px] h-[70px] pointer-events-auto z-10">
-            <a href="#idealizador" aria-label="Ir para o conteúdo" className="block relative w-full h-full">
+            <a href="#idealizador" aria-label={t("skipToContent")} className="block relative w-full h-full">
               <svg
                 version="1.1"
                 xmlns="http://www.w3.org/2000/svg"
@@ -99,28 +100,26 @@ export default function SobrePage() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <span className="text-primary font-bold uppercase tracking-widest text-sm mb-2 block">A Mente Por Trás</span>
+              <span className="text-primary font-bold uppercase tracking-widest text-sm mb-2 block">{t("founderEyebrow")}</span>
               <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-8">
-                Conheça o <span className="text-primary">Idealizador</span>
+                {t("founderTitlePrefix")} <span className="text-primary">{t("founderTitleHighlight")}</span>
               </h2>
 
               <div className="space-y-6 text-muted-foreground text-lg leading-relaxed">
                 <p>
-                  A Infinity Groups foi fundada por <strong className="text-foreground">Kayky Paulino</strong>, especialista em Engenharia de Software e Ciência da Computação, com atuação focada em produtos, arquitetura e automação empresarial.
+                  {t("founderP1Before")} <strong className="text-foreground">Kayky Paulino</strong>{t("founderP1After")}
                 </p>
                 <p>
-                  Desde o início, o propósito foi claro: desenvolver soluções digitais que unem performance e propósito. A Infinity nasceu para transformar desafios corporativos em sistemas sob medida, integrações inteligentes e produtos proprietários que escalam negócios com consistência.
-                </p>
+                  {t("founderP2")}</p>
                 <p>
-                  Atualmente, Kayky conduz a liderança técnica e estratégica da Infinity, assegurando qualidade de código, excelência em arquitetura e inovação contínua em cada projeto.
-                </p>
+                  {t("founderP3")}</p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
                 <SkillCard icon={<Code2 />} label="Full-Stack Developer" />
-                <SkillCard icon={<Brain />} label="Arquiteto de Soluções" />
-                <SkillCard icon={<Rocket />} label="Estrategista Digital" />
-                <SkillCard icon={<Award />} label="Líder de Inovação" />
+                <SkillCard icon={<Brain />} label={t("skillArchitect")} />
+                <SkillCard icon={<Rocket />} label={t("skillStrategist")} />
+                <SkillCard icon={<Award />} label={t("skillInnovation")} />
               </div>
             </motion.div>
 
@@ -134,14 +133,14 @@ export default function SobrePage() {
               <div className="relative w-full max-w-[500px] aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
                 <OptimizedImage
                   src="/images/kayky.webp"
-                  alt="Kayky Paulino - CEO Infinity Groups"
+                  alt={t("founderAlt")}
                   width={600}
                   height={800}
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-8 pt-20">
                   <p className="text-white font-bold text-xl">Kayky Paulino</p>
-                  <p className="text-primary font-medium">CEO & Fundador Infinity Groups</p>
+                  <p className="text-primary font-medium">{t("founderRole")}</p>
                 </div>
               </div>
             </motion.div>
@@ -153,22 +152,21 @@ export default function SobrePage() {
       <section id="jornada" className="w-full py-24 bg-card relative overflow-hidden scroll-mt-24 lg:scroll-mt-28">
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-12 md:mb-20">
-            <span className="text-primary font-bold uppercase tracking-widest text-sm mb-2 block">Nossa Trajetória</span>
-            <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-4">Nossa Jornada</h2>
+            <span className="text-primary font-bold uppercase tracking-widest text-sm mb-2 block">{t("journeyEyebrow")}</span>
+            <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-4">{t("journeyTitle")}</h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              De uma ideia ambiciosa a uma referência em tecnologia. Acompanhe nossa evolução rumo ao futuro.
-            </p>
+              {t("journeyText")}</p>
           </div>
 
           <div className="max-w-4xl mx-auto space-y-12 relative">
             {/* Line centered on the 48px node (node starts at 16px + mx-4, center = 40px) */}
             <div className="absolute left-[38px] md:left-1/2 top-0 bottom-0 w-1 bg-muted md:-translate-x-1/2 rounded-full" />
 
-            <TimelineItem year="2022" title="O Início" desc="Fundação da Infinity Groups com foco em desenvolvimento web de alta performance e arquitetura escalável." />
-            <TimelineItem year="2023" title="Expansão Tecnológica" desc="Integração de Inteligência Artificial e Automação no portfólio, multiplicando o ROI de nossos parceiros." right />
-            <TimelineItem year="2024" title="Novos Horizontes" desc="Consolidação como parceiro estratégico B2B, liderando transformações digitais em grandes corporações." />
-            <TimelineItem year="2025" title="Softwares Exclusivos" desc="Início do desenvolvimento de softwares proprietários da Infinity Groups. Soluções criadas internamente para escalar negócios." right />
-            <TimelineItem year="2026" title="Inovações com IA" desc="Aplicação prática de Inteligência Artificial e lançamento de sistemas proprietários Infinity para o mercado." active />
+            <TimelineItem year="2022" title={t("timeline.2022.title")} desc={t("timeline.2022.desc")} />
+            <TimelineItem year="2023" title={t("timeline.2023.title")} desc={t("timeline.2023.desc")} right />
+            <TimelineItem year="2024" title={t("timeline.2024.title")} desc={t("timeline.2024.desc")} />
+            <TimelineItem year="2025" title={t("timeline.2025.title")} desc={t("timeline.2025.desc")} right />
+            <TimelineItem year="2026" title={t("timeline.2026.title")} desc={t("timeline.2026.desc")} active />
           </div>
         </div>
       </section>
@@ -177,24 +175,24 @@ export default function SobrePage() {
       <section className="w-full py-24 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <span className="text-primary font-bold uppercase tracking-widest text-sm block mb-2">Nossa Cultura</span>
-            <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-4">Corporate DNA</h2>
-            <p className="text-muted-foreground text-lg">Os códigos-fonte da nossa cultura organizacional.</p>
+            <span className="text-primary font-bold uppercase tracking-widest text-sm block mb-2">{t("cultureEyebrow")}</span>
+            <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-4">{t("dnaTitle")}</h2>
+            <p className="text-muted-foreground text-lg">{t("dnaSubtitle")}</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
             {/* Mission & Vision */}
             <div className="space-y-6">
-              <DNA_Card title="Missão" text="Transformar complexidade em clareza, entregando tecnologia que impulsiona o progresso humano." icon={<Rocket className="text-primary" />} />
-              <DNA_Card title="Visão" text="Ser a infraestrutura intelectual por trás das empresas mais inovadoras do mundo." icon={<Target className="text-[#6E00FF]" />} />
+              <DNA_Card title={t("dna.mission.title")} text={t("dna.mission.text")} icon={<Rocket className="text-primary" />} />
+              <DNA_Card title={t("dna.vision.title")} text={t("dna.vision.text")} icon={<Target className="text-[#6E00FF]" />} />
             </div>
 
             {/* Values Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <ValueBox title="Confiança Radical" desc="Transparência total em cada linha." />
-              <ValueBox title="Inovação Técnica" desc="Sempre na borda da tecnologia." />
-              <ValueBox title="Qualidade Obsessiva" desc="Não aceitamos 'mais ou menos'." />
-              <ValueBox title="Foco no Cliente" desc="Seu sucesso é nosso compilador." />
+              <ValueBox title={t("values.trust.title")} desc={t("values.trust.desc")} />
+              <ValueBox title={t("values.innovation.title")} desc={t("values.innovation.desc")} />
+              <ValueBox title={t("values.quality.title")} desc={t("values.quality.desc")} />
+              <ValueBox title={t("values.customer.title")} desc={t("values.customer.desc")} />
             </div>
           </div>
         </div>
@@ -214,16 +212,15 @@ export default function SobrePage() {
         <div className="absolute inset-0 bg-gradient-to-r from-[#0076FF]/90 to-[#0B0C10]/90" />
 
         <div className="container mx-auto px-4 relative z-10 text-center text-white">
-          <h2 className="text-3xl md:text-5xl font-bold mb-6">Pronto para transformar sua empresa?</h2>
+          <h2 className="text-3xl md:text-5xl font-bold mb-6">{t("ctaTitle")}</h2>
           <p className="text-xl text-white/90 mb-10 max-w-3xl mx-auto">
-            Junte-se às empresas que estão definindo o futuro com a Infinity Groups.
-          </p>
+            {t("ctaText")}</p>
           <div className="flex flex-col sm:flex-row justify-center gap-6">
             <Button asChild size="lg" className="bg-card text-primary hover:bg-muted font-bold h-14 px-10 rounded-xl text-lg shadow-xl">
-              <Link href="/orcamento">Falar com um Especialista</Link>
+              <Link href="/orcamento">{t("ctaExpert")}</Link>
             </Button>
             <Button asChild variant="outline" size="lg" className="!bg-transparent border border-white text-white hover:!bg-white/15 hover:text-white focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B0C10] font-bold h-14 px-10 rounded-xl text-lg">
-              <Link href="/portfolio">Ver Nossos Projetos</Link>
+              <Link href="/portfolio">{t("ctaProjects")}</Link>
             </Button>
           </div>
         </div>
@@ -234,19 +231,19 @@ export default function SobrePage() {
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-8">
             <TestimonialCard
-              quote="A Infinity entrega soluções com excelência técnica e visão estratégica. É nossa parceira de longo prazo."
+              quote={t("testimonials.first.quote")}
               author="Carlos Silva"
-              role="CTO | TechCorp Systems"
+              role={t("testimonials.first.role")}
             />
             <TestimonialCard
-              quote="A equipe é excepcional. A transparência e agilidade são diferenciais que impactam diretamente nossos resultados."
+              quote={t("testimonials.second.quote")}
               author="Mariana Santos"
-              role="Diretora de TI | LogiSmart"
+              role={t("testimonials.second.role")}
             />
             <TestimonialCard
-              quote="Com a Infinity modernizamos toda nossa plataforma e otimizamos a operação em 40%."
+              quote={t("testimonials.third.quote")}
               author="Roberto Oliveira"
-              role="Gerente Digital | ViewConnect"
+              role={t("testimonials.third.role")}
             />
           </div>
         </div>

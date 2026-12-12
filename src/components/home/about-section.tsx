@@ -2,24 +2,14 @@
 
 import { motion } from "framer-motion"
 import { Target, Eye, Heart } from "lucide-react"
+import { useTranslations } from "next-intl"
 
 export default function AboutSection() {
+    const t = useTranslations("AboutSection")
     const values = [
-        {
-            icon: <Target className="h-6 w-6" />,
-            title: "Missão",
-            description: "Gerar valor através da tecnologia"
-        },
-        {
-            icon: <Eye className="h-6 w-6" />,
-            title: "Visão",
-            description: "Ser referência em soluções digitais corporativas"
-        },
-        {
-            icon: <Heart className="h-6 w-6" />,
-            title: "Valores",
-            description: "Transparência, qualidade, inovação responsável"
-        }
+        { icon: <Target className="h-6 w-6" />, key: "mission" },
+        { icon: <Eye className="h-6 w-6" />, key: "vision" },
+        { icon: <Heart className="h-6 w-6" />, key: "values" }
     ]
 
     return (
@@ -34,7 +24,7 @@ export default function AboutSection() {
                     className="text-center mb-16 sm:mb-20"
                 >
                     <h2 className="text-4xl font-bold text-corporate-black mb-6">
-                        Sobre a Infinity Groups
+                        {t("title")}
                     </h2>
                 </motion.div>
 
@@ -49,28 +39,22 @@ export default function AboutSection() {
                         className="space-y-6"
                     >
                         <p className="text-lg text-corporate-textGray leading-relaxed">
-                            A Infinity Groups é uma empresa de tecnologia especializada no desenvolvimento de
-                            soluções digitais sob medida para empresas. Atuamos com foco em{" "}
-                            <span className="text-corporate-black font-semibold">qualidade</span>,{" "}
-                            <span className="text-corporate-black font-semibold">segurança</span>,{" "}
-                            <span className="text-corporate-black font-semibold">escalabilidade</span> e{" "}
-                            <span className="text-corporate-black font-semibold">resultados de negócio</span>.
+                            {t.rich("intro1", { hl: (chunks) => <span className="text-corporate-black font-semibold">{chunks}</span> })}
                         </p>
 
                         <p className="text-lg text-corporate-textGray leading-relaxed">
-                            Trabalhamos lado a lado com nossos clientes, entendendo seus desafios e
-                            entregando soluções que realmente fazem diferença.
+                            {t("intro2")}
                         </p>
 
                         {/* Estatísticas Inline */}
                         <div className="grid grid-cols-2 gap-6 pt-6">
                             <div>
                                 <div className="text-3xl font-bold text-corporate-blue mb-1">+10</div>
-                                <div className="text-sm text-corporate-textLight">Projetos entregues</div>
+                                <div className="text-sm text-corporate-textLight">{t("projectsDelivered")}</div>
                             </div>
                             <div>
                                 <div className="text-3xl font-bold text-corporate-blue mb-1">100%</div>
-                                <div className="text-sm text-corporate-textLight">Foco em B2B</div>
+                                <div className="text-sm text-corporate-textLight">{t("focusB2B")}</div>
                             </div>
                         </div>
                     </motion.div>
@@ -96,10 +80,10 @@ export default function AboutSection() {
                                     </div>
                                     <div>
                                         <h3 className="text-lg font-semibold text-corporate-black mb-2">
-                                            {value.title}
+                                            {t(`valuesList.${value.key}.title`)}
                                         </h3>
                                         <p className="text-base text-corporate-textGray leading-relaxed">
-                                            {value.description}
+                                            {t(`valuesList.${value.key}.description`)}
                                         </p>
                                     </div>
                                 </div>
@@ -116,16 +100,11 @@ export default function AboutSection() {
                     viewport={{ once: true }}
                     className="mt-20 grid md:grid-cols-4 gap-8 max-w-5xl mx-auto"
                 >
-                    {[
-                        { label: "Projetos sob medida", description: "Cada solução é única" },
-                        { label: "Suporte contínuo", description: "Evolução constante" },
-                        { label: "Equipe experiente", description: "Profissionais qualificados" },
-                        { label: "Processos sólidos", description: "Metodologia comprovada" }
-                    ].map((item, index) => (
+                    {["customProjects", "ongoingSupport", "experiencedTeam", "solidProcesses"].map((key, index) => (
                         <div key={index} className="text-center">
                             <div className="w-3 h-3 rounded-full bg-corporate-blue mx-auto mb-3" />
-                            <div className="text-corporate-black font-semibold mb-1">{item.label}</div>
-                            <div className="text-sm text-corporate-textLight">{item.description}</div>
+                            <div className="text-corporate-black font-semibold mb-1">{t(`highlights.${key}.label`)}</div>
+                            <div className="text-sm text-corporate-textLight">{t(`highlights.${key}.description`)}</div>
                         </div>
                     ))}
                 </motion.div>

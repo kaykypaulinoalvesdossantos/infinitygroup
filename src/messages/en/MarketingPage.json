@@ -1,0 +1,71 @@
+{
+  "heroBadge": "Growth and Performance",
+  "heroTitle": "Master the",
+  "heroHighlight": "Digital.",
+  "heroTitleEnd": "Sell with Precision.",
+  "heroDescription": "We turn data into revenue. Traffic, SEO and content strategies built around one goal: a positive return on investment.",
+  "heroCta": "Accelerate My Business",
+  "seeStrategies": "See Our Strategies",
+  "servicesBadge": "Strategies",
+  "servicesTitle": "Your Arsenal for",
+  "servicesHighlight": "Growth",
+  "servicesDescription": "We combine proven channels to reach your customers wherever they are.",
+  "services": {
+    "paidTraffic": {
+      "title": "Paid Traffic",
+      "desc": "Hyper-targeted campaigns on Meta and Google that generate qualified leads."
+    },
+    "seo": {
+      "title": "Technical SEO",
+      "desc": "Organic growth on Google through on-page optimisation and expert content."
+    },
+    "socialMedia": {
+      "title": "Social Media",
+      "desc": "Strategic management that builds community and authority for your brand."
+    },
+    "inbound": {
+      "title": "Inbound Marketing",
+      "desc": "Attract and convert leads with automated nurturing sequences."
+    },
+    "bi": {
+      "title": "B.I. & Analytics",
+      "desc": "Real-time dashboards to track ROI and cost per acquisition."
+    },
+    "cro": {
+      "title": "Conversion (CRO)",
+      "desc": "Page optimisation that turns visitors into paying customers."
+    }
+  },
+  "methodologyBadge": "Methodology",
+  "methodologyTitle": "The",
+  "methodologyHighlight": "Infinite Sales Funnel",
+  "methodologyDescription": "We do not rely on magic. We rely on data-driven processes that cover the entire customer journey.",
+  "methodology": {
+    "traction": {
+      "title": "Traction",
+      "text": "Attract qualified visitors at scale through paid ads and SEO."
+    },
+    "activation": {
+      "title": "Activation",
+      "text": "An onboarding experience that demonstrates immediate value."
+    },
+    "retention": {
+      "title": "Retention",
+      "text": "LTV strategies that keep your customers coming back to buy."
+    },
+    "revenue": {
+      "title": "Revenue",
+      "text": "Checkout and pricing optimisation to maximise your margin."
+    }
+  },
+  "funnelImageAlt": "Sales funnel",
+  "statLeads": "Qualified Leads",
+  "statScale": "Predictable Scale",
+  "technologiesTitle": "Platforms we",
+  "technologiesHighlight": "Master",
+  "ctaBadge": "STOP BURNING MONEY",
+  "ctaTitle": "How many customers did you lose",
+  "ctaHighlight": "today?",
+  "ctaDescription": "Traffic without strategy is a donation. Let us build a predictable sales machine for your business.",
+  "ctaButton": "I Want to Scale My Sales"
+}

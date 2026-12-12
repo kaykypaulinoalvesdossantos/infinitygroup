@@ -2,33 +2,15 @@
 
 import { motion } from "framer-motion"
 import { Building2, TrendingUp, Shield, Zap } from "lucide-react"
+import { useTranslations } from "next-intl"
 
 export default function StatsSection() {
+    const t = useTranslations("StatsSection")
     const stats = [
-        {
-            icon: <Building2 className="h-8 w-8" />,
-            number: "35",
-            suffix: "mil",
-            description: "Colaboradores no mundo"
-        },
-        {
-            icon: <TrendingUp className="h-8 w-8" />,
-            number: "18",
-            suffix: "mil",
-            description: "Clientes ativos"
-        },
-        {
-            icon: <Shield className="h-8 w-8" />,
-            number: "+15",
-            suffix: "anos",
-            description: "De experiência"
-        },
-        {
-            icon: <Zap className="h-8 w-8" />,
-            number: "500",
-            suffix: "+",
-            description: "Projetos entregues"
-        }
+        { icon: <Building2 className="h-8 w-8" />, number: "35", key: "employees" },
+        { icon: <TrendingUp className="h-8 w-8" />, number: "18", key: "clients" },
+        { icon: <Shield className="h-8 w-8" />, number: "+15", key: "experience" },
+        { icon: <Zap className="h-8 w-8" />, number: "500", key: "projects" }
     ]
 
     return (
@@ -52,12 +34,12 @@ export default function StatsSection() {
                             {/* Number */}
                             <div className="mb-2">
                                 <span className="text-5xl font-bold">{stat.number}</span>
-                                <span className="text-2xl ml-1 font-normal">{stat.suffix}</span>
+                                <span className="text-2xl ml-1 font-normal">{t(`stats.${stat.key}.suffix`)}</span>
                             </div>
 
                             {/* Description */}
                             <div className="text-sm text-white/90 font-medium">
-                                {stat.description}
+                                {t(`stats.${stat.key}.description`)}
                             </div>
                         </motion.div>
                     ))}

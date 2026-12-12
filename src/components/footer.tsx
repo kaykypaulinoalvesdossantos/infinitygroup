@@ -1,9 +1,13 @@
 
+"use client"
+
 import Link from "next/link"
 import Image from "next/image"
 import { Linkedin, Instagram, MessageCircle } from "lucide-react"
+import { useTranslations } from "next-intl"
 
 export default function Footer() {
+  const t = useTranslations("Footer")
   const currentYear = new Date().getFullYear()
 
   return (
@@ -34,7 +38,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm leading-relaxed max-w-xs">
-              Transformamos complexidade em resultado. A parceira estratégica de tecnologia para empresas que lideram seus mercados.
+              {t("tagline")}
             </p>
 
             {/* Social Icons */}
@@ -43,7 +47,7 @@ export default function Footer() {
                 href="https://linkedin.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Infinity Groups no LinkedIn"
+                aria-label={t("socialLinkedin")}
                 className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-foreground hover:bg-primary-hover hover:text-primary-foreground md:hover:scale-110 transition-all duration-300"
               >
                 <Linkedin size={18} />
@@ -52,7 +56,7 @@ export default function Footer() {
                 href="https://instagram.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Infinity Groups no Instagram"
+                aria-label={t("socialInstagram")}
                 className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-foreground hover:bg-primary-hover hover:text-primary-foreground md:hover:scale-110 transition-all duration-300"
               >
                 <Instagram size={18} />
@@ -61,7 +65,7 @@ export default function Footer() {
                 href="https://wa.me/5511945332464"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Falar com a Infinity Groups no WhatsApp"
+                aria-label={t("socialWhatsapp")}
                 className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-foreground hover:bg-primary-hover hover:text-primary-foreground md:hover:scale-110 transition-all duration-300"
               >
                 <MessageCircle size={18} />
@@ -71,26 +75,26 @@ export default function Footer() {
 
           {/* Solutions Column */}
           <div>
-            <h3 className="font-bold text-foreground mb-6 uppercase tracking-wider text-xs">Soluções</h3>
+            <h3 className="font-bold text-foreground mb-6 uppercase tracking-wider text-xs">{t("solutionsTitle")}</h3>
             <ul className="space-y-4 text-sm">
               <li>
                 <Link href="/servicos/aplicativos-computador" className="hover:text-link transition-colors duration-200">
-                  Desenvolvimento Sob Medida
+                  {t("solutions.custom")}
                 </Link>
               </li>
               <li>
                 <Link href="/servicos/aplicativos-celular" className="hover:text-link transition-colors duration-200">
-                  Aplicativos Web & Mobile
+                  {t("solutions.webMobile")}
                 </Link>
               </li>
               <li>
                 <Link href="/servicos/automacoes" className="hover:text-link transition-colors duration-200">
-                  Automação & IA
+                  {t("solutions.automation")}
                 </Link>
               </li>
               <li>
                 <Link href="/servicos/ecommerce" className="hover:text-link transition-colors duration-200">
-                  E-commerce Enterprise
+                  {t("solutions.ecommerce")}
                 </Link>
               </li>
             </ul>
@@ -98,31 +102,31 @@ export default function Footer() {
 
           {/* Institutional Column */}
           <div>
-            <h3 className="font-bold text-foreground mb-6 uppercase tracking-wider text-xs">Institucional</h3>
+            <h3 className="font-bold text-foreground mb-6 uppercase tracking-wider text-xs">{t("institutionalTitle")}</h3>
             <ul className="space-y-4 text-sm">
               <li>
                 <Link href="/sobre" className="hover:text-link transition-colors duration-200">
-                  Sobre a Infinity
+                  {t("institutional.about")}
                 </Link>
               </li>
               <li>
                 <Link href="/portfolio" className="hover:text-link transition-colors duration-200">
-                  Cases de Sucesso
+                  {t("institutional.cases")}
                 </Link>
               </li>
               <li>
                 <Link href="/orcamento" className="hover:text-link transition-colors duration-200">
-                  Inicie um Projeto
+                  {t("institutional.startProject")}
                 </Link>
               </li>
               <li>
                 <Link href="/loja" className="hover:text-link transition-colors duration-200">
-                  Loja NFC
+                  {t("institutional.nfcStore")}
                 </Link>
               </li>
               <li>
                 <Link href="https://wa.me/5511945332464" target="_blank" rel="noopener noreferrer" className="hover:text-link transition-colors duration-200">
-                  Fale com um Consultor
+                  {t("institutional.consultant")}
                 </Link>
               </li>
             </ul>
@@ -130,13 +134,13 @@ export default function Footer() {
 
           {/* Contact/Address Column */}
           <div>
-            <h3 className="font-bold text-foreground mb-6 uppercase tracking-wider text-xs">Contato</h3>
+            <h3 className="font-bold text-foreground mb-6 uppercase tracking-wider text-xs">{t("contactTitle")}</h3>
             <ul className="space-y-4 text-sm">
               <li className="flex items-start gap-3">
-                <span className="text-foreground font-medium">São Paulo, SP</span>
+                <span className="text-foreground font-medium">{t("city")}</span>
               </li>
               <li>
-                Av. Paulista, 1106 - Bela Vista
+                {t("address")}
               </li>
               <li>
                 <a href="mailto:contato@infinitygroup.tech" className="break-all hover:text-link transition-colors">
@@ -155,9 +159,9 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-border mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium text-muted-foreground">
-          <p className="text-center md:text-left">&copy; {currentYear} Ef Imperio Telecom LTDA. Todos os direitos reservados.</p>
+          <p className="text-center md:text-left">{t("copyright", { year: String(currentYear) })}</p>
           <Link href="/orcamento" className="hover:text-foreground transition-colors">
-            Fale com a Infinity
+            {t("talkToInfinity")}
           </Link>
         </div>
       </div>

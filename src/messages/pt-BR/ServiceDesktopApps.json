@@ -1,0 +1,73 @@
+{
+  "heroTitle": "Software Desktop de",
+  "heroHighlight": "Alta Performance",
+  "heroDescription": "Desenvolvemos soluções robustas que operam offline, integram-se profundamente ao hardware e processam dados massivos com eficiência.",
+  "requestQuote": "Solicitar Orçamento",
+  "seeTech": "Ver Tecnologias",
+  "benefitsBadge": "Vantagens",
+  "benefitsTitle": "Por que investir em",
+  "benefitsHighlight": "Desktop?",
+  "benefitsDescription": "Para operações críticas que exigem performance bruta, segurança local e estabilidade total.",
+  "benefits": {
+    "rawPerformance": {
+      "title": "Performance Bruta",
+      "desc": "Acesso direto à CPU e GPU para processamento pesado sem latência de rede."
+    },
+    "security": {
+      "title": "Segurança Máxima",
+      "desc": "Dados armazenados localmente ou em rede fechada, longe de vulnerabilidades web."
+    },
+    "offline": {
+      "title": "Modo Offline Real",
+      "desc": "Funcionalidade total mesmo sem conexão com a internet."
+    },
+    "productivity": {
+      "title": "Produtividade",
+      "desc": "Interfaces otimizadas para workflows complexos e uso intensivo."
+    },
+    "integration": {
+      "title": "Integração Profunda",
+      "desc": "Comunicação direta com impressoras, scanners e hardware."
+    },
+    "stability": {
+      "title": "Estabilidade",
+      "desc": "Softwares estáveis que não quebram com atualizações de navegador."
+    }
+  },
+  "processImageAlt": "Desenvolvimento Desktop",
+  "imageTitle": "Engenharia de Software",
+  "dbTitle": "Banco de Dados",
+  "dbDesc": "Arquitetura para alta disponibilidade.",
+  "infraTitle": "Infraestrutura",
+  "infraDesc": "Deploy automatizado e manutenção.",
+  "processBadge": "Metodologia",
+  "processTitle": "Ciclo de",
+  "processHighlight": "Vida Completo",
+  "processDescription": "Do levantamento de requisitos ao suporte pós-implementação, garantimos que seu software evolua junto com seu negócio.",
+  "steps": {
+    "requirements": {
+      "title": "Análise de Requisitos",
+      "text": "Mapeamento detalhado de fluxos de trabalho e regras de negócio."
+    },
+    "architecture": {
+      "title": "Arquitetura & Prototipagem",
+      "text": "Definição de stack tecnológica e design de interface."
+    },
+    "development": {
+      "title": "Desenvolvimento Ágil",
+      "text": "Sprints focadas em funcionalidades com entregas frequentes."
+    },
+    "qa": {
+      "title": "QA & Deploy",
+      "text": "Testes automatizados e instalação assistida."
+    }
+  },
+  "techTitle": "Stack",
+  "techHighlight": "Poderosa",
+  "techBadge": "Tecnologias",
+  "techDescription": "Utilizamos as linguagens e frameworks mais estáveis do mercado para garantir longevidade e performance.",
+  "ctaTitle": "Pronto para Elevar sua",
+  "ctaHighlight": "Operação?",
+  "ctaDescription": "Vamos construir o software que vai ser o coração da sua empresa. Performance, segurança e controle total.",
+  "talkExpert": "Falar com Especialista"
+}

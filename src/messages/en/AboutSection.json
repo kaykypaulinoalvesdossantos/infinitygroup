@@ -1,0 +1,18 @@
+{
+  "title": "About Infinity Groups",
+  "intro1": "Infinity Groups is a technology company specialising in bespoke digital solutions for businesses. We focus on <hl>quality</hl>, <hl>security</hl>, <hl>scalability</hl> and <hl>business results</hl>.",
+  "intro2": "We work side by side with our clients, understanding their challenges and delivering solutions that truly make a difference.",
+  "projectsDelivered": "Projects delivered",
+  "focusB2B": "B2B focus",
+  "valuesList": {
+    "mission": { "title": "Mission", "description": "Delivering value through technology" },
+    "vision": { "title": "Vision", "description": "To be a benchmark in corporate digital solutions" },
+    "values": { "title": "Values", "description": "Transparency, quality and responsible innovation" }
+  },
+  "highlights": {
+    "customProjects": { "label": "Bespoke projects", "description": "Every solution is unique" },
+    "ongoingSupport": { "label": "Ongoing support", "description": "Constant evolution" },
+    "experiencedTeam": { "label": "Experienced team", "description": "Qualified professionals" },
+    "solidProcesses": { "label": "Solid processes", "description": "A proven methodology" }
+  }
+}

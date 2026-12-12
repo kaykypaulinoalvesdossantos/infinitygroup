@@ -1,0 +1,22 @@
+{
+  "titleBefore": "Technology That Drives",
+  "titleHighlight": "Revenue and Scale",
+  "description": "We combine elite software engineering with growth hacking strategies. We deliver far more than code: we deliver business results.",
+  "items": {
+    "centers": {
+      "title1": "Centres of",
+      "title2": "Excellence",
+      "description": "Multidisciplinary teams focused on process organisation and scalable architecture to support the growth of your operation."
+    },
+    "performance": {
+      "title1": "Performance &",
+      "title2": "Growth Hacking",
+      "description": "Data-driven strategies focused on ROI. We turn technology into a driver of sales and operational efficiency."
+    },
+    "ai": {
+      "title1": "Native AI &",
+      "title2": "Automation",
+      "description": "Cut costs and eliminate inefficiencies. Our solutions are born with artificial intelligence to put your business ahead."
+    }
+  }
+}

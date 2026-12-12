@@ -1,0 +1,8 @@
+{
+  "stats": {
+    "employees": { "suffix": "k", "description": "Team members worldwide" },
+    "clients": { "suffix": "k", "description": "Active clients" },
+    "experience": { "suffix": "years", "description": "of experience" },
+    "projects": { "suffix": "+", "description": "Projects delivered" }
+  }
+}

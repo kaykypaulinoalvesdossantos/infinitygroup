@@ -1,0 +1,22 @@
+{
+  "titleBefore": "Tecnologia que Gera",
+  "titleHighlight": "Receita e Escala",
+  "description": "Unimos engenharia de software de elite com estratégias de growth hacking. Não entregamos apenas código, entregamos resultados de negócio.",
+  "items": {
+    "centers": {
+      "title1": "Centros de",
+      "title2": "Excelência",
+      "description": "Equipes multidisciplinares focadas em organização de processos e arquitetura escalável para suportar o crescimento da sua operação."
+    },
+    "performance": {
+      "title1": "Performance &",
+      "title2": "Growth Hacking",
+      "description": "Estratégias orientadas a dados e ROI. Transformamos tecnologia em uma alavanca de vendas e eficiência operacional."
+    },
+    "ai": {
+      "title1": "IA Nativa &",
+      "title2": "Automação",
+      "description": "Reduza custos e elimine ineficiências. Nossas soluções já nascem com inteligência artificial para colocar seu negócio à frente."
+    }
+  }
+}

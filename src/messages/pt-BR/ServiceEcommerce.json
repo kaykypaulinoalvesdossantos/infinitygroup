@@ -1,0 +1,93 @@
+{
+  "heroTitle": "Venda Mais com",
+  "heroHighlight": "Inteligência Digital",
+  "heroDescription": "Desenvolvemos lojas virtuais de alta conversão, integradas às melhores ferramentas do mercado e otimizadas para escalar suas vendas.",
+  "createStore": "Criar Minha Loja",
+  "seeBenefits": "Ver Benefícios",
+  "benefitsBadge": "Vantagens",
+  "benefitsTitle": "Por que um",
+  "benefitsHighlight": "E-commerce Próprio?",
+  "benefitsDescription": "Depender de marketplaces limita seu crescimento. Tenha controle total sobre sua marca, dados e lucros.",
+  "benefits": {
+    "experience": {
+      "title": "Experiência de Compra",
+      "desc": "Interface intuitiva projetada para reduzir atrito e aumentar conversão."
+    },
+    "payments": {
+      "title": "Pagamentos Flexíveis",
+      "desc": "Integração com Stripe, Pagar.me, Mercado Pago e mais."
+    },
+    "scalability": {
+      "title": "Escalabilidade",
+      "desc": "Arquitetura robusta para suportar picos de tráfego (Black Friday)."
+    },
+    "inventory": {
+      "title": "Gestão de Estoque",
+      "desc": "Controle total do inventário com alertas e integração ERP."
+    },
+    "security": {
+      "title": "Segurança Total",
+      "desc": "SSL, proteção contra fraudes, LGPD e PCI DSS compliance."
+    },
+    "logistics": {
+      "title": "Logística Inteligente",
+      "desc": "Cálculo automático de frete e integração com transportadoras."
+    }
+  },
+  "processBadge": "Jornada de Compra",
+  "processTitle": "Do Visitante ao",
+  "processHighlight": "Cliente Fiel",
+  "processDescription": "Nossa metodologia foca em cada etapa da jornada, guiando o usuário intuitivamente até a compra.",
+  "steps": {
+    "store": {
+      "title": "Loja Online",
+      "text": "Design responsivo e UX otimizada para conversão."
+    },
+    "cart": {
+      "title": "Carrinho & Checkout",
+      "text": "Fluxo de compra simplificado e seguro."
+    },
+    "payment": {
+      "title": "Pagamento Aprovado",
+      "text": "Múltiplos gateways e anti-fraude."
+    },
+    "delivery": {
+      "title": "Entrega Realizada",
+      "text": "Rastreamento automático e notificações."
+    }
+  },
+  "processImageAlt": "Painel de e-commerce",
+  "salesLabel": "Vendas Hoje",
+  "deliverablesTitle": "O que entregamos:",
+  "deliverUx": "Design Centrado no Usuário (UX/UI)",
+  "deliverCart": "Recuperação de Carrinhos Abandonados",
+  "deliverAdmin": "Painel Administrativo Intuitivo",
+  "techBadge": "Plataformas",
+  "techTitle": "Tecnologias de",
+  "techHighlight": "Ponta",
+  "techDescription": "Integramos seu e-commerce com as plataformas e serviços mais robustos do mundo.",
+  "platforms": {
+    "shopify": {
+      "desc": "Plataforma Líder Global"
+    },
+    "woocommerce": {
+      "desc": "Flexibilidade WordPress"
+    },
+    "vtex": {
+      "desc": "Solução Enterprise"
+    },
+    "magento": {
+      "desc": "Open Source Robusto"
+    },
+    "stripe": {
+      "desc": "Pagamentos Globais"
+    },
+    "mercadoPago": {
+      "desc": "Líder na América Latina"
+    }
+  },
+  "ctaTitle": "Pronto para",
+  "ctaHighlight": "Escalar suas Vendas?",
+  "ctaDescription": "Transforme sua ideia em uma máquina de vendas online. Agende uma consultoria gratuita.",
+  "startProject": "Iniciar Projeto Agora"
+}

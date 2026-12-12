@@ -1,0 +1,73 @@
+{
+  "heroTitle": "Software de escritorio de",
+  "heroHighlight": "Alto rendimiento",
+  "heroDescription": "Desarrollamos soluciones robustas que funcionan sin conexión, se integran a fondo con el hardware y procesan grandes volúmenes de datos con eficiencia.",
+  "requestQuote": "Solicitar presupuesto",
+  "seeTech": "Ver tecnologías",
+  "benefitsBadge": "Ventajas",
+  "benefitsTitle": "¿Por qué invertir en ",
+  "benefitsHighlight": "software de escritorio?",
+  "benefitsDescription": "Para operaciones críticas que exigen rendimiento máximo, seguridad local y estabilidad total.",
+  "benefits": {
+    "rawPerformance": {
+      "title": "Rendimiento máximo",
+      "desc": "Acceso directo a la CPU y la GPU para procesamiento intensivo sin latencia de red."
+    },
+    "security": {
+      "title": "Seguridad máxima",
+      "desc": "Datos almacenados localmente o en una red cerrada, lejos de las vulnerabilidades web."
+    },
+    "offline": {
+      "title": "Modo sin conexión real",
+      "desc": "Funcionalidad completa incluso sin conexión a internet."
+    },
+    "productivity": {
+      "title": "Productividad",
+      "desc": "Interfaces optimizadas para flujos de trabajo complejos y uso intensivo."
+    },
+    "integration": {
+      "title": "Integración profunda",
+      "desc": "Comunicación directa con impresoras, escáneres y otros equipos."
+    },
+    "stability": {
+      "title": "Estabilidad",
+      "desc": "Software estable que no se rompe con las actualizaciones del navegador."
+    }
+  },
+  "processImageAlt": "Desarrollo de escritorio",
+  "imageTitle": "Ingeniería de software",
+  "dbTitle": "Bases de datos",
+  "dbDesc": "Arquitectura diseñada para alta disponibilidad.",
+  "infraTitle": "Infraestructura",
+  "infraDesc": "Despliegue automatizado y mantenimiento.",
+  "processBadge": "Metodología",
+  "processTitle": "Ciclo de ",
+  "processHighlight": "vida completo",
+  "processDescription": "Desde el levantamiento de requisitos hasta el soporte posterior a la implementación, garantizamos que su software evolucione junto con su negocio.",
+  "steps": {
+    "requirements": {
+      "title": "Análisis de requisitos",
+      "text": "Mapeo detallado de flujos de trabajo y reglas de negocio."
+    },
+    "architecture": {
+      "title": "Arquitectura y prototipado",
+      "text": "Definición del stack tecnológico y diseño de la interfaz."
+    },
+    "development": {
+      "title": "Desarrollo ágil",
+      "text": "Sprints enfocados en funcionalidades con entregas frecuentes."
+    },
+    "qa": {
+      "title": "QA y despliegue",
+      "text": "Pruebas automatizadas e instalación asistida."
+    }
+  },
+  "techTitle": "Stack ",
+  "techHighlight": "potente",
+  "techBadge": "Tecnologías",
+  "techDescription": "Utilizamos los lenguajes y frameworks más estables del mercado para garantizar longevidad y rendimiento.",
+  "ctaTitle": "¿Listo para elevar su ",
+  "ctaHighlight": "operación?",
+  "ctaDescription": "Construyamos el software que será el corazón de su empresa. Rendimiento, seguridad y control total.",
+  "talkExpert": "Hablar con un especialista"
+}

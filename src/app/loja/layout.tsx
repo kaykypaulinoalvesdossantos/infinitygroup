@@ -1,10 +1,10 @@
+import { getTranslations } from "next-intl/server"
 import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = createPageMetadata(
-  "Loja NFC",
-  "Cartões de visita NFC, plaquinhas NFC e brindes personalizados. Escolha os produtos e faça seu pedido direto pelo WhatsApp.",
-  "/loja",
-)
+export async function generateMetadata() {
+  const t = await getTranslations("PageMeta")
+  return createPageMetadata(t("loja.title"), t("loja.description"), "/loja")
+}
 
 export default function LojaLayout({ children }: { children: React.ReactNode }) {
   return children

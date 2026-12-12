@@ -1,0 +1,22 @@
+{
+  "aplicativos-celular": {
+    "title": "Desenvolvimento de aplicativos mobile",
+    "description": "Aplicativos iOS e Android com experiência fluida, arquitetura escalável e integração aos sistemas do seu negócio."
+  },
+  "aplicativos-computador": {
+    "title": "Desenvolvimento de software sob medida",
+    "description": "Sistemas e softwares sob medida para digitalizar processos, integrar dados e sustentar operações críticas com segurança."
+  },
+  "automacoes": {
+    "title": "Automação empresarial e inteligência artificial",
+    "description": "Automatize tarefas, conecte sistemas e reduza erros com integrações, RPA e inteligência artificial aplicados à sua operação."
+  },
+  "ecommerce": {
+    "title": "Desenvolvimento de e-commerce",
+    "description": "Lojas virtuais rápidas, seguras e preparadas para conversão, com checkout, pagamentos, estoque, logística e analytics integrados."
+  },
+  "websites": {
+    "title": "Criação de sites profissionais",
+    "description": "Sites rápidos, responsivos e otimizados para SEO, criados para comunicar valor, gerar oportunidades e converter em qualquer dispositivo."
+  }
+}

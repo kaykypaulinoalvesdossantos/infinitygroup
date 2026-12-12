@@ -7,8 +7,11 @@ import Image from "next/image"
 import { usePathname } from "next/navigation"
 import { motion, AnimatePresence } from "framer-motion"
 import { Menu, X, ChevronDown } from "lucide-react"
+import { useTranslations } from "next-intl"
+import { LanguageSwitcher } from "@/components/language-switcher"
 
 export default function Navbar() {
+  const t = useTranslations("Navbar")
   const [isScrolled, setIsScrolled] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [servicesOpen, setServicesOpen] = useState(false)
@@ -82,12 +85,12 @@ export default function Navbar() {
   }, [servicesOpen])
 
   const services = [
-    { name: "Desenvolvimento de Web Site", href: "/servicos/websites" },
-    { name: "Aplicativos Móveis", href: "/servicos/aplicativos-celular" },
-    { name: "Desenvolvimento de Software", href: "/servicos/aplicativos-computador" },
-    { name: "Automações", href: "/servicos/automacoes" },
-    { name: "E-commerce", href: "/servicos/ecommerce" },
-    { name: "Marketing Digital", href: "/marketing" },
+    { name: t("serviceItems.websites"), href: "/servicos/websites" },
+    { name: t("serviceItems.mobileApps"), href: "/servicos/aplicativos-celular" },
+    { name: t("serviceItems.software"), href: "/servicos/aplicativos-computador" },
+    { name: t("serviceItems.automations"), href: "/servicos/automacoes" },
+    { name: t("serviceItems.ecommerce"), href: "/servicos/ecommerce" },
+    { name: t("serviceItems.digitalMarketing"), href: "/marketing" },
   ]
 
   const servicesActive = pathname.startsWith("/servicos") || services.some((service) => pathname === service.href)
@@ -119,11 +122,11 @@ export default function Navbar() {
   const hamburgerColor = isScrolled || isLightPage ? "text-foreground" : "text-white"
 
   return (
-    <nav aria-label="Navegação principal" className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${navBgClass}`}>
+    <nav aria-label={t("navAria")} className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${navBgClass}`}>
       <div className="container-premium">
         <div className="flex items-center justify-between h-20 lg:h-24">
           {/* Logo */}
-          <Link href="/" aria-label="Infinity Groups — página inicial" className="group relative z-50 flex min-w-0 items-center gap-2 lg:gap-3">
+          <Link href="/" aria-label={t("logoLabel")} className="group relative z-50 flex min-w-0 items-center gap-2 lg:gap-3">
             <Image
               src="/images/logo-Infinity/infinity-symbol.webp"
               alt=""
@@ -150,14 +153,14 @@ export default function Navbar() {
               href="/produtos"
               className={`whitespace-nowrap text-sm font-medium transition-colors duration-200 ${pathname === "/produtos" ? activeColorClass : textColorClass}`}
             >
-              Produtos
+              {t("products")}
             </Link>
 
             <Link
               href="/loja"
               className={`whitespace-nowrap text-sm font-medium transition-colors duration-200 ${pathname === "/loja" ? activeColorClass : textColorClass}`}
             >
-              Loja
+              {t("store")}
             </Link>
 
             {/* Services Dropdown */}
@@ -180,7 +183,7 @@ export default function Navbar() {
                 onClick={() => setServicesOpen(true)}
                 className={`whitespace-nowrap text-sm font-medium transition-colors duration-200 flex items-center gap-1 ${servicesActive ? activeColorClass : textColorClass}`}
               >
-                Serviços
+                {t("services")}
                 <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${servicesOpen ? "rotate-180" : ""}`} />
               </button>
 
@@ -214,28 +217,30 @@ export default function Navbar() {
               href="/portfolio"
               className={`whitespace-nowrap text-sm font-medium transition-colors duration-200 ${pathname === "/portfolio" ? activeColorClass : textColorClass}`}
             >
-              Portfólio
+              {t("portfolio")}
             </Link>
 
             <Link
               href="/sobre"
               className={`whitespace-nowrap text-sm font-medium transition-colors duration-200 ${pathname === "/sobre" ? activeColorClass : textColorClass}`}
             >
-              Sobre
+              {t("about")}
             </Link>
+
+            <LanguageSwitcher onDark={!(isScrolled || isLightPage)} />
 
             <Link
               href="/login"
               className={`whitespace-nowrap px-5 xl:px-6 py-3 font-semibold rounded-xl transition-all duration-300 hover:scale-105 ${buttonClass}`}
             >
-              Área do Cliente
+              {t("clientArea")}
             </Link>
 
             <Link
               href="/orcamento"
               className={`whitespace-nowrap px-5 xl:px-6 py-3 font-semibold rounded-xl transition-all duration-300 hover:scale-105 ${buttonClass}`}
             >
-              Falar conosco
+              {t("contactUs")}
             </Link>
           </div>
 
@@ -244,7 +249,7 @@ export default function Navbar() {
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className={`lg:hidden flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${hamburgerColor} transition-colors duration-300 hover:bg-white/10`}
-            aria-label={mobileMenuOpen ? "Fechar menu" : "Abrir menu"}
+            aria-label={mobileMenuOpen ? t("closeMenu") : t("openMenu")}
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-navigation"
           >
@@ -270,7 +275,7 @@ export default function Navbar() {
                 className={`block py-3 text-sm font-medium ${pathname === "/produtos" ? "text-link" : "text-popover-foreground"}`}
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Produtos
+                {t("products")}
               </Link>
 
               <Link
@@ -278,11 +283,11 @@ export default function Navbar() {
                 className={`block py-3 text-sm font-medium ${pathname === "/loja" ? "text-link" : "text-popover-foreground"}`}
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Loja
+                {t("store")}
               </Link>
 
               <div>
-                <div className="text-sm font-medium text-popover-foreground mb-2">Serviços</div>
+                <div className="text-sm font-medium text-popover-foreground mb-2">{t("services")}</div>
                 <div className="pl-4 space-y-2">
                   {services.map((service) => (
                     <Link
@@ -302,7 +307,7 @@ export default function Navbar() {
                 className={`block py-3 text-sm font-medium ${pathname === "/portfolio" ? "text-link" : "text-popover-foreground"}`}
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Portfólio
+                {t("portfolio")}
               </Link>
 
               <Link
@@ -310,15 +315,20 @@ export default function Navbar() {
                 className={`block py-3 text-sm font-medium ${pathname === "/sobre" ? "text-link" : "text-popover-foreground"}`}
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Sobre
+                {t("about")}
               </Link>
+
+              <div className="flex items-center justify-between gap-4 py-1">
+                <span className="text-sm font-medium text-popover-foreground">{t("languageLabel")}</span>
+                <LanguageSwitcher />
+              </div>
 
               <Link
                 href="/login"
                 className="block w-full text-center px-6 py-3 bg-primary text-primary-foreground font-semibold rounded-xl mb-3"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Área do Cliente
+                {t("clientArea")}
               </Link>
 
               <Link
@@ -326,7 +336,7 @@ export default function Navbar() {
                 className="block w-full text-center px-6 py-3 bg-primary text-primary-foreground font-semibold rounded-xl"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Falar conosco
+                {t("contactUs")}
               </Link>
             </div>
           </motion.div>

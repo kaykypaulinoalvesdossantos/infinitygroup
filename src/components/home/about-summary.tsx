@@ -3,8 +3,10 @@
 
 import Link from "next/link"
 import Image from "next/image"
+import { useTranslations } from "next-intl"
 
 export default function AboutSummary() {
+    const t = useTranslations("AboutSummary")
     return (
         <section id="about-summary" className="w-full py-14 md:py-20 lg:py-28 bg-muted">
             <div className="container-premium">
@@ -12,7 +14,7 @@ export default function AboutSummary() {
                 {/* Main Headline (Mobile centered, Desktop left) */}
                 <div className="mb-12 lg:mb-16 text-center lg:text-left">
                     <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-foreground uppercase tracking-tight max-w-4xl">
-                        AS EMPRESAS QUE <span className="text-link">TRANSFORMAM O FUTURO</span>, CONFIAM NA INFINITY
+                        {t.rich("headline", { hl: (chunks) => <span className="text-link">{chunks}</span> })}
                     </h2>
                 </div>
 
@@ -23,7 +25,7 @@ export default function AboutSummary() {
                         {/* Image */}
                         <Image
                             src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop"
-                            alt="Equipe Infinity Group"
+                            alt={t("imageAlt")}
                             fill
                             sizes="(max-width: 1023px) 100vw, 50vw"
                             className="object-cover transition-transform duration-700 md:group-hover:scale-105"
@@ -43,32 +45,32 @@ export default function AboutSummary() {
                     <div className="space-y-8">
                         <div className="space-y-6 text-muted-foreground text-lg leading-relaxed">
                             <p>
-                                A <strong>Infinity Group</strong> cria soluções que resolvem o dia a dia de empresas que buscam liderança em seus setores.
+                                {t.rich("intro", { strong: (chunks) => <strong>{chunks}</strong> })}
                             </p>
 
                             <p>
-                                Brasileira com visão global, somos a <span className="text-foreground font-bold">parceira estratégica ideal</span> para o desenvolvimento de sistemas e plataformas de alta complexidade.
+                                {t.rich("p2", { hl: (chunks) => <span className="text-foreground font-bold">{chunks}</span> })}
                             </p>
 
                             <p>
-                                Transformamos tecnologia em histórias de sucesso. Estamos juntos de quem inova, produz, serve e entrega. De quem cuida, educa, vende e constrói o amanhã.
+                                {t("p3")}
                             </p>
 
                             <p>
-                                Somos parceiros de um mercado que não para. Nossas soluções de software, aplicativos e automações atendem negócios dos mais variados portes e segmentos da economia.
+                                {t("p4")}
                             </p>
                         </div>
 
                         <div className="pt-4">
                             <p className="text-foreground font-bold text-lg mb-6">
-                                As empresas que movem o mercado confiam na Infinity.
+                                {t("closing")}
                             </p>
 
                             <Link
                                 href="/sobre"
                                 className="inline-flex items-center text-link font-bold tracking-wider uppercase hover:text-[#1E40AF] transition-colors border-b-2 border-[#2563EB] pb-1 hover:border-[#1E40AF]"
                             >
-                                O FUTURO QUE FAZ, FAZ COM INFINITY
+                                {t("cta")}
                             </Link>
                         </div>
                     </div>

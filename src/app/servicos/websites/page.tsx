@@ -11,24 +11,26 @@ import {
   Shield,
   Layout,
 } from "lucide-react"
+import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from '@/components/ui/optimized-image'
 
 export default function WebsitesPage() {
+  const t = useTranslations("ServiceWebsites")
   const benefits = [
-    { icon: <Globe className="w-6 h-6" />, title: "Presença Global", desc: "Seu negócio acessível 24/7 com infraestrutura distribuída globalmente." },
-    { icon: <Search className="w-6 h-6" />, title: "SEO Nativo", desc: "Estrutura otimizada para Google desde a primeira linha de código." },
-    { icon: <Smartphone className="w-6 h-6" />, title: "Mobile First", desc: "Design responsivo que funciona perfeitamente em qualquer dispositivo." },
-    { icon: <Shield className="w-6 h-6" />, title: "Segurança Máxima", desc: "Proteção contra ataques, SSL avançado e boas práticas de segurança." },
-    { icon: <Layout className="w-6 h-6" />, title: "UX/UI Premium", desc: "Interfaces intuitivas desenhadas para guiar o usuário até a conversão." },
-    { icon: <Zap className="w-6 h-6" />, title: "Performance Extrema", desc: "Carregamento instantâneo com Next.js, React e tecnologias modernas." },
+    { icon: <Globe className="w-6 h-6" />, title: t("benefits.globalPresence.title"), desc: t("benefits.globalPresence.desc") },
+    { icon: <Search className="w-6 h-6" />, title: t("benefits.seo.title"), desc: t("benefits.seo.desc") },
+    { icon: <Smartphone className="w-6 h-6" />, title: t("benefits.mobileFirst.title"), desc: t("benefits.mobileFirst.desc") },
+    { icon: <Shield className="w-6 h-6" />, title: t("benefits.security.title"), desc: t("benefits.security.desc") },
+    { icon: <Layout className="w-6 h-6" />, title: t("benefits.uxui.title"), desc: t("benefits.uxui.desc") },
+    { icon: <Zap className="w-6 h-6" />, title: t("benefits.performance.title"), desc: t("benefits.performance.desc") },
   ]
 
   const steps = [
-    { step: "01", title: "Briefing & Estratégia", text: "Análise profunda do seu negócio e objetivos." },
-    { step: "02", title: "UI/UX Design", text: "Criação de protótipos de alta fidelidade para aprovação." },
-    { step: "03", title: "Desenvolvimento Full-Code", text: "Programação limpa com Next.js e TypeScript." },
-    { step: "04", title: "Testes & Deploy", text: "Validação rigorosa e publicação em produção." },
+    { step: "01", title: t("steps.briefing.title"), text: t("steps.briefing.text") },
+    { step: "02", title: t("steps.design.title"), text: t("steps.design.text") },
+    { step: "03", title: t("steps.development.title"), text: t("steps.development.text") },
+    { step: "04", title: t("steps.testDeploy.title"), text: t("steps.testDeploy.text") },
   ]
 
   return (
@@ -50,22 +52,22 @@ export default function WebsitesPage() {
             className="max-w-4xl mx-auto"
           >
             <h1 className="font-bold text-5xl lg:text-7xl text-white mb-8 leading-tight drop-shadow-lg">
-              Websites que <br />
-              <span className="text-primary">Geram Resultados</span>
+              {t("heroTitle")} <br />
+              <span className="text-primary">{t("heroHighlight")}</span>
             </h1>
             <p className="text-xl text-slate-200 font-medium mb-12 leading-relaxed max-w-2xl mx-auto drop-shadow-md">
-              Construímos plataformas digitais de alta performance projetadas para posicionar sua marca como autoridade e converter visitantes em clientes.
+              {t("heroDescription")}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary-hover text-primary-foreground font-bold h-14 px-10 rounded-xl shadow-lg shadow-blue-500/30 text-lg border-0">
                 <Link href="/orcamento">
-                  Solicitar Orçamento <ArrowRight className="ml-2" />
+                  {t("requestQuote")} <ArrowRight className="ml-2" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 hover:text-white font-bold h-14 px-10 rounded-xl text-lg">
                 <Link href="#beneficios">
-                  Ver Benefícios
+                  {t("seeBenefits")}
                 </Link>
               </Button>
             </div>
@@ -97,13 +99,13 @@ export default function WebsitesPage() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-              Diferenciais
+              {t("benefitsBadge")}
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Por que escolher a <span className="text-primary">Infinity?</span>
+              {t("benefitsTitle")} <span className="text-primary">{t("benefitsHighlight")}</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Não entregamos apenas código. Entregamos uma ferramenta de vendas e posicionamento robusta e escalável.
+              {t("benefitsDescription")}
             </p>
           </div>
 
@@ -136,13 +138,13 @@ export default function WebsitesPage() {
             {/* Steps */}
             <div>
               <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-link font-bold text-sm uppercase tracking-wider mb-4">
-                Processo
+                {t("processBadge")}
               </span>
               <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-8">
-                Do Conceito ao <span className="text-primary">Lançamento</span>
+                {t("processTitle")} <span className="text-primary">{t("processHighlight")}</span>
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed mb-10">
-                Nosso processo é ágil e transparente. Você acompanha cada etapa, garantindo que o resultado supere suas expectativas.
+                {t("processDescription")}
               </p>
 
               <div className="space-y-6">
@@ -163,11 +165,11 @@ export default function WebsitesPage() {
             {/* Visual Grid */}
             <div className="relative">
               <div className="relative h-[400px] rounded-2xl overflow-hidden shadow-xl">
-                <OptimizedImage src="/images/processodedesenvolvimentowebsite.webp" alt="Processo de Desenvolvimento" width={600} height={400} className="w-full h-full object-cover" />
+                <OptimizedImage src="/images/processodedesenvolvimentowebsite.webp" alt={t("processImageAlt")} width={600} height={400} className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                 <div className="absolute bottom-6 left-6">
                   <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full mb-2">Next.js + TypeScript</span>
-                  <h4 className="font-bold text-xl text-white">Código de Alta Performance</h4>
+                  <h4 className="font-bold text-xl text-white">{t("performanceTitle")}</h4>
                 </div>
 
                 {/* Feature Badge (inside the image so it is never clipped and does not cover the caption) */}
@@ -198,13 +200,13 @@ export default function WebsitesPage() {
 
             <div className="relative z-10 max-w-3xl mx-auto">
               <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
-                Pronto para <span className="text-primary">Evoluir Digitalmente?</span>
+                {t("ctaTitle")} <span className="text-primary">{t("ctaHighlight")}</span>
               </h2>
               <p className="text-lg text-slate-200 mb-10 leading-relaxed">
-                Não deixe sua empresa no passado. Tenha um website que reflete a qualidade do seu negócio.
+                {t("ctaDescription")}
               </p>
               <Button asChild size="lg" className="bg-card text-primary hover:bg-muted font-bold h-auto min-h-14 md:h-16 w-full sm:w-auto whitespace-normal px-6 md:px-12 rounded-xl text-lg md:text-xl shadow-2xl">
-                <Link href="/orcamento">Iniciar Projeto Agora <ArrowRight className="ml-2" /></Link>
+                <Link href="/orcamento">{t("startProject")} <ArrowRight className="ml-2" /></Link>
               </Button>
             </div>
           </div>

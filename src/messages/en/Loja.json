@@ -1,0 +1,126 @@
+{
+  "heroEyebrow": "Infinity Shop",
+  "heroTitle": "<accent>NFC</accent> technology for your brand",
+  "heroLead": "NFC cards, plaques and promotional items customised with your brand. Every product is made to measure, and you place your order directly on WhatsApp, hassle-free.",
+  "viewProducts": "View products",
+  "orderViaWhatsApp": "Order via WhatsApp",
+  "cardTitle": "Your contact in one tap",
+  "cardSubtitle": "Customised NFC card",
+  "cardBadge": "One tap and done",
+  "catalogTitle": "Choose your NFC products",
+  "catalogLead": "Build your order and send everything at once via WhatsApp. Prices are on request, depending on quantity and customisation.",
+  "filterGroup": "Filter by category",
+  "filter": {
+    "all": "All"
+  },
+  "categories": {
+    "cartoes": {
+      "label": "NFC Cards",
+      "description": "Business cards that share your contact details with a single tap."
+    },
+    "plaquinhas": {
+      "label": "NFC Plaques",
+      "description": "Plaques for counters, tables and shop windows with a direct link."
+    },
+    "brindes": {
+      "label": "NFC Promotional Items",
+      "description": "Keyrings, tags, stickers and wristbands for campaigns and events."
+    }
+  },
+  "products": {
+    "cartao-visita-nfc": {
+      "description": "Customised PVC card with an NFC chip. Share your contact details, social profiles or link with a tap of the phone.",
+      "highlights": ["Full-colour printing on PVC", "NFC chip programmed with your link", "Customised front and back"],
+      "badge": "Most ordered"
+    },
+    "cartao-nfc-premium": {
+      "description": "Metal or matte finish for a striking presentation. Ideal for executives and premium brands.",
+      "highlights": ["Matte or metallic finish", "Optional laser engraving", "High-sensitivity NFC chip"]
+    },
+    "plaquinha-avaliacao-google": {
+      "description": "Your customer taps their phone and goes straight to your Google reviews page.",
+      "highlights": ["Direct link to your Google reviews", "Durable material for counters and shop windows", "Customers need not install anything"],
+      "badge": "Ideal for retail"
+    },
+    "plaquinha-nfc-multiuso": {
+      "description": "One tap opens your Instagram, Wi-Fi, digital menu or any link you need.",
+      "highlights": ["Instagram, Wi-Fi, menu or link", "Content you can update at any time", "Great for restaurants and shops"]
+    },
+    "chaveiro-nfc": {
+      "description": "A useful giveaway that brings your brand into everyday life, with your contact details always one tap away.",
+      "highlights": ["Compact, durable design", "Customisation on both sides", "Great for relationship-building campaigns"]
+    },
+    "tag-adesivo-nfc": {
+      "description": "NFC stickers to attach to products, packaging, equipment or the back of a phone.",
+      "highlights": ["Sticks to any smooth surface", "Ideal for packaging and products", "Easy-to-update content"]
+    },
+    "pulseira-nfc": {
+      "description": "Silicone wristband with an NFC chip for accreditation, events and quick access to information.",
+      "highlights": ["Comfortable, customisable silicone", "Ideal for events and accreditation", "Easy wrist fit"]
+    }
+  },
+  "priceOnRequest": "Price on request",
+  "quoteNote": "Request your quote with no obligation",
+  "quantityGroup": "Quantity of {name}",
+  "decreaseQuantity": "Decrease quantity",
+  "increaseQuantity": "Increase quantity",
+  "orderOnWhatsApp": "Order on WhatsApp",
+  "removeFromOrder": "In order (remove)",
+  "addToOrder": "Add to order",
+  "howTitleEyebrow": "How it works",
+  "howTitle": "From catalogue to your product in three steps",
+  "steps": [
+    {
+      "title": "Choose your products",
+      "text": "Browse the catalogue, select the models and set the quantities."
+    },
+    {
+      "title": "Talk to us on WhatsApp",
+      "text": "Send your order via WhatsApp and ask any questions about pricing and customisation."
+    },
+    {
+      "title": "We produce, programme and deliver",
+      "text": "We create the artwork, programme the NFC chip with your content and ship your order."
+    }
+  ],
+  "techEyebrow": "Technology",
+  "techTitle": "What is NFC?",
+  "techText1": "NFC is a short-range wireless communication technology. A small chip inside the product stores a link or piece of information, and the phone reads it when touched.",
+  "techText2": "In practice, your customer taps their phone and instantly accesses your contact details, social profiles, menu or review page.",
+  "compatibilityTitle": "Compatibility",
+  "compatibilityList": [
+    "Works without an app: just tap the phone.",
+    "Compatible with iPhone XS or newer.",
+    "Compatible with most Android phones with NFC enabled.",
+    "The stored link can be changed later."
+  ],
+  "faqTitle": "Frequently asked questions",
+  "faqs": [
+    {
+      "question": "Is there a minimum order?",
+      "answer": "No. You can request a quote for any quantity directly on WhatsApp, with no obligation."
+    },
+    {
+      "question": "What is the production lead time?",
+      "answer": "Lead times depend on the product, the quantity and the customisation. Check the estimate for your order on WhatsApp."
+    },
+    {
+      "question": "Can I customise products with my company logo?",
+      "answer": "Yes. Products can be customised with your brand. Send your logo via WhatsApp and confirm the details before production."
+    },
+    {
+      "question": "Can I change the link later?",
+      "answer": "In most cases, yes: the content stored on the chip can be updated without replacing the product. Confirm on WhatsApp what applies to the model you choose."
+    },
+    {
+      "question": "Do you deliver across Brazil?",
+      "answer": "Check delivery terms and lead times for your region on WhatsApp."
+    }
+  ],
+  "finalTitle": "Ready to place your order?",
+  "finalText": "Choose your products or speak directly with our team on WhatsApp.",
+  "orderSummary": "Order summary",
+  "orderCount": "{count, plural, one {# item} other {# items}} in your order",
+  "clearOrder": "Clear",
+  "sendOrder": "Send order on WhatsApp"
+}

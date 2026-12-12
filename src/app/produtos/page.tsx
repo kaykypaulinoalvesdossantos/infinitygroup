@@ -4,25 +4,23 @@ import { useState } from "react"
 import Link from "next/link"
 import { motion, AnimatePresence } from "framer-motion"
 import { ArrowRight, Check, Users, ChevronRight } from "lucide-react"
+import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from '@/components/ui/optimized-image'
 
-// Produtos Exclusivos Infinity (Apenas CRM)
+// Produtos Exclusivos Infinity (Apenas CRM). Textos em messages/<locale>/ProdutosPage.json, por id do produto.
 const products = [
     {
         id: "infinity-crm",
         category: "crm",
         name: "Infinity CRM",
-        description: "Gestão completa para operadoras e equipes comerciais. Automatize processos de vendas, relacionamento e suporte com dashboards inteligentes e relatórios em tempo real.",
-        highlights: ["Automação de Funil", "Integração Omnichannel", "IA de Recomendação"],
         icon: Users,
         color: "purple", // 🟣
-        primaryCta: "Ver Detalhes",
-        secondaryCta: "Experimentar Demo"
     }
 ]
 
 export default function ProdutosPage() {
+    const t = useTranslations("ProdutosPage")
 
     const scrollToContent = () => {
         document.getElementById('explore-ecosystem')?.scrollIntoView({ behavior: 'smooth' })
@@ -44,7 +42,7 @@ export default function ProdutosPage() {
                 <div className="absolute inset-0 z-0">
                     <OptimizedImage
                         src="/images/products-hero-bg.png"
-                        alt="Tecnologia e transformação digital"
+                        alt={t("heroImageAlt")}
                         fill
                         priority
                         sizes="100vw"
@@ -61,11 +59,13 @@ export default function ProdutosPage() {
                             transition={{ duration: 0.8 }}
                         >
                             <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-                                Produtos Exclusivos <span className="inline-block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Infinity</span>
+                                {t.rich("heroTitle", {
+                                    brand: (chunks) => <span className="inline-block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">{chunks}</span>,
+                                })}
                             </h1>
                             <p className="text-xl text-white/90 mb-8 leading-relaxed max-w-3xl">
-                                Soluções proprietárias criadas pela Infinity Groups para impulsionar empresas que buscam alta performance, automação inteligente e crescimento exponencial.
-                                <span className="text-white/90 text-lg mt-2 block">Cada produto é desenvolvido com tecnologia de ponta, integração total e foco em resultados reais.</span>
+                                {t("heroLead")}
+                                <span className="text-white/90 text-lg mt-2 block">{t("heroLeadDetail")}</span>
                             </p>
 
                             <div className="flex flex-wrap gap-4">
@@ -74,14 +74,14 @@ export default function ProdutosPage() {
                                     onClick={scrollToContent}
                                     className="bg-primary hover:bg-primary-hover text-primary-foreground font-bold text-lg h-14 px-8 rounded-full shadow-[0_0_20px_rgba(0,184,255,0.3)] hover:shadow-[0_0_30px_rgba(0,184,255,0.5)] transition-all"
                                 >
-                                    Explorar Produtos
+                                    {t("explore")}
                                 </Button>
                                 <Button
                                     size="lg"
                                     asChild
                                     className="bg-[#12121E] text-white hover:bg-black border border-slate-700 h-14 px-8 rounded-full font-semibold transition-all cursor-pointer"
                                 >
-                                    <Link href="/orcamento">Falar com um Especialista</Link>
+                                    <Link href="/orcamento">{t("talkToSpecialist")}</Link>
                                 </Button>
                             </div>
                         </motion.div>
@@ -94,7 +94,7 @@ export default function ProdutosPage() {
                     <div className="relative shrink-0 w-[505px] h-[70px] pointer-events-auto z-10">
                         <a
                             href="#explore-ecosystem"
-                            aria-label="Ir para o conteúdo"
+                            aria-label={t("goToContent")}
                             onClick={(e) => { e.preventDefault(); scrollToContent() }}
                             className="block relative w-full h-full"
                         >
@@ -140,10 +140,10 @@ export default function ProdutosPage() {
                 <div className="container-premium">
                     <div className="text-center mb-16">
                         <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6">
-                            Explore o Ecossistema Infinity
+                            {t("ecosystemTitle")}
                         </h2>
                         <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-                            A solução definitiva para escalar sua operação.
+                            {t("ecosystemSubtitle")}
                         </p>
                     </div>
 
@@ -152,6 +152,7 @@ export default function ProdutosPage() {
                         <AnimatePresence mode="popLayout">
                             {products.map((product) => {
                                 const styles = getColorClasses(product.color)
+                                const highlights = t.raw(`products.${product.id}.highlights`) as string[]
                                 return (
                                     <motion.div
                                         key={product.id}
@@ -168,14 +169,14 @@ export default function ProdutosPage() {
                                                 <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/20 to-purple-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10" />
                                                 <OptimizedImage
                                                     src="/images/logo_produtos/Foto do zap.png"
-                                                    alt="Infinity CRM Logo"
+                                                    alt={t("logoAlt")}
                                                     width={96}
                                                     height={96}
                                                     className="object-cover w-full h-full"
                                                 />
                                             </div>
                                             <div className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg shadow-blue-500/20">
-                                                Destaque
+                                                {t("featured")}
                                             </div>
                                         </div>
 
@@ -184,11 +185,11 @@ export default function ProdutosPage() {
                                         </h3>
 
                                         <p className="text-muted-foreground mb-8 leading-relaxed flex-grow">
-                                            {product.description}
+                                            {t(`products.${product.id}.description`)}
                                         </p>
 
                                         <div className="space-y-3 mb-8">
-                                            {product.highlights.map((item, i) => (
+                                            {highlights.map((item, i) => (
                                                 <div key={i} className="flex items-center gap-3 text-sm font-medium text-foreground">
                                                     <Check className={`w-4 h-4 ${styles.check}`} />
                                                     {item}
@@ -202,7 +203,7 @@ export default function ProdutosPage() {
                                                 className="w-full bg-primary text-primary-foreground hover:bg-purple-600 font-semibold h-12 rounded-xl transition-colors cursor-pointer"
                                             >
                                                 <Link href={`/produtos/${product.id}`}>
-                                                    {product.primaryCta} <ChevronRight className="w-4 h-4 ml-2" />
+                                                    {t(`products.${product.id}.primaryCta`)} <ChevronRight className="w-4 h-4 ml-2" />
                                                 </Link>
                                             </Button>
 
@@ -212,7 +213,7 @@ export default function ProdutosPage() {
                                                 className="w-full text-muted-foreground hover:text-foreground hover:bg-muted font-medium h-12 rounded-xl border border-transparent hover:border-input cursor-pointer"
                                             >
                                                 <Link href="/orcamento">
-                                                    {product.secondaryCta}
+                                                    {t(`products.${product.id}.secondaryCta`)}
                                                 </Link>
                                             </Button>
                                         </div>
@@ -229,16 +230,16 @@ export default function ProdutosPage() {
                 <div className="container-premium">
                     <div className="bg-primary text-primary-foreground rounded-[2rem] p-8 md:p-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
                         <div className="max-w-2xl">
-                            <span className="block text-primary-foreground uppercase text-sm font-bold mb-4">Novidade</span>
-                            <h2 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">Além de software, também temos produtos NFC</h2>
-                            <p className="text-lg text-primary-foreground/90 leading-relaxed">Cartões de visita, plaquinhas e brindes NFC personalizados para a sua marca. Peça direto pelo WhatsApp.</p>
+                            <span className="block text-primary-foreground uppercase text-sm font-bold mb-4">{t("newBadge")}</span>
+                            <h2 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">{t("nfcTitle")}</h2>
+                            <p className="text-lg text-primary-foreground/90 leading-relaxed">{t("nfcText")}</p>
                         </div>
                         <div className="shrink-0">
                             <Button
                                 asChild
                                 className="bg-[#00B8FF] hover:bg-[#009bd6] text-black font-bold h-14 px-8 rounded-full cursor-pointer"
                             >
-                                <Link href="/loja">Conhecer a Loja NFC</Link>
+                                <Link href="/loja">{t("nfcCta")}</Link>
                             </Button>
                         </div>
                     </div>
@@ -251,22 +252,17 @@ export default function ProdutosPage() {
                     <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
                         <div>
                             <span className="text-blue-600 font-bold tracking-wider text-sm uppercase mb-4 block">
-                                Por que somos diferentes
+                                {t("whyEyebrow")}
                             </span>
                             <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
-                                Tecnologia Infinity, resultado comprovado.
+                                {t("whyTitle")}
                             </h2>
                             <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
-                                Soluções 100% desenvolvidas no Brasil, com suporte especializado e arquitetura escalável.
-                                Transformamos desafios corporativos em oportunidades de crescimento através da inovação digital.
+                                {t("whyLead")}
                             </p>
 
                             <div className="space-y-6">
-                                {[
-                                    "Cloud Native e segurança de nível corporativo",
-                                    "Consultoria técnica e suporte contínuo",
-                                    "Integração total entre produtos do ecossistema Infinity"
-                                ].map((item, i) => (
+                                {(t.raw("whyList") as string[]).map((item, i) => (
                                     <div key={i} className="flex items-start gap-4 p-4 bg-card rounded-xl shadow-sm border border-border">
                                         <div className="w-6 h-6 rounded-full bg-green-500 flex items-center justify-center flex-shrink-0 mt-0.5">
                                             <Check className="w-3.5 h-3.5 text-white" />
@@ -282,15 +278,15 @@ export default function ProdutosPage() {
                             <div className="relative bg-card rounded-[2rem] overflow-hidden shadow-2xl border border-border aspect-square flex items-center justify-center">
                                 <OptimizedImage
                                     src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2340&auto=format&fit=crop"
-                                    alt="Equipe Infinity"
+                                    alt={t("supportImageAlt")}
                                     fill
                                     sizes="(max-width: 1023px) 100vw, 50vw"
                                     className="transition-transform duration-700 md:hover:scale-105"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent flex items-end p-8">
                                     <div className="rounded-lg bg-slate-950/85 px-4 py-3 text-white">
-                                        <p className="font-bold text-lg">Suporte Especializado</p>
-                                        <p className="text-white/85">Time brasileiro focado no seu sucesso</p>
+                                        <p className="font-bold text-lg">{t("supportTitle")}</p>
+                                        <p className="text-white/85">{t("supportText")}</p>
                                     </div>
                                 </div>
                             </div>
@@ -309,10 +305,10 @@ export default function ProdutosPage() {
 
                         <div className="relative z-10 max-w-4xl mx-auto">
                             <h2 className="text-3xl md:text-5xl font-bold mb-8 tracking-tight">
-                                Quer levar o poder do ecossistema Infinity para sua empresa?
+                                {t("ctaTitle")}
                             </h2>
                             <p className="text-xl text-blue-100 mb-12 leading-relaxed max-w-2xl mx-auto">
-                                Fale com um especialista e descubra qual solução exclusiva da Infinity melhor atende ao seu negócio.
+                                {t("ctaText")}
                             </p>
 
                             <div className="flex justify-center">
@@ -320,7 +316,7 @@ export default function ProdutosPage() {
                                     asChild
                                     className="bg-primary text-primary-foreground hover:bg-primary-hover font-bold text-lg md:text-xl h-auto min-h-[56px] md:h-20 w-full sm:w-auto whitespace-normal px-6 md:px-16 rounded-full shadow-lg transition-all md:hover:scale-105 cursor-pointer"
                                 >
-                                    <Link href="/orcamento">Falar com Especialista</Link>
+                                    <Link href="/orcamento">{t("ctaButton")}</Link>
                                 </Button>
                             </div>
                         </div>

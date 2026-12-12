@@ -1,8 +1,10 @@
 "use client"
 
 import { motion } from "framer-motion"
+import { useTranslations } from "next-intl"
 
 export default function VisualImpactSection() {
+    const t = useTranslations("VisualImpactSection")
     return (
         <section className="corporate-section-white section-padding">
             <div className="container-corporate">
@@ -21,8 +23,7 @@ export default function VisualImpactSection() {
                                 <div className="text-center p-8">
                                     <div className="text-8xl mb-4">💼</div>
                                     <p className="text-corporate-textGray font-medium text-lg">
-                                        Foto real:<br />
-                                        Pessoas, escritório, tecnologia
+                                        {t("placeholderLine1")}<br />{t("placeholderLine2")}
                                     </p>
                                 </div>
                             </div>
@@ -42,32 +43,30 @@ export default function VisualImpactSection() {
                     >
                         <div>
                             <p className="text-sm font-semibold text-corporate-blue uppercase tracking-wide mb-2">
-                                Impacto Real
+                                {t("eyebrow")}
                             </p>
                             <h2 className="text-4xl lg:text-5xl font-bold text-corporate-black leading-tight">
-                                Tecnologia que gera impacto real no negócio
+                                {t("title")}
                             </h2>
                         </div>
 
                         <p className="text-lg text-corporate-textGray leading-relaxed">
-                            Não entregamos apenas código. Criamos <strong className="text-corporate-black">soluções que ajudam empresas a operar melhor</strong>,
-                            crescer com segurança e se preparar para o futuro digital.
+                            {t.rich("paragraph1", { strong: (chunks) => <strong className="text-corporate-black">{chunks}</strong> })}
                         </p>
 
                         <p className="text-lg text-corporate-textGray leading-relaxed">
-                            Nossa abordagem combina expertise técnica com profundo entendimento de negócio.
-                            O resultado? Tecnologia que resolve problemas reais e gera valor mensurável.
+                            {t("paragraph2")}
                         </p>
 
                         {/* Stats inline */}
                         <div className="grid grid-cols-2 gap-6 pt-6">
                             <div className="p-5 rounded-xl bg-corporate-lightGray border border-corporate-mediumGray">
                                 <div className="text-3xl font-bold text-corporate-blue mb-1">100%</div>
-                                <div className="text-sm text-corporate-textGray">Projetos personalizados</div>
+                                <div className="text-sm text-corporate-textGray">{t("customLabel")}</div>
                             </div>
                             <div className="p-5 rounded-xl bg-corporate-lightGray border border-corporate-mediumGray">
                                 <div className="text-3xl font-bold text-corporate-blue mb-1">24/7</div>
-                                <div className="text-sm text-corporate-textGray">Suporte disponível</div>
+                                <div className="text-sm text-corporate-textGray">{t("supportLabel")}</div>
                             </div>
                         </div>
                     </motion.div>

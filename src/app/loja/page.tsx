@@ -18,6 +18,7 @@ import {
   Truck,
   type LucideIcon,
 } from "lucide-react"
+import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import {
   storeCategories,
@@ -29,6 +30,7 @@ import {
   type StoreProduct,
 } from "@/lib/store-products"
 
+// Mensagem pre-preenchida enviada ao WhatsApp da empresa (permanece em pt-BR).
 const GENERIC_MESSAGE =
   "Olá! Vim pela Loja NFC do site da Infinity Groups e gostaria de conhecer os produtos NFC."
 const genericWhatsAppLink = buildWhatsAppLink(GENERIC_MESSAGE)
@@ -41,56 +43,17 @@ const categoryVisual: Record<StoreCategory, { gradient: string; Icon: LucideIcon
   brindes: { gradient: "from-violet-600 via-violet-500 to-fuchsia-600", Icon: Gift },
 }
 
-const filterOptions: { id: StoreCategory | "todos"; label: string }[] = [
-  { id: "todos", label: "Todos" },
-  ...storeCategories.map((c) => ({ id: c.id, label: c.label })),
-]
+// Ícones dos três passos; títulos e textos vêm de messages/<locale>/Loja.json (steps).
+const stepIcons: LucideIcon[] = [ListChecks, MessageCircle, Truck]
 
-const steps: { title: string; text: string; Icon: LucideIcon }[] = [
-  {
-    title: "Escolha os produtos",
-    text: "Navegue pelo catálogo, selecione os modelos e defina as quantidades.",
-    Icon: ListChecks,
-  },
-  {
-    title: "Fale com a gente no WhatsApp",
-    text: "Envie o pedido pelo WhatsApp e tire suas dúvidas sobre valores e personalização.",
-    Icon: MessageCircle,
-  },
-  {
-    title: "Produzimos, programamos e entregamos",
-    text: "Criamos a arte, gravamos o chip NFC com o seu conteúdo e enviamos o pedido.",
-    Icon: Truck,
-  },
-]
+// Textos por id do produto, em messages/<locale>/Loja.json (products.<id>).
+type ProductCopy = {
+  description: string
+  highlights: string[]
+}
 
-const faqs: { question: string; answer: string }[] = [
-  {
-    question: "Existe pedido mínimo?",
-    answer:
-      "Não. Você pode pedir a cotação de qualquer quantidade direto pelo WhatsApp, sem compromisso.",
-  },
-  {
-    question: "Qual é o prazo de produção?",
-    answer:
-      "O prazo depende do produto, da quantidade e da personalização. Consulte no WhatsApp a previsão para o seu pedido.",
-  },
-  {
-    question: "Posso personalizar com o logo da minha empresa?",
-    answer:
-      "Sim. Os produtos podem ser personalizados com a sua marca. Envie seu logo pelo WhatsApp e confirme os detalhes antes da produção.",
-  },
-  {
-    question: "Posso mudar o link depois?",
-    answer:
-      "Em geral sim: o conteúdo gravado no chip pode ser atualizado sem trocar o produto. Confirme no WhatsApp o que vale para o modelo escolhido.",
-  },
-  {
-    question: "Vocês entregam para todo o Brasil?",
-    answer:
-      "Consulte no WhatsApp as condições e o prazo de entrega para a sua região.",
-  },
-]
+type StepCopy = { title: string; text: string }
+type FaqCopy = { question: string; answer: string }
 
 type ProductCardProps = {
   product: StoreProduct
@@ -101,6 +64,8 @@ type ProductCardProps = {
 }
 
 function ProductCard({ product, quantity, inOrder, onQuantityChange, onToggleOrder }: ProductCardProps) {
+  const t = useTranslations("Loja")
+  const copy = t.raw(`products.${product.id}`) as ProductCopy
   const { gradient, Icon } = categoryVisual[product.category]
   const min = 1
   const step = 1
@@ -131,18 +96,18 @@ function ProductCard({ product, quantity, inOrder, onQuantityChange, onToggleOrd
         )}
         {product.badge && (
           <span className="absolute top-4 left-4 z-10 bg-card text-foreground text-xs font-bold px-3 py-1 rounded-full shadow-md">
-            {product.badge}
+            {t(`products.${product.id}.badge`)}
           </span>
         )}
       </div>
 
       <div>
         <h3 className="text-xl font-bold text-foreground">{product.name}</h3>
-        <p className="text-muted-foreground text-sm leading-relaxed mt-2">{product.description}</p>
+        <p className="text-muted-foreground text-sm leading-relaxed mt-2">{copy.description}</p>
       </div>
 
       <ul className="space-y-2">
-        {product.highlights.map((item) => (
+        {copy.highlights.map((item) => (
           <li key={item} className="flex items-start gap-2 text-sm text-foreground">
             <Check className="w-4 h-4 text-link mt-0.5 shrink-0" aria-hidden="true" />
             <span>{item}</span>
@@ -153,18 +118,18 @@ function ProductCard({ product, quantity, inOrder, onQuantityChange, onToggleOrd
       <div className="mt-auto pt-2 space-y-4">
         <div className="flex items-center justify-between gap-4">
           <div className="min-w-0">
-            <p className="text-lg font-bold text-foreground">{product.price ?? "Sob consulta"}</p>
-            <p className="text-xs text-muted-foreground">Peça sua cotação sem compromisso</p>
+            <p className="text-lg font-bold text-foreground">{product.price ?? t("priceOnRequest")}</p>
+            <p className="text-xs text-muted-foreground">{t("quoteNote")}</p>
           </div>
 
           <div
             role="group"
-            aria-label={`Quantidade de ${product.name}`}
+            aria-label={t("quantityGroup", { name: product.name })}
             className="flex items-center rounded-full border border-input bg-muted shrink-0"
           >
             <button
               type="button"
-              aria-label="Diminuir quantidade"
+              aria-label={t("decreaseQuantity")}
               disabled={quantity <= min}
               onClick={() => onQuantityChange(product.id, Math.max(min, quantity - step))}
               className="w-10 h-10 flex items-center justify-center rounded-full text-foreground hover:bg-muted disabled:opacity-40 disabled:hover:bg-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -176,7 +141,7 @@ function ProductCard({ product, quantity, inOrder, onQuantityChange, onToggleOrd
             </span>
             <button
               type="button"
-              aria-label="Aumentar quantidade"
+              aria-label={t("increaseQuantity")}
               disabled={quantity >= MAX_QUANTITY}
               onClick={() => onQuantityChange(product.id, Math.min(MAX_QUANTITY, quantity + step))}
               className="w-10 h-10 flex items-center justify-center rounded-full text-foreground hover:bg-muted disabled:opacity-40 disabled:hover:bg-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -197,7 +162,7 @@ function ProductCard({ product, quantity, inOrder, onQuantityChange, onToggleOrd
               rel="noopener noreferrer"
             >
               <MessageCircle className="w-5 h-5" aria-hidden="true" />
-              Pedir no WhatsApp
+              {t("orderOnWhatsApp")}
             </a>
           </Button>
 
@@ -215,10 +180,10 @@ function ProductCard({ product, quantity, inOrder, onQuantityChange, onToggleOrd
             {inOrder ? (
               <>
                 <Check className="w-4 h-4" aria-hidden="true" />
-                No pedido (remover)
+                {t("removeFromOrder")}
               </>
             ) : (
-              "Adicionar ao pedido"
+              t("addToOrder")
             )}
           </Button>
         </div>
@@ -228,9 +193,19 @@ function ProductCard({ product, quantity, inOrder, onQuantityChange, onToggleOrd
 }
 
 export default function LojaPage() {
+  const t = useTranslations("Loja")
   const [category, setCategory] = useState<StoreCategory | "todos">("todos")
   const [quantities, setQuantities] = useState<Record<string, number>>({})
   const [order, setOrder] = useState<Set<string>>(() => new Set())
+
+  const filterOptions: { id: StoreCategory | "todos"; label: string }[] = [
+    { id: "todos", label: t("filter.all") },
+    ...storeCategories.map((c) => ({ id: c.id, label: t(`categories.${c.id}.label`) })),
+  ]
+
+  const steps = t.raw("steps") as StepCopy[]
+  const faqs = t.raw("faqs") as FaqCopy[]
+  const compatibilityList = t.raw("compatibilityList") as string[]
 
   const getQuantity = (p: StoreProduct) => quantities[p.id] ?? 1
 
@@ -278,18 +253,19 @@ export default function LojaPage() {
                 transition={{ duration: 0.6 }}
               >
                 <span className="text-[#00B8FF] font-bold tracking-wider text-sm uppercase mb-4 block">
-                  Loja Infinity
+                  {t("heroEyebrow")}
                 </span>
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-                  Tecnologia{" "}
-                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">
-                    NFC
-                  </span>{" "}
-                  para a sua marca
+                  {t.rich("heroTitle", {
+                    accent: (chunks) => (
+                      <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">
+                        {chunks}
+                      </span>
+                    ),
+                  })}
                 </h1>
                 <p className="text-lg md:text-xl text-white/90 mb-8 leading-relaxed max-w-2xl">
-                  Cartões, plaquinhas e brindes NFC personalizados com a sua marca. Cada produto é feito sob medida e
-                  você faz o pedido direto pelo WhatsApp, sem complicação.
+                  {t("heroLead")}
                 </p>
 
                 <div className="flex flex-col sm:flex-row flex-wrap gap-4">
@@ -299,7 +275,7 @@ export default function LojaPage() {
                     onClick={scrollToCatalog}
                     className="bg-primary text-primary-foreground hover:bg-primary-hover font-bold text-lg h-14 px-8 rounded-full shadow-[0_0_20px_rgba(0,184,255,0.3)] hover:shadow-[0_0_30px_rgba(0,184,255,0.5)] transition-all"
                   >
-                    Ver produtos
+                    {t("viewProducts")}
                   </Button>
                   <Button
                     asChild
@@ -308,7 +284,7 @@ export default function LojaPage() {
                   >
                     <a href={genericWhatsAppLink} target="_blank" rel="noopener noreferrer">
                       <MessageCircle className="w-5 h-5" aria-hidden="true" />
-                      Pedir pelo WhatsApp
+                      {t("orderViaWhatsApp")}
                     </a>
                   </Button>
                 </div>
@@ -323,13 +299,13 @@ export default function LojaPage() {
                     <Nfc className="w-9 h-9 text-white" />
                   </div>
                   <div>
-                    <p className="text-white font-bold text-xl">Seu contato em um toque</p>
-                    <p className="text-blue-100 text-sm">Cartão NFC personalizado</p>
+                    <p className="text-white font-bold text-xl">{t("cardTitle")}</p>
+                    <p className="text-blue-100 text-sm">{t("cardSubtitle")}</p>
                   </div>
                 </div>
                 <div className="absolute -bottom-6 -right-2 bg-card rounded-2xl shadow-xl px-4 py-3 flex items-center gap-3">
                   <Smartphone className="w-5 h-5 text-link" />
-                  <span className="text-sm font-semibold text-foreground">Um toque e pronto</span>
+                  <span className="text-sm font-semibold text-foreground">{t("cardBadge")}</span>
                 </div>
               </div>
             </div>
@@ -340,14 +316,13 @@ export default function LojaPage() {
         <section id="catalogo" className="py-24 bg-background scroll-mt-24">
           <div className="container-premium">
             <div className="max-w-3xl mb-10">
-              <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6">Escolha seus produtos NFC</h2>
+              <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6">{t("catalogTitle")}</h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Monte seu pedido e envie tudo de uma vez pelo WhatsApp. Os valores são sob consulta, de acordo com a
-                quantidade e a personalização.
+                {t("catalogLead")}
               </p>
             </div>
 
-            <div role="group" aria-label="Filtrar por categoria" className="flex flex-wrap gap-3 mb-4">
+            <div role="group" aria-label={t("filterGroup")} className="flex flex-wrap gap-3 mb-4">
               {filterOptions.map((option) => {
                 const active = category === option.id
                 return (
@@ -367,7 +342,9 @@ export default function LojaPage() {
                 )
               })}
             </div>
-            <p className="text-sm text-muted-foreground mb-10 min-h-[1.25rem]">{activeCategory?.description}</p>
+            <p className="text-sm text-muted-foreground mb-10 min-h-[1.25rem]">
+              {activeCategory ? t(`categories.${activeCategory.id}.description`) : null}
+            </p>
 
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {visibleProducts.map((product) => (
@@ -388,28 +365,31 @@ export default function LojaPage() {
         <section className="py-24 bg-card border-y border-input">
           <div className="container-premium">
             <div className="text-center mb-16">
-              <span className="text-blue-600 font-bold tracking-wider text-sm uppercase mb-4 block">Como funciona</span>
-              <h2 className="text-3xl md:text-5xl font-bold text-foreground">Do catálogo ao seu produto em três passos</h2>
+              <span className="text-blue-600 font-bold tracking-wider text-sm uppercase mb-4 block">{t("howTitleEyebrow")}</span>
+              <h2 className="text-3xl md:text-5xl font-bold text-foreground">{t("howTitle")}</h2>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6">
-              {steps.map(({ title, text, Icon }, index) => (
-                <div
-                  key={title}
-                  className="bg-background rounded-[2rem] p-8 border border-border flex flex-col gap-5"
-                >
-                  <div className="flex items-center justify-between">
-                    <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white shadow-lg shadow-blue-500/20">
-                      <Icon className="w-7 h-7" aria-hidden="true" />
+              {steps.map(({ title, text }, index) => {
+                const Icon = stepIcons[index]
+                return (
+                  <div
+                    key={title}
+                    className="bg-background rounded-[2rem] p-8 border border-border flex flex-col gap-5"
+                  >
+                    <div className="flex items-center justify-between">
+                      <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white shadow-lg shadow-blue-500/20">
+                        <Icon className="w-7 h-7" aria-hidden="true" />
+                      </div>
+                      <span className="text-5xl font-bold text-foreground-subtle" aria-hidden="true">
+                        0{index + 1}
+                      </span>
                     </div>
-                    <span className="text-5xl font-bold text-foreground-subtle" aria-hidden="true">
-                      0{index + 1}
-                    </span>
+                    <h3 className="text-xl font-bold text-foreground">{title}</h3>
+                    <p className="text-muted-foreground leading-relaxed">{text}</p>
                   </div>
-                  <h3 className="text-xl font-bold text-foreground">{title}</h3>
-                  <p className="text-muted-foreground leading-relaxed">{text}</p>
-                </div>
-              ))}
+                )
+              })}
             </div>
           </div>
         </section>
@@ -419,27 +399,20 @@ export default function LojaPage() {
           <div className="container-premium">
             <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
               <div>
-                <span className="text-blue-600 font-bold tracking-wider text-sm uppercase mb-4 block">Tecnologia</span>
-                <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6 leading-tight">O que é NFC?</h2>
+                <span className="text-blue-600 font-bold tracking-wider text-sm uppercase mb-4 block">{t("techEyebrow")}</span>
+                <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6 leading-tight">{t("techTitle")}</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-                  NFC é uma tecnologia de comunicação por aproximação. Um chip pequeno, colocado dentro do produto,
-                  guarda um link ou uma informação, e o celular lê tudo ao encostar.
+                  {t("techText1")}
                 </p>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Na prática, seu cliente encosta o celular e acessa seu contato, suas redes, seu cardápio ou sua página
-                  de avaliações na hora.
+                  {t("techText2")}
                 </p>
               </div>
 
               <div className="bg-card rounded-[2rem] p-8 border border-border shadow-xl shadow-slate-200/50 dark:shadow-black/20">
-                <h3 className="text-xl font-bold text-foreground mb-6">Compatibilidade</h3>
+                <h3 className="text-xl font-bold text-foreground mb-6">{t("compatibilityTitle")}</h3>
                 <ul className="space-y-4">
-                  {[
-                    "Funciona sem precisar de aplicativo: basta encostar o celular.",
-                    "Compatível com iPhone XS ou mais novo.",
-                    "Compatível com a maioria dos Android com NFC ativado.",
-                    "O link gravado pode ser alterado depois.",
-                  ].map((item) => (
+                  {compatibilityList.map((item) => (
                     <li key={item} className="flex items-start gap-3 text-foreground">
                       <span className="w-6 h-6 rounded-full bg-green-500 flex items-center justify-center shrink-0 mt-0.5">
                         <Check className="w-3.5 h-3.5 text-white" aria-hidden="true" />
@@ -457,7 +430,7 @@ export default function LojaPage() {
         <section className="py-24 bg-card border-t border-input">
           <div className="container-premium">
             <div className="max-w-3xl mx-auto">
-              <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-12 text-center">Perguntas frequentes</h2>
+              <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-12 text-center">{t("faqTitle")}</h2>
               <div className="space-y-4">
                 {faqs.map((faq) => (
                   <details
@@ -484,9 +457,9 @@ export default function LojaPage() {
               <div className="hidden md:block absolute bottom-0 left-0 w-[400px] h-[400px] bg-card/5 rounded-full blur-[80px] transform -translate-x-1/3 translate-y-1/3" aria-hidden="true" />
 
               <div className="relative z-10 max-w-4xl mx-auto">
-                <h2 className="text-3xl md:text-5xl font-bold mb-8 tracking-tight">Pronto para fazer seu pedido?</h2>
+                <h2 className="text-3xl md:text-5xl font-bold mb-8 tracking-tight">{t("finalTitle")}</h2>
                 <p className="text-xl text-blue-100 mb-12 leading-relaxed max-w-2xl mx-auto">
-                  Escolha seus produtos ou fale direto com a nossa equipe pelo WhatsApp.
+                  {t("finalText")}
                 </p>
                 <div className="flex justify-center">
                   <Button
@@ -495,7 +468,7 @@ export default function LojaPage() {
                   >
                     <a href={genericWhatsAppLink} target="_blank" rel="noopener noreferrer">
                       <MessageCircle className="w-6 h-6" aria-hidden="true" />
-                      Pedir pelo WhatsApp
+                      {t("orderViaWhatsApp")}
                     </a>
                   </Button>
                 </div>
@@ -511,7 +484,7 @@ export default function LojaPage() {
           <motion.div
             key="order-bar"
             role="region"
-            aria-label="Resumo do pedido"
+            aria-label={t("orderSummary")}
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 24 }}
@@ -520,7 +493,7 @@ export default function LojaPage() {
           >
             <div className="flex flex-col sm:flex-row sm:items-center gap-3 rounded-2xl bg-primary text-primary-foreground shadow-2xl shadow-slate-900/40 p-4">
               <p className="font-semibold">
-                {orderItems.length} {orderItems.length === 1 ? "item" : "itens"} no pedido
+                {t("orderCount", { count: orderItems.length })}
               </p>
               <div className="flex items-center gap-3 sm:ml-auto">
                 <Button
@@ -529,7 +502,7 @@ export default function LojaPage() {
                   onClick={clearOrder}
                   className="text-foreground-subtle hover:text-white hover:bg-card/10 rounded-xl h-11"
                 >
-                  Limpar
+                  {t("clearOrder")}
                 </Button>
                 <Button
                   asChild
@@ -541,7 +514,7 @@ export default function LojaPage() {
                     rel="noopener noreferrer"
                   >
                     <MessageCircle className="w-5 h-5" aria-hidden="true" />
-                    Enviar pedido no WhatsApp
+                    {t("sendOrder")}
                   </a>
                 </Button>
               </div>

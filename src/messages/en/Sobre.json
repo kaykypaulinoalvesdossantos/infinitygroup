@@ -1,0 +1,93 @@
+{
+  "skipToContent": "Skip to content",
+  "heroTitle": "About",
+  "heroBrand": "Infinity Groups",
+  "heroText": "We are more than a technology company. We are architects of digital solutions that turn the impossible into code, design and results.",
+  "ctaJourney": "Explore our journey",
+  "ctaExpert": "Talk to a specialist",
+  "ctaProjects": "See our projects",
+  "founderEyebrow": "The Mind Behind It",
+  "founderTitlePrefix": "Meet the",
+  "founderTitleHighlight": "Founder",
+  "founderP1Before": "Infinity Groups was founded by",
+  "founderP1After": ", a software engineering and computer science specialist focused on products, architecture and business automation.",
+  "founderP2": "From the start, the purpose has been clear: to build digital solutions that combine performance and purpose. Infinity was born to turn corporate challenges into tailor-made systems, smart integrations and proprietary products that help businesses scale with consistency.",
+  "founderP3": "Today, Kayky leads the technical and strategic direction of Infinity, ensuring code quality, architectural excellence and continuous innovation in every project.",
+  "skillArchitect": "Solutions Architect",
+  "skillStrategist": "Digital Strategist",
+  "skillInnovation": "Innovation Leader",
+  "founderAlt": "Kayky Paulino, CEO of Infinity Groups",
+  "founderRole": "CEO & Founder, Infinity Groups",
+  "journeyEyebrow": "Our Story",
+  "journeyTitle": "Our Journey",
+  "journeyText": "From an ambitious idea to a benchmark in technology. Follow our progress towards the future.",
+  "timeline": {
+    "2022": {
+      "title": "The Beginning",
+      "desc": "Infinity Groups was founded with a focus on high-performance web development and scalable architecture."
+    },
+    "2023": {
+      "title": "Technology Expansion",
+      "desc": "Artificial Intelligence and Automation joined our portfolio, multiplying the ROI of our partners."
+    },
+    "2024": {
+      "title": "New Horizons",
+      "desc": "Established as a strategic B2B partner, leading digital transformation in large corporations."
+    },
+    "2025": {
+      "title": "Proprietary Software",
+      "desc": "We began developing our own proprietary software: in-house solutions built to help businesses scale."
+    },
+    "2026": {
+      "title": "AI Innovation",
+      "desc": "Practical application of Artificial Intelligence and the launch of proprietary Infinity systems to the market."
+    }
+  },
+  "cultureEyebrow": "Our Culture",
+  "dnaTitle": "Corporate DNA",
+  "dnaSubtitle": "The source code of our organisational culture.",
+  "dna": {
+    "mission": {
+      "title": "Mission",
+      "text": "Turning complexity into clarity, delivering technology that drives human progress."
+    },
+    "vision": {
+      "title": "Vision",
+      "text": "To be the intellectual infrastructure behind the most innovative companies in the world."
+    }
+  },
+  "values": {
+    "trust": {
+      "title": "Radical Trust",
+      "desc": "Complete transparency in every line of code."
+    },
+    "innovation": {
+      "title": "Technical Innovation",
+      "desc": "Always at the cutting edge of technology."
+    },
+    "quality": {
+      "title": "Obsessive Quality",
+      "desc": "We do not settle for good enough."
+    },
+    "customer": {
+      "title": "Customer Focus",
+      "desc": "Your success is the code we compile."
+    }
+  },
+  "ctaTitle": "Ready to transform your business?",
+  "ctaText": "Join the companies shaping the future with Infinity Groups.",
+  "testimonials": {
+    "first": {
+      "quote": "Infinity delivers solutions with technical excellence and strategic vision. They are our long-term partner.",
+      "role": "CTO | TechCorp Systems"
+    },
+    "second": {
+      "quote": "The team is exceptional. Their transparency and agility are real differentiators that directly impact our results.",
+      "role": "IT Director | LogiSmart"
+    },
+    "third": {
+      "quote": "With Infinity, we modernised our entire platform and optimised operations by 40%.",
+      "role": "Digital Manager | ViewConnect"
+    }
+  }
+}

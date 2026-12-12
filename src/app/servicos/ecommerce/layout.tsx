@@ -1,10 +1,10 @@
+import { getTranslations } from "next-intl/server"
 import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = createPageMetadata(
-  "Desenvolvimento de e-commerce",
-  "Lojas virtuais rápidas, seguras e preparadas para conversão, com checkout, pagamentos, estoque, logística e analytics integrados.",
-  "/servicos/ecommerce",
-)
+export async function generateMetadata() {
+  const t = await getTranslations("ServiceMeta")
+  return createPageMetadata(t("ecommerce.title"), t("ecommerce.description"), "/servicos/ecommerce")
+}
 
 export default function EcommerceLayout({ children }: { children: React.ReactNode }) {
   return children

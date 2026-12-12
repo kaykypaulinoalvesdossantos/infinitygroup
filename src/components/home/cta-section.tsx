@@ -4,15 +4,17 @@
 import Link from "next/link"
 import Image from "next/image"
 import { motion } from "framer-motion"
+import { useTranslations } from "next-intl"
 
 export default function CTASection() {
+    const t = useTranslations("CTASection")
     return (
         <section className="w-full min-h-[550px] lg:min-h-[650px] py-16 relative overflow-hidden flex items-center">
             {/* Background Image */}
             <div className="absolute inset-0 z-0">
                 <Image
                     src="https://images.unsplash.com/photo-1548372290-8d01b6c8e78c?q=80&w=2669&auto=format&fit=crop"
-                    alt="Homem de negócios sorrindo"
+                    alt={t("imageAlt")}
                     fill
                     sizes="100vw"
                     className="object-cover object-[center_35%]"
@@ -30,13 +32,13 @@ export default function CTASection() {
                     className="max-w-3xl"
                 >
                     <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-10 uppercase tracking-tight leading-[1.1] drop-shadow-xl">
-                        CONTE COM A INFINITY{" "}
+                        {t("line1")}{" "}
                         <br className="hidden md:block" />
-                        <span className="text-[#00B8FF]">PARA POTENCIALIZAR</span>{" "}
+                        <span className="text-[#00B8FF]">{t("highlight")}</span>{" "}
                         <br className="hidden md:block" />
-                        O CRESCIMENTO{" "}
+                        {t("line3")}{" "}
                         <br className="hidden md:block" />
-                        DA SUA EMPRESA
+                        {t("line4")}
                     </h2>
 
                     <div className="flex flex-col sm:flex-row gap-6">
@@ -44,7 +46,7 @@ export default function CTASection() {
                             href="/orcamento"
                             className="inline-flex items-center justify-center px-10 py-5 bg-primary text-primary-foreground font-bold text-lg rounded-full hover:bg-primary-hover transition-all duration-300 shadow-[0_0_20px_rgba(0,184,255,0.4)] hover:shadow-[0_0_30px_rgba(0,184,255,0.6)] md:hover:-translate-y-1"
                         >
-                            LIGAMOS PARA VOCÊ
+                            {t("cta")}
                         </Link>
                     </div>
                 </motion.div>

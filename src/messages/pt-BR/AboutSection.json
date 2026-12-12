@@ -1,0 +1,18 @@
+{
+  "title": "Sobre a Infinity Groups",
+  "intro1": "A Infinity Groups é uma empresa de tecnologia especializada no desenvolvimento de soluções digitais sob medida para empresas. Atuamos com foco em <hl>qualidade</hl>, <hl>segurança</hl>, <hl>escalabilidade</hl> e <hl>resultados de negócio</hl>.",
+  "intro2": "Trabalhamos lado a lado com nossos clientes, entendendo seus desafios e entregando soluções que realmente fazem diferença.",
+  "projectsDelivered": "Projetos entregues",
+  "focusB2B": "Foco em B2B",
+  "valuesList": {
+    "mission": { "title": "Missão", "description": "Gerar valor através da tecnologia" },
+    "vision": { "title": "Visão", "description": "Ser referência em soluções digitais corporativas" },
+    "values": { "title": "Valores", "description": "Transparência, qualidade, inovação responsável" }
+  },
+  "highlights": {
+    "customProjects": { "label": "Projetos sob medida", "description": "Cada solução é única" },
+    "ongoingSupport": { "label": "Suporte contínuo", "description": "Evolução constante" },
+    "experiencedTeam": { "label": "Equipe experiente", "description": "Profissionais qualificados" },
+    "solidProcesses": { "label": "Processos sólidos", "description": "Metodologia comprovada" }
+  }
+}

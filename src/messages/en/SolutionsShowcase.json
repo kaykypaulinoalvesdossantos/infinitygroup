@@ -1,0 +1,25 @@
+{
+  "title": "Solutions That Make a Real Impact",
+  "description": "We combine deep technical expertise with a thorough understanding of business to create solutions that genuinely transform operations and deliver measurable results.",
+  "explore": "Explore",
+  "automation": {
+    "tag": "AI Automation",
+    "title": "Intelligent Processes",
+    "description": "Automate repetitive tasks and cut operating costs with AI agents and smart workflows.",
+    "features": ["Cost Reduction", "Zero Manual Errors", "Full Integration", "Fast ROI"]
+  },
+  "software": {
+    "tag": "Software & Web",
+    "badge": "Most Requested",
+    "title": "High-Performance Websites and Software",
+    "description": "The complete solution for companies that need proprietary technology, robust corporate websites and systems that scale.",
+    "features": ["Corporate Websites", "SaaS Systems", "Scalable Architecture", "Premium Design"],
+    "cta": "Request a Quote"
+  },
+  "mobile": {
+    "tag": "Mobile Apps",
+    "title": "Mobile Applications",
+    "description": "Put your business in the pocket of every client with native, responsive, high-performance apps.",
+    "features": ["iOS and Android", "Fluid UX/UI", "Notifications", "Offline-first"]
+  }
+}

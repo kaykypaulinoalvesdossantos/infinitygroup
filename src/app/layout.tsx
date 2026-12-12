@@ -3,6 +3,8 @@ import type { Metadata, Viewport } from "next"
 import { Inter } from "next/font/google"
 import "./globals.css"
 import { ConditionalLayout } from "@/components/conditional-layout"
+import { NextIntlClientProvider } from "next-intl"
+import { getLocale, getMessages, getTranslations } from "next-intl/server"
 
 const inter = Inter({
   subsets: ["latin"],
@@ -11,59 +13,58 @@ const inter = Inter({
   weight: ["400", "500", "600", "700"],
 })
 
-export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://infinitygroup.tech"),
-  title: {
-    default: "Infinity Groups | Software, Sites e Automação",
-    template: "%s | Infinity Groups",
-  },
-  description:
-    "Desenvolvimento de software, sites, aplicativos, e-commerce e automações sob medida para empresas que querem crescer com segurança e performance.",
-  keywords: [
-    "desenvolvimento de software",
-    "criação de sites",
-    "aplicativos mobile",
-    "automação empresarial",
-    "e-commerce",
-    "empresa de tecnologia São Paulo",
-  ],
-  authors: [{ name: "Infinity Groups" }],
-  creator: "Infinity Groups",
-  publisher: "Infinity Groups",
-  category: "technology",
-  alternates: { canonical: "/" },
-  openGraph: {
-    type: "website",
-    locale: "pt_BR",
-    url: "/",
-    siteName: "Infinity Groups",
-    title: "Infinity Groups | Software, Sites e Automação",
-    description: "Tecnologia sob medida para transformar operações, acelerar vendas e escalar empresas.",
-    images: [{
-      url: "/images/logo-Infinity/logo-optimized-next.webp",
-      width: 640,
-      height: 393,
-      alt: "Infinity Groups",
-    }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Infinity Groups | Software, Sites e Automação",
-    description: "Tecnologia sob medida para transformar operações, acelerar vendas e escalar empresas.",
-    images: ["/images/logo-Infinity/logo-optimized-next.webp"],
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("Metadata")
+  const siteTitle = t("title")
+  const siteDescription = t("description")
+  const ogDescription = t("ogDescription")
+
+  return {
+    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://infinitygroup.tech"),
+    title: {
+      default: siteTitle,
+      template: "%s | Infinity Groups",
+    },
+    description: siteDescription,
+    keywords: t.raw("keywords") as string[],
+    authors: [{ name: "Infinity Groups" }],
+    creator: "Infinity Groups",
+    publisher: "Infinity Groups",
+    category: "technology",
+    alternates: { canonical: "/" },
+    openGraph: {
+      type: "website",
+      locale: t("ogLocale"),
+      url: "/",
+      siteName: "Infinity Groups",
+      title: siteTitle,
+      description: ogDescription,
+      images: [{
+        url: "/images/logo-Infinity/logo-optimized-next.webp",
+        width: 640,
+        height: 393,
+        alt: "Infinity Groups",
+      }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: siteTitle,
+      description: ogDescription,
+      images: ["/images/logo-Infinity/logo-optimized-next.webp"],
+    },
+    robots: {
       index: true,
       follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
     },
-  },
-  icons: { icon: "/favicon.ico" },
+    icons: { icon: "/favicon.ico" },
+  }
 }
 
 export const viewport: Viewport = {
@@ -73,11 +74,13 @@ export const viewport: Viewport = {
   themeColor: "#FFFFFF",
 }
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode
 }>) {
+  const locale = await getLocale()
+  const messages = await getMessages()
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://infinitygroup.tech"
   const organizationSchema = {
     "@context": "https://schema.org",
@@ -102,13 +105,15 @@ export default function RootLayout({
   }
 
   return (
-    <html lang="pt-BR" suppressHydrationWarning>
+    <html lang={locale} suppressHydrationWarning>
       <body className={`${inter.variable} font-sans`} suppressHydrationWarning>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
-        <ConditionalLayout>{children}</ConditionalLayout>
+        <NextIntlClientProvider locale={locale} messages={messages}>
+          <ConditionalLayout>{children}</ConditionalLayout>
+        </NextIntlClientProvider>
       </body>
     </html>
   )

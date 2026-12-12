@@ -1,0 +1,27 @@
+{
+  "title": "O que fazemos",
+  "subtitle": "Soluções tecnológicas desenhadas para resolver desafios reais de negócio",
+  "learnMore": "Saiba mais",
+  "services": {
+    "software": {
+      "title": "Desenvolvimento de Software",
+      "description": "Sistemas personalizados, plataformas corporativas e ERPs sob medida para seu negócio."
+    },
+    "web": {
+      "title": "Aplicações Web & Mobile",
+      "description": "Desenvolvimento de aplicações modernas, seguras e performáticas para web e dispositivos móveis."
+    },
+    "automation": {
+      "title": "Automação de Processos",
+      "description": "Automatização de fluxos internos e integrações para reduzir custos operacionais."
+    },
+    "ecommerce": {
+      "title": "E-commerce e Plataformas",
+      "description": "Plataformas digitais focadas em conversão, estabilidade e crescimento escalável."
+    },
+    "consulting": {
+      "title": "Consultoria em Tecnologia",
+      "description": "Apoio na definição de arquitetura, stack tecnológico e estratégia de transformação digital."
+    }
+  }
+}

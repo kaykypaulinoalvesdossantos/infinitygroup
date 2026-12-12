@@ -1,0 +1,39 @@
+{
+  "heroImageAlt": "Technology and digital transformation",
+  "heroTitle": "Exclusive <brand>Infinity</brand> Products",
+  "heroLead": "Proprietary solutions built by Infinity Groups to power businesses that demand high performance, intelligent automation and exponential growth.",
+  "heroLeadDetail": "Every product is built with cutting-edge technology, full integration and a focus on real results.",
+  "explore": "Explore Products",
+  "talkToSpecialist": "Talk to a Specialist",
+  "goToContent": "Go to content",
+  "ecosystemTitle": "Explore the Infinity Ecosystem",
+  "ecosystemSubtitle": "The definitive solution to scale your operation.",
+  "featured": "Featured",
+  "logoAlt": "Infinity CRM logo",
+  "products": {
+    "infinity-crm": {
+      "description": "Complete management for telecom operators and sales teams. Automate sales, relationship and support processes with intelligent dashboards and real-time reports.",
+      "highlights": ["Funnel Automation", "Omnichannel Integration", "Recommendation AI"],
+      "primaryCta": "View Details",
+      "secondaryCta": "Try the Demo"
+    }
+  },
+  "newBadge": "New",
+  "nfcTitle": "Beyond software, we also make NFC products",
+  "nfcText": "Customised business cards, plaques and NFC promotional items for your brand. Order directly via WhatsApp.",
+  "nfcCta": "Visit the NFC Shop",
+  "whyEyebrow": "What sets us apart",
+  "whyTitle": "Infinity technology, proven results.",
+  "whyLead": "Solutions 100% developed in Brazil, with specialised support and scalable architecture. We turn corporate challenges into growth opportunities through digital innovation.",
+  "whyList": [
+    "Cloud native and enterprise-grade security",
+    "Technical consultancy and ongoing support",
+    "Full integration across Infinity ecosystem products"
+  ],
+  "supportImageAlt": "Infinity team",
+  "supportTitle": "Specialised Support",
+  "supportText": "A Brazilian team focused on your success",
+  "ctaTitle": "Want to bring the power of the Infinity ecosystem to your business?",
+  "ctaText": "Talk to a specialist and find out which exclusive Infinity solution best suits your business.",
+  "ctaButton": "Talk to a Specialist"
+}

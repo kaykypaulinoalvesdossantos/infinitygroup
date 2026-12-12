@@ -1,0 +1,69 @@
+{
+  "heroTitle": "Apps nativas de",
+  "heroHighlight": "Alto rendimiento",
+  "heroDescription": "Transformamos ideas complejas en experiencias móviles fluidas e intuitivas. Aplicaciones que enganchan, convierten y funcionan sin contratiempos.",
+  "startProject": "Iniciar proyecto",
+  "seeTech": "Ver tecnologías",
+  "processImageAlt": "Desarrollo de aplicaciones",
+  "benefitsBadge": "Ventajas",
+  "benefitsTitle": "¿Por qué invertir en una ",
+  "benefitsHighlight": "app móvil?",
+  "benefitsDescription": "Esté en el bolsillo de su cliente las 24 horas del día. Las apps nativas ofrecen funciones que ningún sitio web logra.",
+  "benefits": {
+    "nativePerformance": {
+      "title": "Rendimiento nativo",
+      "desc": "Acceso directo al hardware del dispositivo para máxima velocidad y fluidez."
+    },
+    "offline": {
+      "title": "Modo sin conexión",
+      "desc": "Funciones esenciales incluso sin conexión a internet."
+    },
+    "security": {
+      "title": "Seguridad avanzada",
+      "desc": "Integración con FaceID, TouchID y almacenamiento cifrado."
+    },
+    "engagement": {
+      "title": "Compromiso real",
+      "desc": "Notificaciones push con tasas de apertura cinco veces mayores que el correo electrónico."
+    },
+    "uxui": {
+      "title": "UX/UI premium",
+      "desc": "Interfaces que siguen las guías de diseño de Apple y Google."
+    },
+    "scalability": {
+      "title": "Escalabilidad",
+      "desc": "Arquitectura modular lista para miles de usuarios."
+    }
+  },
+  "processBadge": "Metodología",
+  "processTitle": "Del concepto a la ",
+  "processDescription": "Nuestro proceso de desarrollo ágil garantiza entregas rápidas y una calidad de código impecable.",
+  "steps": {
+    "discovery": {
+      "title": "Descubrimiento y prototipado",
+      "text": "Definición del alcance y wireframes de alta fidelidad."
+    },
+    "development": {
+      "title": "Desarrollo ágil",
+      "text": "Entregas quincenales para seguir la evolución."
+    },
+    "quality": {
+      "title": "Garantía de calidad",
+      "text": "Pruebas automatizadas en decenas de dispositivos."
+    },
+    "launch": {
+      "title": "Lanzamiento y crecimiento",
+      "text": "Publicación en las tiendas de aplicaciones y monitoreo de métricas."
+    }
+  },
+  "mobileDevTitle": "Desarrollo móvil",
+  "biometricsTitle": "Biometría",
+  "techBadge": "Tecnologías",
+  "techTitle": "Stack ",
+  "techHighlight": "tecnológico",
+  "techDescription": "Utilizamos las herramientas más modernas para lograr un rendimiento nativo y un desarrollo ágil.",
+  "ctaTitle": "¿Tiene una idea para una ",
+  "ctaHighlight": "app?",
+  "ctaDescription": "El mercado móvil crece cada día. No lo deje para después. Hagamos realidad su proyecto.",
+  "talkExpert": "Hablar con un especialista"
+}

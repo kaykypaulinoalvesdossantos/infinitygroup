@@ -1,0 +1,21 @@
+{
+  "slides": {
+    "1": {
+      "title": "Intelligent Digital Transformation",
+      "description": "We take your business to the next level with scalable software architecture, artificial intelligence and premium design.",
+      "cta": "Start your transformation"
+    },
+    "2": {
+      "title": "High-Performance Enterprise Solutions",
+      "description": "Robust development for large-scale operations. Security, performance and reliability for your core business.",
+      "cta": "Explore our solutions"
+    },
+    "3": {
+      "title": "Automation That Delivers Results",
+      "description": "Cut operating costs and eliminate inefficiencies with our advanced process automation solutions.",
+      "cta": "See our success stories"
+    }
+  },
+  "goToSlide": "Go to slide {number}",
+  "scrollDown": "Scroll down"
+}

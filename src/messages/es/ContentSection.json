@@ -1,0 +1,24 @@
+{
+  "eyebrow": "Conocimiento",
+  "title": "Contenidos que ayudan a su empresa a evolucionar",
+  "subtitle": "Insights, tendencias y tecnología aplicada al negocio",
+  "articles": {
+    "insights": {
+      "category": "Insights",
+      "title": "Cómo elegir el stack adecuado para su proyecto",
+      "description": "Decisiones técnicas que impactan el éxito de su producto digital."
+    },
+    "security": {
+      "category": "Seguridad",
+      "title": "Seguridad en aplicaciones corporativas",
+      "description": "Prácticas esenciales para proteger los datos críticos del negocio."
+    },
+    "scalability": {
+      "category": "Escalabilidad",
+      "title": "Escalabilidad: cuándo y cómo invertir",
+      "description": "Prepare su infraestructura para un crecimiento sostenible."
+    }
+  },
+  "readArticle": "Leer artículo",
+  "footerNote": "Más que una software house. Somos una referencia en soluciones digitales."
+}

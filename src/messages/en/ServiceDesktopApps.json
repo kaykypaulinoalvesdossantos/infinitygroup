@@ -1,0 +1,73 @@
+{
+  "heroTitle": "Desktop Software for",
+  "heroHighlight": "High Performance",
+  "heroDescription": "We build robust solutions that run offline, integrate deeply with hardware and process massive volumes of data efficiently.",
+  "requestQuote": "Request a Quote",
+  "seeTech": "View Technologies",
+  "benefitsBadge": "Advantages",
+  "benefitsTitle": "Why Invest in ",
+  "benefitsHighlight": "Desktop?",
+  "benefitsDescription": "For mission-critical operations that demand raw performance, local security and complete stability.",
+  "benefits": {
+    "rawPerformance": {
+      "title": "Raw Performance",
+      "desc": "Direct access to the CPU and GPU for heavy processing with no network latency."
+    },
+    "security": {
+      "title": "Maximum Security",
+      "desc": "Data stored locally or on a closed network, away from web vulnerabilities."
+    },
+    "offline": {
+      "title": "True Offline Mode",
+      "desc": "Full functionality even without an internet connection."
+    },
+    "productivity": {
+      "title": "Productivity",
+      "desc": "Interfaces optimised for complex workflows and heavy daily use."
+    },
+    "integration": {
+      "title": "Deep Integration",
+      "desc": "Direct communication with printers, scanners and other hardware."
+    },
+    "stability": {
+      "title": "Stability",
+      "desc": "Stable software that does not break when browsers are updated."
+    }
+  },
+  "processImageAlt": "Desktop development",
+  "imageTitle": "Software Engineering",
+  "dbTitle": "Databases",
+  "dbDesc": "Architecture built for high availability.",
+  "infraTitle": "Infrastructure",
+  "infraDesc": "Automated deployment and maintenance.",
+  "processBadge": "Methodology",
+  "processTitle": "Full ",
+  "processHighlight": "Lifecycle",
+  "processDescription": "From requirements gathering to post-launch support, we make sure your software grows alongside your business.",
+  "steps": {
+    "requirements": {
+      "title": "Requirements Analysis",
+      "text": "Detailed mapping of workflows and business rules."
+    },
+    "architecture": {
+      "title": "Architecture & Prototyping",
+      "text": "Definition of the technology stack and interface design."
+    },
+    "development": {
+      "title": "Agile Development",
+      "text": "Feature-focused sprints with frequent releases."
+    },
+    "qa": {
+      "title": "QA & Deployment",
+      "text": "Automated testing and assisted installation."
+    }
+  },
+  "techTitle": "Powerful ",
+  "techHighlight": "Tech Stack",
+  "techBadge": "Technologies",
+  "techDescription": "We use the most stable languages and frameworks on the market to ensure longevity and performance.",
+  "ctaTitle": "Ready to Elevate Your ",
+  "ctaHighlight": "Operation?",
+  "ctaDescription": "Let us build the software that will become the heart of your company. Performance, security and complete control.",
+  "talkExpert": "Talk to a Specialist"
+}

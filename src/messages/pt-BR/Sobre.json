@@ -1,0 +1,93 @@
+{
+  "skipToContent": "Ir para o conteúdo",
+  "heroTitle": "Sobre a",
+  "heroBrand": "Infinity Groups",
+  "heroText": "Não somos apenas uma empresa de tecnologia. Somos arquitetos de soluções digitais que transformam o impossível em código, design e resultado.",
+  "ctaJourney": "Conheça nossa Jornada",
+  "ctaExpert": "Falar com um Especialista",
+  "ctaProjects": "Ver Nossos Projetos",
+  "founderEyebrow": "A Mente Por Trás",
+  "founderTitlePrefix": "Conheça o",
+  "founderTitleHighlight": "Idealizador",
+  "founderP1Before": "A Infinity Groups foi fundada por",
+  "founderP1After": ", especialista em Engenharia de Software e Ciência da Computação, com atuação focada em produtos, arquitetura e automação empresarial.",
+  "founderP2": "Desde o início, o propósito foi claro: desenvolver soluções digitais que unem performance e propósito. A Infinity nasceu para transformar desafios corporativos em sistemas sob medida, integrações inteligentes e produtos proprietários que escalam negócios com consistência.",
+  "founderP3": "Atualmente, Kayky conduz a liderança técnica e estratégica da Infinity, assegurando qualidade de código, excelência em arquitetura e inovação contínua em cada projeto.",
+  "skillArchitect": "Arquiteto de Soluções",
+  "skillStrategist": "Estrategista Digital",
+  "skillInnovation": "Líder de Inovação",
+  "founderAlt": "Kayky Paulino - CEO Infinity Groups",
+  "founderRole": "CEO & Fundador Infinity Groups",
+  "journeyEyebrow": "Nossa Trajetória",
+  "journeyTitle": "Nossa Jornada",
+  "journeyText": "De uma ideia ambiciosa a uma referência em tecnologia. Acompanhe nossa evolução rumo ao futuro.",
+  "timeline": {
+    "2022": {
+      "title": "O Início",
+      "desc": "Fundação da Infinity Groups com foco em desenvolvimento web de alta performance e arquitetura escalável."
+    },
+    "2023": {
+      "title": "Expansão Tecnológica",
+      "desc": "Integração de Inteligência Artificial e Automação no portfólio, multiplicando o ROI de nossos parceiros."
+    },
+    "2024": {
+      "title": "Novos Horizontes",
+      "desc": "Consolidação como parceiro estratégico B2B, liderando transformações digitais em grandes corporações."
+    },
+    "2025": {
+      "title": "Softwares Exclusivos",
+      "desc": "Início do desenvolvimento de softwares proprietários da Infinity Groups. Soluções criadas internamente para escalar negócios."
+    },
+    "2026": {
+      "title": "Inovações com IA",
+      "desc": "Aplicação prática de Inteligência Artificial e lançamento de sistemas proprietários Infinity para o mercado."
+    }
+  },
+  "cultureEyebrow": "Nossa Cultura",
+  "dnaTitle": "Corporate DNA",
+  "dnaSubtitle": "Os códigos-fonte da nossa cultura organizacional.",
+  "dna": {
+    "mission": {
+      "title": "Missão",
+      "text": "Transformar complexidade em clareza, entregando tecnologia que impulsiona o progresso humano."
+    },
+    "vision": {
+      "title": "Visão",
+      "text": "Ser a infraestrutura intelectual por trás das empresas mais inovadoras do mundo."
+    }
+  },
+  "values": {
+    "trust": {
+      "title": "Confiança Radical",
+      "desc": "Transparência total em cada linha."
+    },
+    "innovation": {
+      "title": "Inovação Técnica",
+      "desc": "Sempre na borda da tecnologia."
+    },
+    "quality": {
+      "title": "Qualidade Obsessiva",
+      "desc": "Não aceitamos 'mais ou menos'."
+    },
+    "customer": {
+      "title": "Foco no Cliente",
+      "desc": "Seu sucesso é nosso compilador."
+    }
+  },
+  "ctaTitle": "Pronto para transformar sua empresa?",
+  "ctaText": "Junte-se às empresas que estão definindo o futuro com a Infinity Groups.",
+  "testimonials": {
+    "first": {
+      "quote": "A Infinity entrega soluções com excelência técnica e visão estratégica. É nossa parceira de longo prazo.",
+      "role": "CTO | TechCorp Systems"
+    },
+    "second": {
+      "quote": "A equipe é excepcional. A transparência e agilidade são diferenciais que impactam diretamente nossos resultados.",
+      "role": "Diretora de TI | LogiSmart"
+    },
+    "third": {
+      "quote": "Com a Infinity modernizamos toda nossa plataforma e otimizamos a operação em 40%.",
+      "role": "Gerente Digital | ViewConnect"
+    }
+  }
+}

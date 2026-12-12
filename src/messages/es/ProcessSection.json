@@ -1,0 +1,13 @@
+{
+  "title": "Metodología consolidada",
+  "description": "Procesos estructurados que garantizan previsibilidad, calidad y transparencia en cada etapa",
+  "steps": [
+    { "number": "01", "title": "Discovery e inmersión", "description": "Comprensión profunda de su negocio, sus procesos actuales y sus objetivos estratégicos." },
+    { "number": "02", "title": "Estrategia y arquitectura", "description": "Definición del stack tecnológico, la arquitectura y una hoja de ruta detallada de implementación." },
+    { "number": "03", "title": "Desarrollo ágil", "description": "Construcción iterativa con entregas incrementales y validaciones constantes." },
+    { "number": "04", "title": "Calidad y pruebas", "description": "Pruebas automatizadas, revisiones de código y validación continua de seguridad." },
+    { "number": "05", "title": "Implementación segura", "description": "Despliegue controlado con monitoreo en tiempo real y garantía de estabilidad." },
+    { "number": "06", "title": "Evolución continua", "description": "Soporte dedicado, optimizaciones e implementación de nuevas funcionalidades." }
+  ],
+  "liveTracking": "Seguimiento en tiempo real con paneles dedicados"
+}

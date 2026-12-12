@@ -3,6 +3,7 @@
 import type React from "react"
 import { useState, useEffect, useRef } from "react"
 import { motion } from "framer-motion"
+import { useTranslations } from "next-intl"
 import emailjs from '@emailjs/browser'
 import {
   CheckCircle2,
@@ -56,6 +57,7 @@ const EMPTY_FORM = {
 type FormErrors = { projectType?: string; phone?: string }
 
 export default function OrcamentoPage() {
+  const t = useTranslations("Orcamento")
   const [formState, setFormState] = useState<"idle" | "submitting" | "success" | "error">("idle")
   const [formData, setFormData] = useState(EMPTY_FORM)
   const [errors, setErrors] = useState<FormErrors>({})
@@ -100,9 +102,9 @@ export default function OrcamentoPage() {
       }
 
       const nextErrors: FormErrors = {}
-      if (!formData.projectType) nextErrors.projectType = "Selecione o tipo de projeto."
+      if (!formData.projectType) nextErrors.projectType = t("errors.projectType")
       if (!PHONE_PATTERN.test(formData.phone)) {
-        nextErrors.phone = "Informe um telefone válido com DDD, ex.: (11) 99999-9999."
+        nextErrors.phone = t("errors.phone")
       }
       setErrors(nextErrors)
       if (nextErrors.projectType || nextErrors.phone) return
@@ -160,14 +162,13 @@ ${formData.description}
             animate={{ opacity: 1, y: 0 }}
             className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-info border border-info-border text-info-foreground font-bold text-xs uppercase tracking-wider mb-6"
           >
-            <Zap size={14} fill="currentColor" /> Vamos trabalhar juntos
+            <Zap size={14} fill="currentColor" /> {t("badge")}
           </motion.div>
           <h1 className="text-4xl lg:text-6xl font-extrabold text-foreground mb-6 tracking-tight">
-            Solicite um <span className="text-primary">Orçamento</span>
+            {t("title")} <span className="text-primary">{t("titleHighlight")}</span>
           </h1>
           <p className="text-xl text-muted-foreground max-w-2xl leading-relaxed">
-            Preencha o formulário abaixo para receber uma consultoria técnica inicial e uma proposta personalizada para o seu negócio.
-          </p>
+            {t("intro")}</p>
         </div>
 
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 max-w-7xl mx-auto">
@@ -182,14 +183,14 @@ ${formData.description}
             {/* Contact Info Card */}
             <div className="bg-card rounded-3xl p-8 shadow-sm border border-border">
               <h3 className="font-bold text-xl text-foreground mb-8 flex items-center gap-2">
-                Fale com a gente
+                {t("contactTitle")}
               </h3>
 
               <div className="space-y-6">
-                <ContactItem icon={<Phone className="w-5 h-5" />} title="Telefone" value="(11) 94533-2464" href="tel:+5511945332464" />
-                <ContactItem icon={<MessageSquare className="w-5 h-5" />} title="WhatsApp" value="(11) 94533-2464" action label="Iniciar conversa" link="https://wa.me/5511945332464" />
-                <ContactItem icon={<Mail className="w-5 h-5" />} title="E-mail" value="contato@infinitygroup.tech" href="mailto:contato@infinitygroup.tech" />
-                <ContactItem icon={<MapPin className="w-5 h-5" />} title="Localização" value="São Paulo, SP - Brasil" />
+                <ContactItem icon={<Phone className="w-5 h-5" />} title={t("phone")} value="(11) 94533-2464" href="tel:+5511945332464" />
+                <ContactItem icon={<MessageSquare className="w-5 h-5" />} title="WhatsApp" value="(11) 94533-2464" action label={t("startChat")} link="https://wa.me/5511945332464" />
+                <ContactItem icon={<Mail className="w-5 h-5" />} title={t("email")} value="contato@infinitygroup.tech" href="mailto:contato@infinitygroup.tech" />
+                <ContactItem icon={<MapPin className="w-5 h-5" />} title={t("location")} value={t("locationValue")} />
               </div>
 
               <div className="mt-8 pt-8 border-t border-border">
@@ -206,19 +207,19 @@ ${formData.description}
               <div className="absolute top-0 right-0 p-12 bg-card/10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
 
               <ShieldCheck className="w-12 h-12 mb-6 text-primary-foreground/90" />
-              <h3 className="font-bold text-xl mb-4">Garantia Infinity</h3>
+              <h3 className="font-bold text-xl mb-4">{t("guaranteeTitle")}</h3>
               <ul className="space-y-4 text-primary-foreground/90">
                 <li className="flex items-start gap-3 text-sm">
                   <CheckCircle2 className="w-5 h-5 shrink-0 text-primary-foreground" />
-                  <span>Retorno em até 24h úteis</span>
+                  <span>{t("guarantee1")}</span>
                 </li>
                 <li className="flex items-start gap-3 text-sm">
                   <CheckCircle2 className="w-5 h-5 shrink-0 text-primary-foreground" />
-                  <span>NDA e Sigilo Absoluto</span>
+                  <span>{t("guarantee2")}</span>
                 </li>
                 <li className="flex items-start gap-3 text-sm">
                   <CheckCircle2 className="w-5 h-5 shrink-0 text-primary-foreground" />
-                  <span>Especialistas Sênior</span>
+                  <span>{t("guarantee3")}</span>
                 </li>
               </ul>
             </div>
@@ -258,21 +259,21 @@ ${formData.description}
                     <div className="space-y-6">
                       <div className="flex items-center gap-4 mb-2">
                         <div className="w-8 h-8 rounded-full bg-info text-info-foreground flex items-center justify-center font-bold text-sm">1</div>
-                        <h2 className="text-xl font-bold text-foreground">Seus Dados</h2>
+                        <h2 className="text-xl font-bold text-foreground">{t("personalData")}</h2>
                       </div>
 
                       <div className="grid md:grid-cols-2 gap-6 pl-0 md:pl-12">
                         <div className="space-y-2 group">
-                          <Label htmlFor="name" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">Nome Completo</Label>
+                          <Label htmlFor="name" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">{t("fullName")}</Label>
                           <Input
                             id="name"
-                            name="name" autoComplete="name" required placeholder="Digite seu nome"
+                            name="name" autoComplete="name" required placeholder={t("fullNamePlaceholder")}
                             value={formData.name} onChange={handleInputChange} disabled={formState === "submitting"}
                             className="bg-card border border-input text-foreground focus:border-primary focus:ring-1 focus:ring-ring/20 rounded-xl h-14 text-base transition-all shadow-sm"
                           />
                         </div>
                         <div className="space-y-2 group">
-                          <Label htmlFor="email" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">E-mail Corporativo</Label>
+                          <Label htmlFor="email" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">{t("corporateEmail")}</Label>
                           <Input
                             id="email"
                             name="email" type="email" autoComplete="email" required placeholder="nome@empresa.com"
@@ -281,7 +282,7 @@ ${formData.description}
                           />
                         </div>
                         <div className="space-y-2 group">
-                          <Label htmlFor="phone" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">WhatsApp / Telefone</Label>
+                          <Label htmlFor="phone" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">{t("phoneLabel")}</Label>
                           <Input
                             id="phone"
                             name="phone" type="tel" inputMode="tel" autoComplete="tel" maxLength={15} required placeholder="(11) 99999-9999"
@@ -295,7 +296,7 @@ ${formData.description}
                           )}
                         </div>
                         <div className="space-y-2 group">
-                          <Label htmlFor="project-type" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">Tipo de Projeto</Label>
+                          <Label htmlFor="project-type" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">{t("projectType")}</Label>
                           <Select value={formData.projectType} onValueChange={handleSelectChange} disabled={formState === "submitting"}>
                             <SelectTrigger
                               id="project-type"
@@ -303,14 +304,14 @@ ${formData.description}
                               aria-describedby={errors.projectType ? "project-type-error" : undefined}
                               className="bg-card border border-input text-foreground focus:border-primary focus:ring-1 focus:ring-ring/20 rounded-xl h-14 text-base shadow-sm"
                             >
-                              <SelectValue placeholder="Selecione..." />
+                              <SelectValue placeholder={t("selectPlaceholder")} />
                             </SelectTrigger>
                             <SelectContent>
-                              <SelectItem value="website">Website / Landing Page</SelectItem>
-                              <SelectItem value="ecommerce">E-commerce</SelectItem>
-                              <SelectItem value="mobile-app">Aplicativo Mobile</SelectItem>
-                              <SelectItem value="system">Sistema Web / Dashboard</SelectItem>
-                              <SelectItem value="automation">Automação / IA</SelectItem>
+                              <SelectItem value="website">{t("projectTypes.website")}</SelectItem>
+                              <SelectItem value="ecommerce">{t("projectTypes.ecommerce")}</SelectItem>
+                              <SelectItem value="mobile-app">{t("projectTypes.mobile-app")}</SelectItem>
+                              <SelectItem value="system">{t("projectTypes.system")}</SelectItem>
+                              <SelectItem value="automation">{t("projectTypes.automation")}</SelectItem>
                             </SelectContent>
                           </Select>
                           {errors.projectType && (
@@ -326,30 +327,30 @@ ${formData.description}
                     <div className="space-y-8">
                       <div className="flex items-center gap-4 mb-2">
                         <div className="w-8 h-8 rounded-full bg-info text-info-foreground flex items-center justify-center font-bold text-sm">2</div>
-                        <h2 className="text-xl font-bold text-foreground">Sobre o Projeto</h2>
+                        <h2 className="text-xl font-bold text-foreground">{t("aboutProject")}</h2>
                       </div>
 
                       <div className="pl-0 md:pl-12 space-y-8">
                         {/* Budget Cards */}
                         <div className="space-y-3">
-                          <Label id="budget-label" className="text-xs font-bold text-muted-foreground uppercase tracking-wider">Estimativa de Investimento</Label>
+                          <Label id="budget-label" className="text-xs font-bold text-muted-foreground uppercase tracking-wider">{t("investment")}</Label>
                           <RadioGroup aria-labelledby="budget-label" value={formData.budget} onValueChange={handleRadioChange} className="grid grid-cols-1 md:grid-cols-3 gap-4">
                             <BudgetCard
                               id="budget-low" value="low"
-                              label="Até R$ 5k"
-                              desc="Projetos Iniciais"
+                              label={t("budgets.low.label")}
+                              desc={t("budgets.low.desc")}
                               current={formData.budget}
                             />
                             <BudgetCard
                               id="budget-medium" value="medium"
-                              label="R$ 5k - R$ 15k"
-                              desc="Projetos Robustos"
+                              label={t("budgets.medium.label")}
+                              desc={t("budgets.medium.desc")}
                               current={formData.budget}
                             />
                             <BudgetCard
                               id="budget-high" value="high"
-                              label="Acima de R$ 15k"
-                              desc="Grandes Escalas"
+                              label={t("budgets.high.label")}
+                              desc={t("budgets.high.desc")}
                               current={formData.budget}
                             />
                           </RadioGroup>
@@ -357,10 +358,10 @@ ${formData.description}
 
                         {/* Description */}
                         <div className="space-y-2 group">
-                          <Label htmlFor="description" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">Descrição do Desafio</Label>
+                          <Label htmlFor="description" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">{t("challengeDescription")}</Label>
                           <Textarea
                             id="description"
-                            name="description" required placeholder="Descreva os objetivos principais, funcionalidades desejadas e referências..."
+                            name="description" required placeholder={t("descriptionPlaceholder")}
                             value={formData.description} onChange={handleInputChange} disabled={formState === "submitting"} rows={6}
                             className="bg-muted border-0 border-b-2 border-input focus:border-primary focus:bg-info/30 focus:ring-0 rounded-t-lg rounded-b-none min-h-[150px] text-base resize-none transition-all"
                           />
@@ -378,16 +379,16 @@ ${formData.description}
                         {formState === "submitting" ? (
                           <span className="flex items-center gap-2">
                             <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                            Enviando solicitação...
+                            {t("sending")}
                           </span>
                         ) : (
                           <span className="flex items-center gap-2">
-                            Solicitar Proposta Gratuita <ArrowRight className="w-5 h-5" />
+                            {t("submit")} <ArrowRight className="w-5 h-5" />
                           </span>
                         )}
                       </Button>
                       <p className="text-center text-xs text-foreground-subtle mt-4">
-                        Seus dados estão protegidos. Não enviamos spam.
+                        {t("privacy")}
                       </p>
                     </div>
 
@@ -452,12 +453,13 @@ function ContactItem({ icon, title, value, href, action, label, link }: { icon: 
 }
 
 function SocialBtn({ icon, label, href }: { icon: any, label: string, href: string }) {
+  const t = useTranslations("Orcamento")
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`Infinity Groups no ${label}`}
+      aria-label={t("socialAria", { network: label })}
       className="w-12 h-12 rounded-full bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:scale-110 hover:shadow-lg transition-all duration-300"
     >
       {icon}
@@ -488,34 +490,34 @@ function BudgetCard({ id, value, label, desc, current }: { id: string, value: st
 }
 
 function SuccessState({ onReset }: { onReset: () => void }) {
+  const t = useTranslations("Orcamento")
   return (
     <motion.div role="status" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} className="text-center py-12">
       <div className="mx-auto w-24 h-24 bg-green-50 rounded-full flex items-center justify-center mb-6 text-green-500 shadow-sm">
         <CheckCircle2 size={48} />
       </div>
-      <h2 className="text-3xl font-bold text-foreground mb-4">Solicitação Recebida!</h2>
+      <h2 className="text-3xl font-bold text-foreground mb-4">{t("successTitle")}</h2>
       <p className="text-muted-foreground mb-8 max-w-md mx-auto text-lg">
-        Obrigado pelo interesse. Nossa equipe técnica já foi notificada e entrará em contato em breve.
-      </p>
+        {t("successText")}</p>
       <Button onClick={onReset} variant="outline" className="h-12 border-input hover:bg-muted hover:text-primary">
-        Enviar novo orçamento
+        {t("newQuote")}
       </Button>
     </motion.div>
   )
 }
 
 function ErrorState({ onRetry }: { onRetry: () => void }) {
+  const t = useTranslations("Orcamento")
   return (
     <motion.div role="alert" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} className="text-center py-12">
       <div className="mx-auto w-24 h-24 bg-danger rounded-full flex items-center justify-center mb-6 text-danger-foreground shadow-sm">
         <AlertCircle size={48} />
       </div>
-      <h2 className="text-3xl font-bold text-foreground mb-4">Erro no envio</h2>
+      <h2 className="text-3xl font-bold text-foreground mb-4">{t("errorTitle")}</h2>
       <p className="text-muted-foreground mb-8 max-w-md mx-auto text-lg">
-        Não foi possível enviar sua solicitação no momento. Por favor, verifique sua conexão.
-      </p>
+        {t("errorText")}</p>
       <Button onClick={onRetry} size="lg" className="bg-primary hover:bg-primary-hover">
-        Tentar Novamente
+        {t("retry")}
       </Button>
     </motion.div>
   )

@@ -1,0 +1,65 @@
+{
+  "heroTitle": "Websites That",
+  "heroHighlight": "Deliver Results",
+  "heroDescription": "We build high-performance digital platforms designed to position your brand as an authority and turn visitors into customers.",
+  "requestQuote": "Request a Quote",
+  "seeBenefits": "See Benefits",
+  "processImageAlt": "Website development process",
+  "benefitsBadge": "Our Edge",
+  "benefitsTitle": "Why Choose",
+  "benefitsHighlight": "Infinity?",
+  "benefitsDescription": "We do not just deliver code. We deliver a robust, scalable tool for sales and positioning.",
+  "benefits": {
+    "globalPresence": {
+      "title": "Global Presence",
+      "desc": "Your business reachable 24/7 on globally distributed infrastructure."
+    },
+    "seo": {
+      "title": "Built-in SEO",
+      "desc": "Structure optimised for Google from the very first line of code."
+    },
+    "mobileFirst": {
+      "title": "Mobile First",
+      "desc": "Responsive design that works flawlessly on any device."
+    },
+    "security": {
+      "title": "Maximum Security",
+      "desc": "Protection against attacks, advanced SSL and security best practice."
+    },
+    "uxui": {
+      "title": "Premium UX/UI",
+      "desc": "Intuitive interfaces designed to guide users all the way to conversion."
+    },
+    "performance": {
+      "title": "Exceptional Performance",
+      "desc": "Near-instant loading with Next.js, React and modern technologies."
+    }
+  },
+  "processBadge": "Process",
+  "processTitle": "From Concept to ",
+  "processHighlight": "Launch",
+  "processDescription": "Our process is agile and transparent. You follow every stage, and we make sure the result exceeds your expectations.",
+  "steps": {
+    "briefing": {
+      "title": "Briefing & Strategy",
+      "text": "A deep dive into your business and goals."
+    },
+    "design": {
+      "title": "UI/UX Design",
+      "text": "High-fidelity prototypes created for your approval."
+    },
+    "development": {
+      "title": "Full-Code Development",
+      "text": "Clean code built with Next.js and TypeScript."
+    },
+    "testDeploy": {
+      "title": "Testing & Deployment",
+      "text": "Rigorous testing and launch into production."
+    }
+  },
+  "performanceTitle": "High-Performance Code",
+  "ctaTitle": "Ready to ",
+  "ctaHighlight": "Evolve Digitally?",
+  "ctaDescription": "Do not let your business fall behind. Have a website that reflects the quality of your business.",
+  "startProject": "Start Your Project Now"
+}

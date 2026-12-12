@@ -1,0 +1,69 @@
+{
+  "heroTitle": "Native Apps for",
+  "heroHighlight": "High Performance",
+  "heroDescription": "We turn complex ideas into smooth, intuitive mobile experiences. Apps that engage, convert and run seamlessly.",
+  "startProject": "Start a Project",
+  "seeTech": "View Technologies",
+  "processImageAlt": "Mobile app development",
+  "benefitsBadge": "Advantages",
+  "benefitsTitle": "Why Invest in a",
+  "benefitsHighlight": "Mobile App?",
+  "benefitsDescription": "Keep your business in the pocket of every customer, 24 hours a day. Native apps offer features no website can match.",
+  "benefits": {
+    "nativePerformance": {
+      "title": "Native Performance",
+      "desc": "Direct access to device hardware for maximum speed and smoothness."
+    },
+    "offline": {
+      "title": "Offline Mode",
+      "desc": "Essential features that work even without an internet connection."
+    },
+    "security": {
+      "title": "Advanced Security",
+      "desc": "Integration with FaceID, TouchID and encrypted storage."
+    },
+    "engagement": {
+      "title": "Real Engagement",
+      "desc": "Push notifications with open rates five times higher than email."
+    },
+    "uxui": {
+      "title": "Premium UX/UI",
+      "desc": "Interfaces that follow Apple and Google design guidelines."
+    },
+    "scalability": {
+      "title": "Scalability",
+      "desc": "Modular architecture ready for thousands of users."
+    }
+  },
+  "processBadge": "Methodology",
+  "processTitle": "From Concept to ",
+  "processDescription": "Our agile development pipeline delivers fast releases and impeccable code quality.",
+  "steps": {
+    "discovery": {
+      "title": "Discovery and Prototyping",
+      "text": "Scope definition and high-fidelity wireframes."
+    },
+    "development": {
+      "title": "Agile Development",
+      "text": "Fortnightly releases so you can follow progress."
+    },
+    "quality": {
+      "title": "Quality Assurance",
+      "text": "Automated testing across dozens of devices."
+    },
+    "launch": {
+      "title": "Launch and Growth",
+      "text": "Publishing to the app stores and tracking key metrics."
+    }
+  },
+  "mobileDevTitle": "Mobile Development",
+  "biometricsTitle": "Biometrics",
+  "techBadge": "Technologies",
+  "techTitle": "Technology ",
+  "techHighlight": "Stack",
+  "techDescription": "We use the most modern tools for native performance and agile delivery.",
+  "ctaTitle": "Have an idea for an ",
+  "ctaHighlight": "App?",
+  "ctaDescription": "The mobile market grows every day, so do not leave it for later. Let us get your project off the ground.",
+  "talkExpert": "Talk to a Specialist"
+}

@@ -2,40 +2,11 @@
 
 import { motion } from "framer-motion"
 import { CheckCircle2 } from "lucide-react"
+import { useTranslations } from "next-intl"
 
 export default function ProcessSection() {
-    const steps = [
-        {
-            number: "01",
-            title: "Discovery & Imersão",
-            description: "Entendimento profundo do seu negócio, processos atuais e objetivos estratégicos."
-        },
-        {
-            number: "02",
-            title: "Estratégia & Arquitetura",
-            description: "Definição de stack tecnológico, arquitetura e roadmap detalhado de implementação."
-        },
-        {
-            number: "03",
-            title: "Desenvolvimento Ágil",
-            description: "Construção iterativa com entregas incrementais e validações constantes."
-        },
-        {
-            number: "04",
-            title: "Qualidade & Testes",
-            description: "Testes automatizados, revisões de código e validação de segurança contínua."
-        },
-        {
-            number: "05",
-            title: "Implantação Segura",
-            description: "Deploy controlado com monitoramento em tempo real e garantia de estabilidade."
-        },
-        {
-            number: "06",
-            title: "Evolução Contínua",
-            description: "Suporte dedicado, otimizações e implementação de novas funcionalidades."
-        }
-    ]
+    const t = useTranslations("ProcessSection")
+    const steps = t.raw("steps") as { number: string; title: string; description: string }[]
 
     return (
         <section className="section-premium bg-card">
@@ -50,10 +21,10 @@ export default function ProcessSection() {
                 >
                     <div className="line-premium mx-auto mb-6" />
                     <h2 className="text-h2 text-foreground mb-6">
-                        Metodologia consolidada
+                        {t("title")}
                     </h2>
                     <p className="text-body-lg text-muted-foreground">
-                        Processos estruturados que garantem previsibilidade, qualidade e transparência em cada etapa
+                        {t("description")}
                     </p>
                 </motion.div>
 
@@ -98,7 +69,7 @@ export default function ProcessSection() {
                     <div className="inline-flex max-w-full text-left items-center gap-3 px-6 py-3 rounded-2xl glass-premium">
                         <div className="dot-premium pulse-premium shrink-0" />
                         <span className="text-label text-link">
-                            Acompanhamento em tempo real com dashboards dedicados
+                            {t("liveTracking")}
                         </span>
                     </div>
                 </motion.div>

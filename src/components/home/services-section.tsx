@@ -3,39 +3,16 @@
 import Link from "next/link"
 import { Code2, Globe, Smartphone, Zap, Lightbulb, ArrowRight } from "lucide-react"
 import { motion } from "framer-motion"
+import { useTranslations } from "next-intl"
 
 export default function ServicesSection() {
+    const t = useTranslations("ServicesSection")
     const services = [
-        {
-            icon: <Code2 className="h-8 w-8" />,
-            title: "Desenvolvimento de Software",
-            description: "Sistemas personalizados, plataformas corporativas e ERPs sob medida para seu negócio.",
-            link: "/servicos/desenvolvimento-software",
-        },
-        {
-            icon: <Globe className="h-8 w-8" />,
-            title: "Aplicações Web & Mobile",
-            description: "Desenvolvimento de aplicações modernas, seguras e performáticas para web e dispositivos móveis.",
-            link: "/servicos/aplicativos-celular",
-        },
-        {
-            icon: <Zap className="h-8 w-8" />,
-            title: "Automação de Processos",
-            description: "Automatização de fluxos internos e integrações para reduzir custos operacionais.",
-            link: "/servicos/automacoes",
-        },
-        {
-            icon: <Smartphone className="h-8 w-8" />,
-            title: "E-commerce e Plataformas",
-            description: "Plataformas digitais focadas em conversão, estabilidade e crescimento escalável.",
-            link: "/servicos/ecommerce",
-        },
-        {
-            icon: <Lightbulb className="h-8 w-8" />,
-            title: "Consultoria em Tecnologia",
-            description: "Apoio na definição de arquitetura, stack tecnológico e estratégia de transformação digital.",
-            link: "/servicos/consultoria",
-        },
+        { icon: <Code2 className="h-8 w-8" />, key: "software", link: "/servicos/desenvolvimento-software" },
+        { icon: <Globe className="h-8 w-8" />, key: "web", link: "/servicos/aplicativos-celular" },
+        { icon: <Zap className="h-8 w-8" />, key: "automation", link: "/servicos/automacoes" },
+        { icon: <Smartphone className="h-8 w-8" />, key: "ecommerce", link: "/servicos/ecommerce" },
+        { icon: <Lightbulb className="h-8 w-8" />, key: "consulting", link: "/servicos/consultoria" },
     ]
 
     return (
@@ -50,10 +27,10 @@ export default function ServicesSection() {
                     className="text-center mb-16 max-w-3xl mx-auto"
                 >
                     <h2 className="text-4xl font-bold text-foreground mb-4">
-                        O que fazemos
+                        {t("title")}
                     </h2>
                     <p className="text-xl text-muted-foreground">
-                        Soluções tecnológicas desenhadas para resolver desafios reais de negócio
+                        {t("subtitle")}
                     </p>
                 </motion.div>
 
@@ -76,17 +53,17 @@ export default function ServicesSection() {
 
                                     {/* Title */}
                                     <h3 className="text-xl font-bold text-foreground mb-3 group-hover:text-link transition-colors">
-                                        {service.title}
+                                        {t(`services.${service.key}.title`)}
                                     </h3>
 
                                     {/* Description */}
                                     <p className="text-base text-muted-foreground mb-4 leading-relaxed">
-                                        {service.description}
+                                        {t(`services.${service.key}.description`)}
                                     </p>
 
                                     {/* Link */}
                                     <div className="flex items-center gap-2 text-[#1E40AF] font-medium text-sm">
-                                        Saiba mais
+                                        {t("learnMore")}
                                         <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                                     </div>
                                 </div>

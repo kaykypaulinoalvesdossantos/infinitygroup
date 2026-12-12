@@ -1,0 +1,22 @@
+{
+  "titleBefore": "Tecnología que genera",
+  "titleHighlight": "Ingresos y escala",
+  "description": "Unimos ingeniería de software de élite con estrategias de growth hacking. No solo entregamos código: entregamos resultados de negocio.",
+  "items": {
+    "centers": {
+      "title1": "Centros de",
+      "title2": "Excelencia",
+      "description": "Equipos multidisciplinarios enfocados en la organización de procesos y en una arquitectura escalable para sostener el crecimiento de su operación."
+    },
+    "performance": {
+      "title1": "Rendimiento y",
+      "title2": "Growth Hacking",
+      "description": "Estrategias basadas en datos y en ROI. Convertimos la tecnología en una palanca de ventas y de eficiencia operativa."
+    },
+    "ai": {
+      "title1": "IA nativa y",
+      "title2": "Automatización",
+      "description": "Reduzca costos y elimine ineficiencias. Nuestras soluciones nacen con inteligencia artificial para poner a su negocio a la vanguardia."
+    }
+  }
+}

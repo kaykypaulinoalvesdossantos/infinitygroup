@@ -1,0 +1,13 @@
+{
+  "title": "A Proven Methodology",
+  "description": "Structured processes that deliver predictability, quality and transparency at every stage",
+  "steps": [
+    { "number": "01", "title": "Discovery & Immersion", "description": "A deep dive into your business, current processes and strategic goals." },
+    { "number": "02", "title": "Strategy & Architecture", "description": "Defining the technology stack, architecture and a detailed implementation roadmap." },
+    { "number": "03", "title": "Agile Development", "description": "Iterative build-out with incremental deliveries and constant validation." },
+    { "number": "04", "title": "Quality & Testing", "description": "Automated testing, code reviews and continuous security validation." },
+    { "number": "05", "title": "Secure Deployment", "description": "Controlled release with real-time monitoring and guaranteed stability." },
+    { "number": "06", "title": "Continuous Evolution", "description": "Dedicated support, optimisation and delivery of new features." }
+  ],
+  "liveTracking": "Real-time tracking through dedicated dashboards"
+}

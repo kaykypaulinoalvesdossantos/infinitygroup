@@ -1,0 +1,22 @@
+{
+  "aplicativos-celular": {
+    "title": "Mobile app development",
+    "description": "iOS and Android apps with a smooth experience, scalable architecture and integration with your business systems."
+  },
+  "aplicativos-computador": {
+    "title": "Custom software development",
+    "description": "Bespoke systems and software to digitise processes, integrate data and run critical operations securely."
+  },
+  "automacoes": {
+    "title": "Business automation and artificial intelligence",
+    "description": "Automate tasks, connect systems and cut errors with integrations, RPA and artificial intelligence applied to your operation."
+  },
+  "ecommerce": {
+    "title": "E-commerce development",
+    "description": "Fast, secure online stores built to convert, with integrated checkout, payments, stock, logistics and analytics."
+  },
+  "websites": {
+    "title": "Professional website design",
+    "description": "Fast, responsive, SEO-optimised websites built to communicate value, generate leads and convert on any device."
+  }
+}

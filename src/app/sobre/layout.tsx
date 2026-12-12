@@ -1,10 +1,10 @@
+import { getTranslations } from "next-intl/server"
 import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = createPageMetadata(
-  "Sobre a Infinity Groups",
-  "Conheça a Infinity Groups, nossa forma de trabalhar e como transformamos desafios empresariais em produtos digitais seguros e escaláveis.",
-  "/sobre",
-)
+export async function generateMetadata() {
+  const t = await getTranslations("PageMeta")
+  return createPageMetadata(t("sobre.title"), t("sobre.description"), "/sobre")
+}
 
 export default function SobreLayout({ children }: { children: React.ReactNode }) {
   return children

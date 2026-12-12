@@ -1,0 +1,26 @@
+{
+  "loja": {
+    "title": "Tienda NFC",
+    "description": "Tarjetas de presentación NFC, placas NFC y regalos personalizados. Elija sus productos y haga su pedido directamente por WhatsApp."
+  },
+  "marketing": {
+    "title": "Marketing digital basado en datos",
+    "description": "Estrategia, medios, contenido y tecnología conectados para aumentar la adquisición, la conversión y la previsibilidad comercial."
+  },
+  "orcamento": {
+    "title": "Solicite un presupuesto",
+    "description": "Cuéntele su desafío a Infinity Groups y reciba una evaluación técnica inicial para su sitio web, sistema, aplicación, e-commerce o automatización."
+  },
+  "portfolio": {
+    "title": "Portafolio y casos de éxito",
+    "description": "Explore sitios web, sistemas, aplicaciones y automatizaciones desarrollados por Infinity Groups para empresas de distintos sectores."
+  },
+  "produtos": {
+    "title": "Productos digitales",
+    "description": "Conozca los productos propios de Infinity Groups para automatizar ventas, organizar operaciones y seguir resultados en tiempo real."
+  },
+  "sobre": {
+    "title": "Sobre Infinity Groups",
+    "description": "Conozca Infinity Groups, nuestra forma de trabajar y cómo transformamos desafíos empresariales en productos digitales seguros y escalables."
+  }
+}

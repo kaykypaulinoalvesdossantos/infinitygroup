@@ -1,0 +1,8 @@
+{
+  "stats": {
+    "employees": { "suffix": "mil", "description": "Colaboradores en todo el mundo" },
+    "clients": { "suffix": "mil", "description": "Clientes activos" },
+    "experience": { "suffix": "años", "description": "de experiencia" },
+    "projects": { "suffix": "+", "description": "Proyectos entregados" }
+  }
+}

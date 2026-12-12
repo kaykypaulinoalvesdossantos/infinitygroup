@@ -1,8 +1,10 @@
 "use client"
 
 import { motion } from "framer-motion"
+import { useTranslations } from "next-intl"
 
 export default function TechSection() {
+    const t = useTranslations("TechSection")
     const technologies = [
         "TypeScript",
         "Node.js",
@@ -25,10 +27,10 @@ export default function TechSection() {
                     className="text-center mb-12 max-w-3xl mx-auto"
                 >
                     <h2 className="text-4xl font-bold text-foreground mb-4">
-                        Tecnologias que dominamos
+                        {t("title")}
                     </h2>
                     <p className="text-xl text-muted-foreground">
-                        Utilizamos as melhores ferramentas para garantir escalabilidade e performance
+                        {t("subtitle")}
                     </p>
                 </motion.div>
 
@@ -57,7 +59,7 @@ export default function TechSection() {
                     viewport={{ once: true }}
                     className="text-center text-muted-foreground mt-8"
                 >
-                    E diversas outras tecnologias conforme necessidade do projeto
+                    {t("note")}
                 </motion.p>
             </div>
         </section>

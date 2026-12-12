@@ -1,0 +1,24 @@
+{
+  "eyebrow": "Knowledge",
+  "title": "Content That Helps Your Business Grow",
+  "subtitle": "Insights, trends and technology applied to business",
+  "articles": {
+    "insights": {
+      "category": "Insights",
+      "title": "How to Choose the Right Stack for Your Project",
+      "description": "Technical decisions that shape the success of your digital product."
+    },
+    "security": {
+      "category": "Security",
+      "title": "Security in Enterprise Applications",
+      "description": "Essential practices to protect critical business data."
+    },
+    "scalability": {
+      "category": "Scalability",
+      "title": "Scalability: When and How to Invest",
+      "description": "Prepare your infrastructure for sustainable growth."
+    }
+  },
+  "readArticle": "Read article",
+  "footerNote": "More than a software house. We are a benchmark in digital solutions."
+}

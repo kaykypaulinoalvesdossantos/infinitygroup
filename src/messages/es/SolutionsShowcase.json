@@ -1,0 +1,25 @@
+{
+  "title": "Soluciones que generan un impacto real",
+  "description": "Combinamos una sólida experiencia técnica con un profundo entendimiento del negocio para crear soluciones que realmente transforman las operaciones y generan resultados medibles.",
+  "explore": "Explorar",
+  "automation": {
+    "tag": "Automatización con IA",
+    "title": "Procesos inteligentes",
+    "description": "Automatice tareas repetitivas y reduzca costos operativos con agentes de IA y flujos de trabajo inteligentes.",
+    "features": ["Reducción de costos", "Cero errores manuales", "Integración total", "ROI rápido"]
+  },
+  "software": {
+    "tag": "Software y web",
+    "badge": "Más solicitado",
+    "title": "Creación de sitios y software de alto rendimiento",
+    "description": "La solución completa para empresas que necesitan tecnología propia, sitios corporativos sólidos y sistemas que escalan.",
+    "features": ["Sitios corporativos", "Sistemas SaaS", "Arquitectura escalable", "Diseño premium"],
+    "cta": "Solicitar presupuesto"
+  },
+  "mobile": {
+    "tag": "Apps móviles",
+    "title": "Aplicaciones móviles",
+    "description": "Lleve su negocio al bolsillo de cada cliente con aplicaciones nativas y responsivas de alto rendimiento.",
+    "features": ["iOS y Android", "UX/UI fluida", "Notificaciones", "Offline-first"]
+  }
+}

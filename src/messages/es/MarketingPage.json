@@ -1,0 +1,71 @@
+{
+  "heroBadge": "Crecimiento y Rendimiento",
+  "heroTitle": "Domine el",
+  "heroHighlight": "Digital.",
+  "heroTitleEnd": "Venda con Precisión.",
+  "heroDescription": "Transformamos datos en ingresos. Estrategias de tráfico, SEO y contenido diseñadas para una sola meta: ROI positivo.",
+  "heroCta": "Acelerar Mi Negocio",
+  "seeStrategies": "Ver Estrategias",
+  "servicesBadge": "Estrategias",
+  "servicesTitle": "Arsenal de",
+  "servicesHighlight": "Crecimiento",
+  "servicesDescription": "Utilizamos una combinación de canales validados para encontrar a su cliente donde esté.",
+  "services": {
+    "paidTraffic": {
+      "title": "Tráfico Pagado",
+      "desc": "Campañas ultrasegmentadas en Meta y Google para generar leads calificados."
+    },
+    "seo": {
+      "title": "SEO Técnico",
+      "desc": "Posicionamiento orgánico en Google con optimización on-page y contenido."
+    },
+    "socialMedia": {
+      "title": "Social Media",
+      "desc": "Gestión estratégica para crear comunidad y autoridad para su marca."
+    },
+    "inbound": {
+      "title": "Inbound Marketing",
+      "desc": "Atraiga y convierta leads con flujos de nutrición automatizados."
+    },
+    "bi": {
+      "title": "B.I. y Analytics",
+      "desc": "Dashboards en tiempo real para monitorear el ROI y el costo por adquisición."
+    },
+    "cro": {
+      "title": "Conversión (CRO)",
+      "desc": "Optimización de páginas para transformar visitantes en clientes."
+    }
+  },
+  "methodologyBadge": "Metodología",
+  "methodologyTitle": "El Embudo de",
+  "methodologyHighlight": "Ventas Infinito",
+  "methodologyDescription": "No creemos en la magia. Creemos en procesos basados en datos que cubren todo el recorrido del cliente.",
+  "methodology": {
+    "traction": {
+      "title": "Tracción",
+      "text": "Atracción de visitantes calificados a gran escala mediante Ads y SEO."
+    },
+    "activation": {
+      "title": "Activación",
+      "text": "Experiencia de onboarding que demuestra valor inmediato."
+    },
+    "retention": {
+      "title": "Retención",
+      "text": "Estrategias de LTV para que el cliente siga comprando."
+    },
+    "revenue": {
+      "title": "Ingresos",
+      "text": "Optimización de checkout y pricing para maximizar el margen."
+    }
+  },
+  "funnelImageAlt": "Embudo de ventas",
+  "statLeads": "Leads Calificados",
+  "statScale": "Escala Previsible",
+  "technologiesTitle": "Plataformas que",
+  "technologiesHighlight": "Dominamos",
+  "ctaBadge": "DEJE DE QUEMAR DINERO",
+  "ctaTitle": "¿Cuántos clientes perdió",
+  "ctaHighlight": "hoy?",
+  "ctaDescription": "El tráfico sin estrategia es una donación. Vamos a crear una máquina de ventas predecible para su negocio.",
+  "ctaButton": "Quiero Escalar Mis Ventas"
+}
