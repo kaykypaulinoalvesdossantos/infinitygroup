@@ -2,21 +2,36 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { motion, AnimatePresence } from "framer-motion"
-import { ArrowRight, Check, Users, ChevronRight } from "lucide-react"
+import { motion } from "framer-motion"
+import { ArrowRight, Check, ChevronRight, ExternalLink, Car, Pill, Trophy, Bell } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from '@/components/ui/optimized-image'
 
-// Produtos Exclusivos Infinity (Apenas CRM). Textos em messages/<locale>/ProdutosPage.json, por id do produto.
-const products = [
+// Produtos Infinity. Textos em messages/<locale>/ProdutosPage.json, por id do produto.
+const liveProducts = [
     {
         id: "infinity-crm",
-        category: "crm",
         name: "Infinity CRM",
-        icon: Users,
-        color: "purple", // 🟣
-    }
+        logo: "/images/logo_produtos/Foto do zap.png",
+        logoStyle: "round" as const,
+        href: "/produtos/infinity-crm",
+        external: false,
+    },
+    {
+        id: "insureflow",
+        name: "Infinity InsureFlow",
+        logo: "/email/insureflow-logo.png",
+        logoStyle: "wide" as const,
+        href: "https://insureflow.com.br/",
+        external: true,
+    },
+]
+
+const soonProducts = [
+    { id: "infinity-auto", name: "Infinity Auto", icon: Car },
+    { id: "infinity-farma", name: "Infinity Farma", icon: Pill },
+    { id: "infinity-arena", name: "Infinity Arena", icon: Trophy },
 ]
 
 export default function ProdutosPage() {
@@ -26,13 +41,6 @@ export default function ProdutosPage() {
         document.getElementById('explore-ecosystem')?.scrollIntoView({ behavior: 'smooth' })
     }
 
-    // Helper para cores dinâmicas
-    const getColorClasses = (color: string) => {
-        const colors: Record<string, { bg: string, text: string, border: string, check: string }> = {
-            purple: { bg: 'bg-purple-50', text: 'text-purple-600', border: 'border-purple-200', check: 'text-purple-500' },
-        }
-        return colors[color] || colors.purple
-    }
 
     return (
         <main className="flex flex-col w-full bg-background">
@@ -147,80 +155,104 @@ export default function ProdutosPage() {
                         </p>
                     </div>
 
-                    {/* Product Cards Grid - Centered Single Item */}
-                    <div className="flex justify-center">
-                        <AnimatePresence mode="popLayout">
-                            {products.map((product) => {
-                                const styles = getColorClasses(product.color)
-                                const highlights = t.raw(`products.${product.id}.highlights`) as string[]
-                                return (
-                                    <motion.div
-                                        key={product.id}
-                                        layout
-                                        initial={{ opacity: 0, scale: 0.95 }}
-                                        animate={{ opacity: 1, scale: 1 }}
-                                        exit={{ opacity: 0, scale: 0.95 }}
-                                        transition={{ duration: 0.3 }}
-                                        whileHover={{ y: -4, transition: { duration: 0.3 } }}
-                                        className="bg-card rounded-[2rem] p-8 border border-border shadow-xl shadow-slate-200/50 dark:shadow-black/20 hover:shadow-2xl hover:border-purple-200 transition-[box-shadow,border-color,background-color] duration-300 flex flex-col group relative overflow-hidden max-w-md w-full"
-                                    >
-                                        <div className="mb-6 flex items-start justify-between">
-                                            <div className="relative w-24 h-24 rounded-full overflow-hidden shadow-2xl border-4 border-white bg-black md:group-hover:scale-105 transition-transform duration-500 flex-shrink-0">
-                                                <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/20 to-purple-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10" />
-                                                <OptimizedImage
-                                                    src="/images/logo_produtos/Foto do zap.png"
-                                                    alt={t("logoAlt")}
-                                                    width={96}
-                                                    height={96}
-                                                    className="object-cover w-full h-full"
-                                                />
+                    {/* Produtos no ar */}
+                    <div className="grid gap-8 md:grid-cols-2 max-w-5xl mx-auto">
+                        {liveProducts.map((product) => {
+                            const highlights = t.raw(`products.${product.id}.highlights`) as string[]
+                            return (
+                                <motion.div
+                                    key={product.id}
+                                    initial={{ opacity: 0, y: 16 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ duration: 0.4 }}
+                                    className="bg-card rounded-[2rem] p-8 border border-border shadow-xl shadow-slate-200/50 dark:shadow-black/20 hover:shadow-2xl hover:border-primary/30 transition-[box-shadow,border-color] duration-300 flex flex-col"
+                                >
+                                    <div className="mb-6 flex items-center justify-between gap-4 min-h-24">
+                                        {product.logoStyle === "round" ? (
+                                            <div className="relative w-24 h-24 rounded-full overflow-hidden shadow-lg border-4 border-white bg-black flex-shrink-0">
+                                                <OptimizedImage src={product.logo} alt={product.name} width={96} height={96} className="object-cover w-full h-full" />
                                             </div>
-                                            <div className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg shadow-blue-500/20">
-                                                {t("featured")}
+                                        ) : (
+                                            <div className="h-20 flex items-center rounded-2xl bg-white px-4 border border-border">
+                                                <OptimizedImage src={product.logo} alt={product.name} width={220} height={58} className="h-12 w-auto object-contain" />
                                             </div>
-                                        </div>
+                                        )}
+                                        <span className="bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap">
+                                            {t("liveBadge")}
+                                        </span>
+                                    </div>
 
-                                        <h3 className="text-2xl font-bold text-foreground mb-3 group-hover:text-purple-600 transition-colors">
-                                            {product.name}
-                                        </h3>
+                                    <p className="text-sm font-semibold text-primary mb-1">{t(`products.${product.id}.tagline`)}</p>
+                                    <h3 className="text-2xl font-bold text-foreground mb-3">{product.name}</h3>
+                                    <p className="text-muted-foreground mb-6 leading-relaxed flex-grow">
+                                        {t(`products.${product.id}.description`)}
+                                    </p>
 
-                                        <p className="text-muted-foreground mb-8 leading-relaxed flex-grow">
-                                            {t(`products.${product.id}.description`)}
-                                        </p>
+                                    <div className="space-y-3 mb-8">
+                                        {highlights.map((item, i) => (
+                                            <div key={i} className="flex items-center gap-3 text-sm font-medium text-foreground">
+                                                <Check className="w-4 h-4 text-primary flex-shrink-0" />
+                                                {item}
+                                            </div>
+                                        ))}
+                                    </div>
 
-                                        <div className="space-y-3 mb-8">
-                                            {highlights.map((item, i) => (
-                                                <div key={i} className="flex items-center gap-3 text-sm font-medium text-foreground">
-                                                    <Check className={`w-4 h-4 ${styles.check}`} />
-                                                    {item}
-                                                </div>
-                                            ))}
-                                        </div>
-
-                                        <div className="flex flex-col gap-3 mt-auto">
-                                            <Button
-                                                asChild
-                                                className="w-full bg-primary text-primary-foreground hover:bg-purple-600 font-semibold h-12 rounded-xl transition-colors cursor-pointer"
-                                            >
-                                                <Link href={`/produtos/${product.id}`}>
+                                    <div className="flex flex-col gap-3 mt-auto">
+                                        <Button asChild className="w-full font-semibold h-12 rounded-xl">
+                                            {product.external ? (
+                                                <a href={product.href} target="_blank" rel="noopener noreferrer">
+                                                    {t(`products.${product.id}.primaryCta`)} <ExternalLink className="w-4 h-4 ml-2" />
+                                                </a>
+                                            ) : (
+                                                <Link href={product.href}>
                                                     {t(`products.${product.id}.primaryCta`)} <ChevronRight className="w-4 h-4 ml-2" />
                                                 </Link>
-                                            </Button>
+                                            )}
+                                        </Button>
+                                        <Button asChild variant="ghost" className="w-full text-muted-foreground hover:text-foreground font-medium h-12 rounded-xl border border-transparent hover:border-input">
+                                            <a href={`https://wa.me/5511945332464?text=${encodeURIComponent(t(`products.${product.id}.whatsappText`))}`} target="_blank" rel="noopener noreferrer">
+                                                {t("demoCta")}
+                                            </a>
+                                        </Button>
+                                    </div>
+                                </motion.div>
+                            )
+                        })}
+                    </div>
 
-                                            <Button
-                                                asChild
-                                                variant="ghost"
-                                                className="w-full text-muted-foreground hover:text-foreground hover:bg-muted font-medium h-12 rounded-xl border border-transparent hover:border-input cursor-pointer"
-                                            >
-                                                <Link href="/orcamento">
-                                                    {t(`products.${product.id}.secondaryCta`)}
-                                                </Link>
-                                            </Button>
+                    {/* Em breve */}
+                    <div className="max-w-5xl mx-auto mt-16">
+                        <h3 className="text-2xl font-bold text-foreground mb-2 text-center">{t("soonTitle")}</h3>
+                        <p className="text-muted-foreground text-center mb-8">{t("soonSubtitle")}</p>
+                        <div className="grid gap-6 md:grid-cols-3">
+                            {soonProducts.map((product) => {
+                                const Icon = product.icon
+                                return (
+                                    <div key={product.id} className="bg-card rounded-3xl p-6 border border-dashed border-border flex flex-col">
+                                        <div className="flex items-center justify-between mb-5">
+                                            <div className="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+                                                <Icon className="w-6 h-6" aria-hidden="true" />
+                                            </div>
+                                            <span className="bg-amber-50 text-amber-700 border border-amber-200 px-3 py-1 rounded-full text-xs font-bold">
+                                                {t("soonBadge")}
+                                            </span>
                                         </div>
-                                    </motion.div>
+                                        <h4 className="text-lg font-bold text-foreground mb-1">{product.name}</h4>
+                                        <p className="text-sm font-semibold text-primary mb-2">{t(`products.${product.id}.tagline`)}</p>
+                                        <p className="text-sm text-muted-foreground leading-relaxed mb-6 flex-grow">{t(`products.${product.id}.description`)}</p>
+                                        <a
+                                            href={`https://wa.me/5511945332464?text=${encodeURIComponent(t(`products.${product.id}.whatsappText`))}`}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center justify-center gap-2 h-11 rounded-xl border border-input text-sm font-semibold text-foreground hover:bg-muted transition-colors"
+                                        >
+                                            <Bell className="w-4 h-4" aria-hidden="true" /> {t("notifyCta")}
+                                        </a>
+                                    </div>
                                 )
                             })}
-                        </AnimatePresence>
+                        </div>
                     </div>
                 </div>
             </section>

@@ -1,39 +1,74 @@
 {
   "heroImageAlt": "Tecnología y transformación digital",
-  "heroTitle": "Productos exclusivos <brand>Infinity</brand>",
-  "heroLead": "Soluciones propias creadas por Infinity Groups para impulsar empresas que buscan alto rendimiento, automatización inteligente y crecimiento exponencial.",
-  "heroLeadDetail": "Cada producto se desarrolla con tecnología de punta, integración total y enfoque en resultados reales.",
+  "heroTitle": "Productos <brand>Infinity</brand>",
+  "heroLead": "Sistemas propios que creamos a partir de lo aprendido con nuestros clientes, cada uno pensado para un tipo de negocio.",
+  "heroLeadDetail": "Algunos ya están disponibles y otros llegan pronto.",
   "explore": "Explorar productos",
   "talkToSpecialist": "Hablar con un especialista",
   "goToContent": "Ir al contenido",
-  "ecosystemTitle": "Explora el ecosistema Infinity",
-  "ecosystemSubtitle": "La solución definitiva para escalar tu operación.",
-  "featured": "Destacado",
-  "logoAlt": "Logo de Infinity CRM",
+  "ecosystemTitle": "Nuestros productos",
+  "ecosystemSubtitle": "Sistemas listos para usar, con implementación acompañada y atención por WhatsApp.",
   "products": {
     "infinity-crm": {
-      "description": "Gestión completa para operadoras y equipos comerciales. Automatiza los procesos de ventas, relación con clientes y soporte con paneles inteligentes e informes en tiempo real.",
-      "highlights": ["Automatización del embudo", "Integración omnicanal", "IA de recomendación"],
+      "tagline": "CRM para operadores y equipos de ventas",
+      "description": "Organice ventas, comisiones y leads en una sola plataforma, con embudo, WhatsApp y marcador integrados.",
+      "highlights": [
+        "Embudo de ventas",
+        "WhatsApp y marcador integrados",
+        "Comisiones e informes"
+      ],
       "primaryCta": "Ver detalles",
-      "secondaryCta": "Probar la demo"
+      "whatsappText": "¡Hola! Quiero una demostración de Infinity CRM."
+    },
+    "insureflow": {
+      "tagline": "CRM para corredurías de seguros",
+      "description": "Leads, WhatsApp, propuestas, contratos, comisiones, posventa y renovaciones en una operación pensada para corredurías de seguros y planes de salud.",
+      "highlights": [
+        "Embudo del lead a la renovación",
+        "WhatsApp con el historial del cliente",
+        "Comisiones, auditoría y posventa"
+      ],
+      "primaryCta": "Conocer InsureFlow",
+      "whatsappText": "¡Hola! Quiero una demostración de Infinity InsureFlow para mi correduría."
+    },
+    "infinity-auto": {
+      "tagline": "Para el sector automotor",
+      "description": "Sistema de gestión pensado para negocios del sector automotor.",
+      "whatsappText": "¡Hola! Quiero que me avisen cuando se lance Infinity Auto."
+    },
+    "infinity-farma": {
+      "tagline": "Para farmacias",
+      "description": "Sistema de gestión pensado para el día a día de las farmacias.",
+      "whatsappText": "¡Hola! Quiero que me avisen cuando se lance Infinity Farma."
+    },
+    "infinity-arena": {
+      "tagline": "Para complejos y canchas deportivas",
+      "description": "Sistema de gestión pensado para complejos y espacios deportivos.",
+      "whatsappText": "¡Hola! Quiero que me avisen cuando se lance Infinity Arena."
     }
   },
   "newBadge": "Novedad",
   "nfcTitle": "Además de software, también tenemos productos NFC",
   "nfcText": "Tarjetas de presentación, placas y artículos promocionales NFC personalizados para tu marca. Pide directamente por WhatsApp.",
   "nfcCta": "Conocer la tienda NFC",
-  "whyEyebrow": "Por qué somos diferentes",
-  "whyTitle": "Tecnología Infinity, resultados comprobados.",
-  "whyLead": "Soluciones 100% desarrolladas en Brasil, con soporte especializado y arquitectura escalable. Convertimos los desafíos corporativos en oportunidades de crecimiento a través de la innovación digital.",
+  "whyEyebrow": "Por qué elegir Infinity",
+  "whyTitle": "Hecho en Brasil, con gente cerca.",
+  "whyLead": "Todos los productos los desarrolla nuestro equipo. Usted tiene implementación acompañada y habla directamente con quien hace el sistema.",
   "whyList": [
-    "Cloud nativo y seguridad de nivel empresarial",
-    "Consultoría técnica y soporte continuo",
-    "Integración total entre los productos del ecosistema Infinity"
+    "Implementación acompañada por nuestro equipo",
+    "Atención por WhatsApp",
+    "Sistemas que se integran entre sí"
   ],
   "supportImageAlt": "Equipo Infinity",
   "supportTitle": "Soporte especializado",
   "supportText": "Equipo brasileño enfocado en tu éxito",
-  "ctaTitle": "¿Quieres llevar el poder del ecosistema Infinity a tu empresa?",
-  "ctaText": "Habla con un especialista y descubre qué solución exclusiva de Infinity se adapta mejor a tu negocio.",
-  "ctaButton": "Hablar con un especialista"
+  "ctaTitle": "¿Quiere saber qué producto sirve para su empresa?",
+  "ctaText": "Cuéntenos cómo funciona su negocio y le indicamos el mejor camino.",
+  "ctaButton": "Hablar con nosotros",
+  "liveBadge": "Disponible",
+  "soonBadge": "Próximamente",
+  "soonTitle": "Próximamente",
+  "soonSubtitle": "Nuevos sistemas en desarrollo. Pida que le avisemos cuando se lancen.",
+  "demoCta": "Solicitar demostración",
+  "notifyCta": "Quiero que me avisen"
 }
