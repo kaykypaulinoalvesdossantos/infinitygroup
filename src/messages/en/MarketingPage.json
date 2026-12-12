@@ -1,71 +1,73 @@
 {
-  "heroBadge": "Growth and Performance",
-  "heroTitle": "Master the",
-  "heroHighlight": "Digital.",
-  "heroTitleEnd": "Sell with Precision.",
-  "heroDescription": "We turn data into revenue. Traffic, SEO and content strategies built around one goal: a positive return on investment.",
-  "heroCta": "Accelerate My Business",
-  "seeStrategies": "See Our Strategies",
+  "heroBadge": "Digital marketing",
+  "heroTitle": "Digital marketing",
+  "heroHighlight": "that brings",
+  "heroTitleEnd": "customers.",
+  "heroDescription": "We take care of ads, Google search and content so your business is found by people looking for what you sell. You follow everything through clear reports.",
+  "heroCta": "Talk about my business",
+  "seeStrategies": "See Strategies",
   "servicesBadge": "Strategies",
-  "servicesTitle": "Your Arsenal for",
-  "servicesHighlight": "Growth",
-  "servicesDescription": "We combine proven channels to reach your customers wherever they are.",
+  "servicesTitle": "Our",
+  "servicesHighlight": "services",
+  "servicesDescription": "We choose the right channels for your type of business and your customers.",
   "services": {
     "paidTraffic": {
       "title": "Paid Traffic",
-      "desc": "Hyper-targeted campaigns on Meta and Google that generate qualified leads."
+      "desc": "Ads on Meta and Google to reach people who are already looking for, or interested in, what you sell."
     },
     "seo": {
       "title": "Technical SEO",
-      "desc": "Organic growth on Google through on-page optimisation and expert content."
+      "desc": "Improving your site so it shows up better on Google, with optimised pages and content."
     },
     "socialMedia": {
       "title": "Social Media",
-      "desc": "Strategic management that builds community and authority for your brand."
+      "desc": "Planning posts that show your brand clearly and keep in touch with your audience."
     },
     "inbound": {
       "title": "Inbound Marketing",
-      "desc": "Attract and convert leads with automated nurturing sequences."
+      "desc": "Content and follow-up messages for people who showed interest, up to the point of purchase."
     },
     "bi": {
       "title": "B.I. & Analytics",
-      "desc": "Real-time dashboards to track ROI and cost per acquisition."
+      "desc": "Clear reports to track what is working and what needs adjusting."
     },
     "cro": {
       "title": "Conversion (CRO)",
-      "desc": "Page optimisation that turns visitors into paying customers."
+      "desc": "Adjustments to your pages so more visitors get in touch or buy."
     }
   },
   "methodologyBadge": "Methodology",
-  "methodologyTitle": "The",
-  "methodologyHighlight": "Infinite Sales Funnel",
-  "methodologyDescription": "We do not rely on magic. We rely on data-driven processes that cover the entire customer journey.",
+  "methodologyTitle": "The sales",
+  "methodologyHighlight": "funnel",
+  "methodologyDescription": "We follow the customer's journey, from the first contact to the purchase, and adjust what is not working.",
   "methodology": {
     "traction": {
-      "title": "Traction",
-      "text": "Attract qualified visitors at scale through paid ads and SEO."
+      "title": "Attraction",
+      "text": "Bring interested visitors through ads and Google search."
     },
     "activation": {
       "title": "Activation",
-      "text": "An onboarding experience that demonstrates immediate value."
+      "text": "Help visitors quickly understand what you offer and how to buy it."
     },
     "retention": {
       "title": "Retention",
-      "text": "LTV strategies that keep your customers coming back to buy."
+      "text": "Keep customers coming back with content and contact at the right pace."
     },
     "revenue": {
       "title": "Revenue",
-      "text": "Checkout and pricing optimisation to maximise your margin."
+      "text": "Adjust the checkout page and pricing to sell better."
     }
   },
   "funnelImageAlt": "Sales funnel",
-  "statLeads": "Qualified Leads",
-  "statScale": "Predictable Scale",
+  "proofBadge1": "Google and Meta ads",
+  "proofBadge2": "SEO and content",
+  "statLeads": "Clear reports",
+  "statScale": "Sales funnel",
   "technologiesTitle": "Platforms we",
-  "technologiesHighlight": "Master",
-  "ctaBadge": "STOP BURNING MONEY",
-  "ctaTitle": "How many customers did you lose",
-  "ctaHighlight": "today?",
-  "ctaDescription": "Traffic without strategy is a donation. Let us build a predictable sales machine for your business.",
-  "ctaButton": "I Want to Scale My Sales"
+  "technologiesHighlight": "use",
+  "ctaBadge": "LET'S TALK",
+  "ctaTitle": "Want to see how we can help",
+  "ctaHighlight": "your business?",
+  "ctaDescription": "Tell us what you sell and to whom. We will reply with a clear suggestion of where to start.",
+  "ctaButton": "I want to talk about marketing"
 }

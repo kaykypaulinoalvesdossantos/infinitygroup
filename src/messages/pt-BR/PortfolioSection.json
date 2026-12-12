@@ -1,5 +1,5 @@
 {
-  "title": "Projetos que geraram resultados",
+  "title": "Alguns projetos realizados",
   "subtitle": "Cada projeto é único, desenvolvido para resolver desafios específicos de negócio.",
   "challenge": "Desafio",
   "solution": "Solução",
@@ -11,22 +11,22 @@
       "title": "Plataforma de Gestão Empresarial",
       "industry": "Consultoria",
       "challenge": "Automatizar processos manuais e integrar dados de múltiplas fontes.",
-      "solution": "Desenvolvemos uma plataforma web personalizada com dashboards em tempo real e integrações via API.",
-      "result": "Redução de 60% no tempo de operações administrativas."
+      "solution": "Desenvolvemos uma plataforma web personalizada com painéis em tempo real e integrações via API.",
+      "result": "Menos tempo gasto em tarefas administrativas, com dados reunidos em um só lugar."
     },
     "2": {
       "title": "E-commerce B2B",
       "industry": "Varejo",
       "challenge": "Criar uma loja virtual focada em vendas corporativas com gestão de pedidos complexos.",
       "solution": "Plataforma e-commerce com sistema de cotações, aprovações e integração com ERP.",
-      "result": "Aumento de 120% nas vendas online no primeiro ano."
+      "result": "Pedidos e cotações organizados em um único fluxo para as vendas online."
     },
     "3": {
       "title": "Aplicativo Mobile para Field Service",
       "industry": "Telecom",
       "challenge": "Mobilizar equipes de campo com acesso offline e sincronização de dados.",
       "solution": "App híbrido para Android/iOS com funcionalidades offline e geolocalização.",
-      "result": "Melhoria de 45% na eficiência operacional das equipes."
+      "result": "Equipes de campo podem trabalhar sem conexão, com os dados sincronizados depois."
     }
   }
 }

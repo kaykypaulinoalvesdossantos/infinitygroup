@@ -1,8 +1,8 @@
 {
-  "badge": "Work with us",
-  "title": "Request a",
-  "titleHighlight": "Quote",
-  "intro": "Complete the form below to receive an initial technical consultation and a proposal tailored to your business.",
+  "badge": "Contact",
+  "title": "Get a",
+  "titleHighlight": "quote",
+  "intro": "Tell us what you need. We reply within 24 business hours, with no obligation.",
   "contactTitle": "Get in touch",
   "phone": "Phone",
   "startChat": "Start a chat",
@@ -12,14 +12,16 @@
   "socialAria": "Infinity Groups on {network}",
   "guaranteeTitle": "The Infinity Guarantee",
   "guarantee1": "Reply within 24 business hours",
-  "guarantee2": "NDA and complete confidentiality",
-  "guarantee3": "Senior specialists",
+  "guarantee2": "Free preview for websites",
+  "guarantee3": "No obligation",
   "personalData": "Your Details",
   "aboutProject": "About the Project",
   "fullName": "Full Name",
   "fullNamePlaceholder": "Enter your name",
   "corporateEmail": "Business Email",
+  "emailPlaceholder": "name@company.com",
   "phoneLabel": "WhatsApp / Phone",
+  "phonePlaceholder": "+44 7700 900123",
   "projectType": "Project Type",
   "selectPlaceholder": "Select...",
   "projectTypes": {
@@ -32,22 +34,22 @@
   "investment": "Estimated Investment",
   "budgets": {
     "low": {
-      "label": "Up to R$ 5k",
-      "desc": "Starter Projects"
+      "label": "A simple website",
+      "desc": "1 to 5 pages"
     },
     "medium": {
-      "label": "R$ 5k - R$ 15k",
-      "desc": "Established Projects"
+      "label": "Website with extras",
+      "desc": "Booking, shop or integrations"
     },
     "high": {
-      "label": "Above R$ 15k",
-      "desc": "Large Scale"
+      "label": "Custom system",
+      "desc": "Software, apps or automation"
     }
   },
   "challengeDescription": "Describe the Challenge",
   "descriptionPlaceholder": "Describe your main goals, the features you need and any references...",
   "sending": "Sending your request...",
-  "submit": "Request a Free Proposal",
+  "submit": "Send request",
   "privacy": "Your details are protected. We never send spam.",
   "successTitle": "Request Received!",
   "successText": "Thank you for your interest. Our technical team has been notified and will be in touch shortly.",
@@ -57,6 +59,6 @@
   "retry": "Try Again",
   "errors": {
     "projectType": "Please select a project type.",
-    "phone": "Please enter a valid phone number with area code, e.g. (11) 99999-9999."
+    "phone": "Please enter a valid phone number, with country code if outside Brazil."
   }
 }

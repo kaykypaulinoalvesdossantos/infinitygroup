@@ -1,5 +1,5 @@
 {
-  "title": "Projects That Delivered Results",
+  "title": "Some projects we have delivered",
   "subtitle": "Every project is unique, built to solve specific business challenges.",
   "challenge": "Challenge",
   "solution": "Solution",
@@ -8,25 +8,25 @@
   "viewAll": "View all projects",
   "projects": {
     "1": {
-      "title": "Enterprise Management Platform",
+      "title": "Business Management Platform",
       "industry": "Consulting",
       "challenge": "Automating manual processes and integrating data from multiple sources.",
       "solution": "We built a custom web platform with real-time dashboards and API integrations.",
-      "result": "60% reduction in administrative operating time."
+      "result": "Less time spent on administrative tasks, with data brought together in one place."
     },
     "2": {
       "title": "B2B E-commerce",
       "industry": "Retail",
       "challenge": "Creating an online store focused on corporate sales with complex order management.",
       "solution": "An e-commerce platform with quotation and approval workflows and ERP integration.",
-      "result": "120% increase in online sales in the first year."
+      "result": "Orders and quotations organised in a single flow for online sales."
     },
     "3": {
       "title": "Mobile App for Field Service",
       "industry": "Telecoms",
       "challenge": "Equipping field teams with offline access and data synchronisation.",
       "solution": "A hybrid app for Android and iOS with offline functionality and geolocation.",
-      "result": "45% improvement in field team operational efficiency."
+      "result": "Field teams can work without a connection, with data synced afterwards."
     }
   }
 }

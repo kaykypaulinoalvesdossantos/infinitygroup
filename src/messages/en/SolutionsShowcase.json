@@ -1,25 +1,25 @@
 {
-  "title": "Solutions That Make a Real Impact",
-  "description": "We combine deep technical expertise with a thorough understanding of business to create solutions that genuinely transform operations and deliver measurable results.",
-  "explore": "Explore",
+  "title": "What we do",
+  "description": "Three ways to put technology to work for your business.",
+  "explore": "Learn more",
   "automation": {
-    "tag": "AI Automation",
-    "title": "Intelligent Processes",
-    "description": "Automate repetitive tasks and cut operating costs with AI agents and smart workflows.",
-    "features": ["Cost Reduction", "Zero Manual Errors", "Full Integration", "Fast ROI"]
+    "tag": "Automation & AI",
+    "title": "Less repetitive work",
+    "description": "WhatsApp replies, bookings and day-to-day tasks running on their own, with AI where it makes sense.",
+    "features": ["WhatsApp customer service", "Systems that talk to each other", "Automatic reports", "AI in practice"]
   },
   "software": {
-    "tag": "Software & Web",
-    "badge": "Most Requested",
-    "title": "High-Performance Websites and Software",
-    "description": "The complete solution for companies that need proprietary technology, robust corporate websites and systems that scale.",
-    "features": ["Corporate Websites", "SaaS Systems", "Scalable Architecture", "Premium Design"],
-    "cta": "Request a Quote"
+    "tag": "Websites & shops",
+    "badge": "Most requested",
+    "title": "Websites and online shops",
+    "description": "Fast websites on mobile that are easy to find on Google. For websites, you see a free preview before you decide.",
+    "features": ["Free preview", "Built for mobile", "Ready for Google", "Online shop if you need one"],
+    "cta": "See how it works"
   },
   "mobile": {
-    "tag": "Mobile Apps",
-    "title": "Mobile Applications",
-    "description": "Put your business in the pocket of every client with native, responsive, high-performance apps.",
-    "features": ["iOS and Android", "Fluid UX/UI", "Notifications", "Offline-first"]
+    "tag": "Apps & systems",
+    "title": "Systems made your way",
+    "description": "Custom apps and systems to organise the way your business runs.",
+    "features": ["iOS and Android", "Web systems", "Management dashboards", "Support after delivery"]
   }
 }

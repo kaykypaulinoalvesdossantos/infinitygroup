@@ -185,14 +185,14 @@ export default function MarketingPage() {
                   />
 
                   <div className="absolute bottom-6 left-6 flex gap-2 z-10">
-                    <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full">ROAS 12x</span>
-                    <span className="inline-block px-3 py-1 bg-green-500 text-white text-xs font-bold rounded-full">CAC -40%</span>
+                    <span className="inline-block px-3 py-1 bg-primary text-primary-foreground text-xs font-bold rounded-full">{t("proofBadge1")}</span>
+                    <span className="inline-block px-3 py-1 bg-green-500 text-white text-xs font-bold rounded-full">{t("proofBadge2")}</span>
                   </div>
                 </div>
 
                 {/* Stat Card 1 */}
                 <div className="bg-background p-6 rounded-2xl border border-border flex flex-col items-center justify-center text-center">
-                  <h4 className="font-bold text-4xl text-primary mb-2">+150%</h4>
+                  <BarChart3 className="w-10 h-10 text-primary mb-2" />
                   <span className="text-sm text-muted-foreground font-medium">{t("statLeads")}</span>
                 </div>
 

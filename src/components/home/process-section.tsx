@@ -28,8 +28,8 @@ export default function ProcessSection() {
                     </p>
                 </motion.div>
 
-                {/* Grid */}
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                {/* Grid: 2x2 on md, 4 in a row on lg */}
+                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
                     {steps.map((step, index) => (
                         <motion.div
                             key={index}
@@ -57,22 +57,6 @@ export default function ProcessSection() {
                         </motion.div>
                     ))}
                 </div>
-
-                {/* Bottom indicator */}
-                <motion.div
-                    initial={{ opacity: 0 }}
-                    whileInView={{ opacity: 1 }}
-                    transition={{ duration: 0.5, delay: 0.6 }}
-                    viewport={{ once: true }}
-                    className="mt-10 md:mt-16 text-center"
-                >
-                    <div className="inline-flex max-w-full text-left items-center gap-3 px-6 py-3 rounded-2xl glass-premium">
-                        <div className="dot-premium pulse-premium shrink-0" />
-                        <span className="text-label text-link">
-                            {t("liveTracking")}
-                        </span>
-                    </div>
-                </motion.div>
             </div>
         </section>
     )

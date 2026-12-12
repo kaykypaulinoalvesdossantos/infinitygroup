@@ -3,53 +3,54 @@
     "getStarted": "Get Started",
     "viewDemo": "View Demo",
     "heroImageAlt": "Team using the Infinity CRM dashboard",
-    "floatingStat": "Average increase in sales conversion",
+    "floatingTitle": "Guided setup",
+    "floatingStat": "You are not left alone from start to finish",
     "featuresTitle": "Everything you need in one place",
-    "featuresLead": "A complete suite of tools designed specifically for the realities of telecom operators.",
-    "changeEyebrow": "Why Change?",
+    "featuresLead": "A set of tools designed around the day-to-day of telecom carriers.",
+    "changeEyebrow": "Why change?",
     "changeTitle": "The evolution of your operation",
     "traditional": "Traditional Operation",
     "withInfinity": "With Infinity CRM",
-    "finalTitle": "Ready to scale your results?",
-    "finalText": "Try the platform that is transforming the telecoms market.",
+    "finalTitle": "Want to see Infinity CRM in action?",
+    "finalText": "Get in touch and see how the platform works in practice.",
     "requestDemo": "Request a Demo"
   },
   "products": {
     "infinity-crm": {
-      "description": "Centralise sales, commissions and leads on a single platform. Infinity CRM is the complete solution for resellers who want to scale with organisation and predictability.",
+      "description": "Organise sales, commissions and leads in one platform. Infinity CRM helps resellers organise their operation, follow their team and keep control of commissions and leads.",
       "stats": [
-        { "number": "2,500+", "label": "Sales/Month" },
-        { "number": "45%", "label": "Conversion Uplift" },
-        { "number": "15h", "label": "Weekly Savings" },
-        { "number": "3 days", "label": "Reduction in BKO" }
+        { "number": "Funnel", "label": "Sales funnel" },
+        { "number": "WhatsApp", "label": "Built-in WhatsApp" },
+        { "number": "Dialer", "label": "Built-in dialer" },
+        { "number": "Reports", "label": "Clear reports" }
       ],
       "features": [
-        { "title": "Team Management", "description": "A dedicated environment for each salesperson, with hierarchy control, targets and automatic commission." },
-        { "title": "Sales Automation", "description": "Intelligent workflows that alert you to follow-ups, renewals and upsell opportunities." },
-        { "title": "Integrated BKO", "description": "Connect sales and back office in a single workflow. Eliminate spreadsheets and manual communication errors." },
-        { "title": "Financial Management", "description": "Full control of receivables, commission payouts and cash flow across the operation." },
-        { "title": "Data Security", "description": "Full protection for your customer base, with granular access levels and audit logs." },
-        { "title": "Multi-Carrier", "description": "Manage Vivo, Claro, Tim and other operators in a single standardised interface." }
+        { "title": "Team Management", "description": "A workspace for each salesperson, with hierarchy control, targets and automatic commission calculation." },
+        { "title": "Sales Automation", "description": "Workflows that remind you about follow-ups, renewals and upsell opportunities." },
+        { "title": "Integrated Back Office", "description": "Connect sales and back office in one flow. Fewer spreadsheets and fewer manual communication errors." },
+        { "title": "Financial Management", "description": "Control of receivables, commission payouts and the operation's cash flow." },
+        { "title": "Data Security", "description": "Access levels by profile and a record of actions on your customer base." },
+        { "title": "Multi-Carrier", "description": "Manage different carriers in one standard interface." }
       ],
       "beforeAfter": {
         "before": [
           "Disorganised, scattered spreadsheets",
           "Leads lost for lack of follow-up",
-          "BKO with no visibility of real status",
+          "Back office without visibility of the real status",
           "Commissions calculated by hand",
           "Reports take days to produce",
-          "Difficulty managing multiple operators"
+          "Difficulty handling several carriers"
         ],
         "after": [
-          "Centralised, 100% automated system",
-          "Smart scheduling and reminders",
-          "Real-time status with full history",
+          "Centralised system, with fewer manual tasks",
+          "Appointments and reminders in the system",
+          "Status kept up to date, with history",
           "Automatic commission calculation",
-          "Instant dashboards, 24/7",
-          "Per-operator configuration"
+          "Dashboards updated regularly",
+          "Setup per carrier"
         ]
       },
-      "benefits": ["Set-up in 24h", "No lock-in contract", "24/7 support", "Free migration"]
+      "benefits": ["Guided setup", "No lock-in contract", "Support via WhatsApp", "Help with implementation"]
     }
   }
 }

@@ -1,22 +1,22 @@
 {
   "heroHighlight": "Automate",
-  "heroLine1": "the grind.",
-  "heroLine2": "Scale Your Profit.",
-  "heroDescription": "Let your bots work 24/7 while you focus on growth. Integrate CRM, ERP and marketing into one seamless flow.",
+  "heroLine1": "the repetitive work.",
+  "heroLine2": "Focus on what matters.",
+  "heroDescription": "Let your bots handle the repetitive tasks while you focus on growth. Integrate CRM, ERP and marketing into one continuous flow.",
   "requestAnalysis": "Request an Analysis",
   "seeBenefits": "See Benefits",
   "benefitsBadge": "Benefits",
-  "benefitsTitle": "Where Do You",
-  "benefitsHighlight": "Win?",
+  "benefitsTitle": "Where does the team",
+  "benefitsHighlight": "save time?",
   "benefitsDescription": "Every minute spent copying data is a minute not spent selling. Let us transform your operation.",
   "benefits": {
     "hours": {
-      "title": "30+ Hours a Week",
+      "title": "Less manual work each week",
       "desc": "Stop the copy and paste and focus on strategy. Your team will thank you."
     },
     "humanError": {
-      "title": "Zero Human Error",
-      "desc": "Bots do not tire, mistype or take holidays."
+      "title": "Fewer manual errors",
+      "desc": "Bots repeat the same task with the same care, without relying on manual typing."
     },
     "realtime": {
       "title": "Real-Time Data",
@@ -28,7 +28,7 @@
     },
     "scalability": {
       "title": "Scalability",
-      "desc": "Processes that grow with your business without adding headcount."
+      "desc": "Processes that grow with your business without adding people to repetitive tasks."
     },
     "integration": {
       "title": "Full Integration",
@@ -38,7 +38,7 @@
   "processBadge": "Methodology",
   "processTitle": "We Map, Design and ",
   "processHighlight": "Implement",
-  "processDescription": "It is not just about connecting APIs. We understand your process, pinpoint bottlenecks and build an architecture that scales.",
+  "processDescription": "It is not just about connecting APIs. We understand your process, pinpoint bottlenecks and build an architecture that grows with you.",
   "steps": {
     "mapping": {
       "title": "Process Mapping",
@@ -53,22 +53,22 @@
       "text": "We build the automation bots and scripts."
     },
     "monitoring": {
-      "title": "24/7 Monitoring",
-      "text": "Continuous oversight and failure alerts."
+      "title": "Ongoing monitoring",
+      "text": "Regular oversight and failure alerts."
     }
   },
   "processImageAlt": "Process automation",
-  "roiLabel": "Average Annual Savings",
+  "roiLabel": "Time saved day to day",
   "flowTitle": "Smart Workflows",
   "flowDesc": "Connected processes",
-  "toolsTitle": "Tools of ",
-  "toolsHighlight": "Power",
+  "toolsTitle": "Tools we",
+  "toolsHighlight": "use",
   "toolsBadge": "Tools",
-  "toolsDescription": "We work with the leading automation platforms on the market.",
-  "ctaBadge": "Stop Losing Money",
-  "ctaTitle": "Your competitors are already ",
-  "ctaHighlight": "automated.",
-  "ctaTail": "What about you?",
-  "ctaDescription": "Every minute spent copying data from spreadsheets is a minute not spent selling. Let us transform your operation today.",
-  "ctaButton": "I Want to Automate Everything"
+  "toolsDescription": "We work with well-known platforms in the automation market.",
+  "ctaBadge": "Worth a conversation",
+  "ctaTitle": "How much time does your team spend",
+  "ctaHighlight": "copying data?",
+  "ctaTail": "Let's talk.",
+  "ctaDescription": "Every minute spent copying data from spreadsheets is a minute not spent selling. Let us understand your operation and see what can be automated.",
+  "ctaButton": "I want to talk about automation"
 }

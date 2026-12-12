@@ -1,93 +1,96 @@
 {
   "skipToContent": "Ir para o conteúdo",
   "heroTitle": "Sobre a",
-  "heroBrand": "Infinity Groups",
-  "heroText": "Não somos apenas uma empresa de tecnologia. Somos arquitetos de soluções digitais que transformam o impossível em código, design e resultado.",
-  "ctaJourney": "Conheça nossa Jornada",
+  "heroBrand": "Infinity",
+  "heroText": "Somos um estúdio brasileiro de tecnologia. Criamos sites, sistemas e automações para empresas de todos os tamanhos, no Brasil e no exterior.",
+  "ctaJourney": "Conheça nossa história",
   "ctaExpert": "Falar com um Especialista",
   "ctaProjects": "Ver Nossos Projetos",
-  "founderEyebrow": "A Mente Por Trás",
+  "founderEyebrow": "Quem está por trás",
   "founderTitlePrefix": "Conheça o",
   "founderTitleHighlight": "Idealizador",
-  "founderP1Before": "A Infinity Groups foi fundada por",
-  "founderP1After": ", especialista em Engenharia de Software e Ciência da Computação, com atuação focada em produtos, arquitetura e automação empresarial.",
-  "founderP2": "Desde o início, o propósito foi claro: desenvolver soluções digitais que unem performance e propósito. A Infinity nasceu para transformar desafios corporativos em sistemas sob medida, integrações inteligentes e produtos proprietários que escalam negócios com consistência.",
-  "founderP3": "Atualmente, Kayky conduz a liderança técnica e estratégica da Infinity, assegurando qualidade de código, excelência em arquitetura e inovação contínua em cada projeto.",
-  "skillArchitect": "Arquiteto de Soluções",
-  "skillStrategist": "Estrategista Digital",
-  "skillInnovation": "Líder de Inovação",
+  "founderP1Before": "A Infinity foi fundada por",
+  "founderP1After": ", especialista em Engenharia de Software e Ciência da Computação, com foco em produtos, arquitetura e automação empresarial.",
+  "founderP2": "Desde o início, a ideia foi desenvolver soluções digitais úteis e bem feitas. A Infinity nasceu para transformar desafios das empresas em sistemas sob medida, integrações e produtos próprios.",
+  "founderP3": "Atualmente, Kayky lidera a parte técnica e estratégica da Infinity, cuidando da qualidade do código e da arquitetura de cada projeto.",
+  "skillArchitect": "Arquitetura de sistemas",
+  "skillStrategist": "Visão de negócio",
+  "skillInnovation": "Inovação com IA",
   "founderAlt": "Kayky Paulino - CEO Infinity Groups",
   "founderRole": "CEO & Fundador Infinity Groups",
   "journeyEyebrow": "Nossa Trajetória",
   "journeyTitle": "Nossa Jornada",
-  "journeyText": "De uma ideia ambiciosa a uma referência em tecnologia. Acompanhe nossa evolução rumo ao futuro.",
+  "journeyText": "Como a Infinity começou e o que fizemos a cada ano.",
   "timeline": {
     "2022": {
-      "title": "O Início",
-      "desc": "Fundação da Infinity Groups com foco em desenvolvimento web de alta performance e arquitetura escalável."
+      "title": "O começo",
+      "desc": "Fundada para criar sites e sistemas web."
     },
     "2023": {
-      "title": "Expansão Tecnológica",
-      "desc": "Integração de Inteligência Artificial e Automação no portfólio, multiplicando o ROI de nossos parceiros."
+      "title": "Automação",
+      "desc": "Começamos a entregar automações e integrações para clientes."
     },
     "2024": {
-      "title": "Novos Horizontes",
-      "desc": "Consolidação como parceiro estratégico B2B, liderando transformações digitais em grandes corporações."
+      "title": "Sistemas sob medida",
+      "desc": "Sistemas para empresas de telecom e consultorias."
     },
     "2025": {
-      "title": "Softwares Exclusivos",
-      "desc": "Início do desenvolvimento de softwares proprietários da Infinity Groups. Soluções criadas internamente para escalar negócios."
+      "title": "Produtos próprios",
+      "desc": "Início do desenvolvimento de software próprio, como o Infinity CRM."
     },
     "2026": {
-      "title": "Inovações com IA",
-      "desc": "Aplicação prática de Inteligência Artificial e lançamento de sistemas proprietários Infinity para o mercado."
+      "title": "Clientes no exterior",
+      "desc": "Começamos a atender pequenas empresas fora do Brasil, com sites em inglês e espanhol."
     }
   },
   "cultureEyebrow": "Nossa Cultura",
-  "dnaTitle": "Corporate DNA",
-  "dnaSubtitle": "Os códigos-fonte da nossa cultura organizacional.",
+  "dnaTitle": "Como trabalhamos",
+  "dnaSubtitle": "Nossa missão, visão e valores.",
   "dna": {
     "mission": {
       "title": "Missão",
-      "text": "Transformar complexidade em clareza, entregando tecnologia que impulsiona o progresso humano."
+      "text": "Tornar a tecnologia simples e útil para quem empreende."
     },
     "vision": {
       "title": "Visão",
-      "text": "Ser a infraestrutura intelectual por trás das empresas mais inovadoras do mundo."
+      "text": "Ser o parceiro de tecnologia de confiança de pequenas e médias empresas, no Brasil e fora dele."
     }
   },
   "values": {
     "trust": {
-      "title": "Confiança Radical",
-      "desc": "Transparência total em cada linha."
+      "title": "Transparência",
+      "desc": "Você sabe o que está sendo feito e quanto custa."
     },
     "innovation": {
-      "title": "Inovação Técnica",
-      "desc": "Sempre na borda da tecnologia."
+      "title": "Inovação útil",
+      "desc": "Usamos IA e tecnologia nova quando ela resolve um problema real."
     },
     "quality": {
-      "title": "Qualidade Obsessiva",
-      "desc": "Não aceitamos 'mais ou menos'."
+      "title": "Qualidade",
+      "desc": "Entregamos o que funciona, testado."
     },
     "customer": {
-      "title": "Foco no Cliente",
-      "desc": "Seu sucesso é nosso compilador."
+      "title": "Proximidade",
+      "desc": "Você fala direto com quem faz."
     }
   },
-  "ctaTitle": "Pronto para transformar sua empresa?",
-  "ctaText": "Junte-se às empresas que estão definindo o futuro com a Infinity Groups.",
+  "ctaTitle": "Fale com a Infinity",
+  "ctaText": "Vamos conversar sobre o seu projeto?",
   "testimonials": {
     "first": {
-      "quote": "A Infinity entrega soluções com excelência técnica e visão estratégica. É nossa parceira de longo prazo.",
-      "role": "CTO | TechCorp Systems"
+      "quote": "O novo site deixou a ACC Telecom com cara de operadora grande. Os clientes empresariais chegam até nós pelo Google já entendendo nossos planos.",
+      "author": "Auro Cedro Cruz",
+      "role": "Diretor Comercial, ACC Telecom"
     },
     "second": {
-      "quote": "A equipe é excepcional. A transparência e agilidade são diferenciais que impactam diretamente nossos resultados.",
-      "role": "Diretora de TI | LogiSmart"
+      "quote": "O site mostra a casa exatamente como ela é. Agora eu mando o link para quem pergunta sobre casamentos e festas, e as pessoas já chegam sabendo de todos os espaços.",
+      "author": "Emilie Banko",
+      "role": "Proprietária, Espaço Emilie Banko"
     },
     "third": {
-      "quote": "Com a Infinity modernizamos toda nossa plataforma e otimizamos a operação em 40%.",
-      "role": "Gerente Digital | ViewConnect"
+      "quote": "O sistema juntou as ofertas de várias operadoras em uma tela só. Nossos consultores ganharam tempo e erram muito menos ao montar uma proposta.",
+      "author": "BKO Consultoria",
+      "role": "Consultoria em telecom"
     }
   }
 }

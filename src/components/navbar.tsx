@@ -115,8 +115,12 @@ export default function Navbar() {
     ? ""
     : "brightness-0 invert"
 
-  const buttonClass = isScrolled || isLightPage
-    ? "bg-primary text-primary-foreground hover:bg-primary-hover shadow-lg"
+  // Primary CTA (contact): solid blue in both states
+  const primaryButtonClass = "bg-primary text-primary-foreground hover:bg-primary-hover shadow-lg"
+
+  // Secondary CTA (client area): subtle outline, same height as the primary
+  const secondaryButtonClass = isScrolled || isLightPage
+    ? "border border-border text-foreground hover:bg-muted"
     : "bg-white/10 backdrop-blur-sm border border-white/20 text-white hover:bg-white/20"
 
   const hamburgerColor = isScrolled || isLightPage ? "text-foreground" : "text-white"
@@ -231,14 +235,14 @@ export default function Navbar() {
 
             <Link
               href="/login"
-              className={`whitespace-nowrap px-5 xl:px-6 py-3 font-semibold rounded-xl transition-all duration-300 hover:scale-105 ${buttonClass}`}
+              className={`whitespace-nowrap px-5 xl:px-6 py-3 text-sm font-medium rounded-xl transition-all duration-300 hover:scale-105 ${secondaryButtonClass}`}
             >
               {t("clientArea")}
             </Link>
 
             <Link
               href="/orcamento"
-              className={`whitespace-nowrap px-5 xl:px-6 py-3 font-semibold rounded-xl transition-all duration-300 hover:scale-105 ${buttonClass}`}
+              className={`whitespace-nowrap px-5 xl:px-6 py-3 font-semibold rounded-xl transition-all duration-300 hover:scale-105 ${primaryButtonClass}`}
             >
               {t("contactUs")}
             </Link>
@@ -324,19 +328,19 @@ export default function Navbar() {
               </div>
 
               <Link
-                href="/login"
-                className="block w-full text-center px-6 py-3 bg-primary text-primary-foreground font-semibold rounded-xl mb-3"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                {t("clientArea")}
-              </Link>
-
-              <Link
                 href="/orcamento"
-                className="block w-full text-center px-6 py-3 bg-primary text-primary-foreground font-semibold rounded-xl"
+                className="block w-full text-center px-6 py-3 bg-primary text-primary-foreground font-semibold rounded-xl hover:bg-primary-hover shadow-lg"
                 onClick={() => setMobileMenuOpen(false)}
               >
                 {t("contactUs")}
+              </Link>
+
+              <Link
+                href="/login"
+                className="block w-full text-center px-6 py-3 border border-border text-foreground text-sm font-medium rounded-xl hover:bg-muted"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                {t("clientArea")}
               </Link>
             </div>
           </motion.div>

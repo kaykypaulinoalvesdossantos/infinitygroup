@@ -3,7 +3,7 @@
 import type React from "react"
 import { useState, useEffect, useRef } from "react"
 import { motion } from "framer-motion"
-import { useTranslations } from "next-intl"
+import { useLocale, useTranslations } from "next-intl"
 import emailjs from '@emailjs/browser'
 import {
   CheckCircle2,
@@ -25,6 +25,7 @@ import { Label } from "@/components/ui/label"
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
+// Email to the team is always in Portuguese, so these labels stay as they are
 const BUDGET_LABELS: Record<string, string> = {
   low: "Até R$ 5k",
   medium: "R$ 5k - R$ 15k",
@@ -40,7 +41,24 @@ const PROJECT_LABELS: Record<string, string> = {
 }
 
 const PHONE_PATTERN = /^\(\d{2}\) \d{4,5}-\d{4}$/
+const INTERNATIONAL_PHONE_PATTERN = /^\+?[\d\s()-]+$/
 const EMAIL_TIMEOUT_MS = 15000
+
+// Brazilian mask applies only to pt-BR users who did not type a leading "+"
+function usesBrazilianPhoneMask(phone: string, locale: string) {
+  return locale === "pt-BR" && !phone.trimStart().startsWith("+")
+}
+
+function isValidPhone(phone: string, locale: string) {
+  if (usesBrazilianPhoneMask(phone, locale)) return PHONE_PATTERN.test(phone)
+  const digits = phone.replace(/\D/g, "")
+  return INTERNATIONAL_PHONE_PATTERN.test(phone.trim()) && digits.length >= 8 && digits.length <= 15
+}
+
+// Keeps digits, spaces, "+", "(", ")" and "-" for international numbers
+function sanitizeInternationalPhone(value: string) {
+  return value.replace(/[^\d\s+()-]/g, "").slice(0, 20)
+}
 
 const EMPTY_FORM = {
   name: "",
@@ -55,6 +73,7 @@ type FormErrors = { projectType?: string; phone?: string }
 
 export default function OrcamentoPage() {
   const t = useTranslations("Orcamento")
+  const locale = useLocale()
   const [formState, setFormState] = useState<"idle" | "submitting" | "success" | "error">("idle")
   const [formData, setFormData] = useState(EMPTY_FORM)
   const [errors, setErrors] = useState<FormErrors>({})
@@ -70,7 +89,11 @@ export default function OrcamentoPage() {
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target
-    const nextValue = name === "phone" ? formatPhone(value) : value
+    const nextValue = name !== "phone"
+      ? value
+      : usesBrazilianPhoneMask(value, locale)
+        ? formatPhone(value)
+        : sanitizeInternationalPhone(value)
     setFormData(prev => ({ ...prev, [name]: nextValue }))
     if (name === "phone") setErrors(prev => ({ ...prev, phone: undefined }))
   }
@@ -100,7 +123,7 @@ export default function OrcamentoPage() {
 
       const nextErrors: FormErrors = {}
       if (!formData.projectType) nextErrors.projectType = t("errors.projectType")
-      if (!PHONE_PATTERN.test(formData.phone)) {
+      if (!isValidPhone(formData.phone, locale)) {
         nextErrors.phone = t("errors.phone")
       }
       setErrors(nextErrors)
@@ -184,8 +207,8 @@ ${formData.description}
               </h3>
 
               <div className="space-y-6">
-                <ContactItem icon={<Phone className="w-5 h-5" />} title={t("phone")} value="(11) 94533-2464" href="tel:+5511945332464" />
-                <ContactItem icon={<MessageSquare className="w-5 h-5" />} title="WhatsApp" value="(11) 94533-2464" action label={t("startChat")} link="https://wa.me/5511945332464" />
+                <ContactItem icon={<Phone className="w-5 h-5" />} title={t("phone")} value="+55 11 94533-2464" href="tel:+5511945332464" />
+                <ContactItem icon={<MessageSquare className="w-5 h-5" />} title="WhatsApp" value="+55 11 94533-2464" action label={t("startChat")} link="https://wa.me/5511945332464" />
                 <ContactItem icon={<Mail className="w-5 h-5" />} title={t("email")} value="contato@infinitygroup.tech" href="mailto:contato@infinitygroup.tech" />
                 <ContactItem icon={<MapPin className="w-5 h-5" />} title={t("location")} value={t("locationValue")} />
               </div>
@@ -265,7 +288,7 @@ ${formData.description}
                           <Label htmlFor="email" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">{t("corporateEmail")}</Label>
                           <Input
                             id="email"
-                            name="email" type="email" autoComplete="email" required placeholder="nome@empresa.com"
+                            name="email" type="email" autoComplete="email" required placeholder={t("emailPlaceholder")}
                             value={formData.email} onChange={handleInputChange} disabled={formState === "submitting"}
                             className="bg-card border border-input text-foreground focus:border-primary focus:ring-1 focus:ring-ring/20 rounded-xl h-14 text-base transition-all shadow-sm"
                           />
@@ -274,7 +297,7 @@ ${formData.description}
                           <Label htmlFor="phone" className="text-xs font-bold text-muted-foreground uppercase tracking-wider group-focus-within:text-primary transition-colors">{t("phoneLabel")}</Label>
                           <Input
                             id="phone"
-                            name="phone" type="tel" inputMode="tel" autoComplete="tel" maxLength={15} required placeholder="(11) 99999-9999"
+                            name="phone" type="tel" inputMode="tel" autoComplete="tel" maxLength={20} required placeholder={t("phonePlaceholder")}
                             value={formData.phone} onChange={handleInputChange} disabled={formState === "submitting"}
                             aria-invalid={errors.phone ? true : undefined}
                             aria-describedby={errors.phone ? "phone-error" : undefined}
@@ -352,7 +375,7 @@ ${formData.description}
                             id="description"
                             name="description" required placeholder={t("descriptionPlaceholder")}
                             value={formData.description} onChange={handleInputChange} disabled={formState === "submitting"} rows={6}
-                            className="bg-muted border-0 border-b-2 border-input focus:border-primary focus:bg-info/30 focus:ring-0 rounded-t-lg rounded-b-none min-h-[150px] text-base resize-none transition-all"
+                            className="bg-card border border-input text-foreground focus:border-primary focus:ring-1 focus:ring-ring/20 rounded-xl min-h-[150px] text-base resize-none transition-all shadow-sm"
                           />
                         </div>
                       </div>

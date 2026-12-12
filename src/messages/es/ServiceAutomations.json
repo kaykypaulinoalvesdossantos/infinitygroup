@@ -1,22 +1,22 @@
 {
   "heroHighlight": "Automatice",
-  "heroLine1": "lo tedioso.",
-  "heroLine2": "Escale sus ganancias.",
-  "heroDescription": "Deje que sus robots trabajen 24/7 mientras usted se concentra en crecer. Integre CRM, ERP y marketing en un flujo continuo.",
+  "heroLine1": "lo repetitivo.",
+  "heroLine2": "Concéntrese en lo importante.",
+  "heroDescription": "Deje que sus robots se encarguen de las tareas repetitivas mientras usted se concentra en crecer. Integre CRM, ERP y marketing en un flujo continuo.",
   "requestAnalysis": "Solicitar un análisis",
   "seeBenefits": "Ver beneficios",
   "benefitsBadge": "Beneficios",
-  "benefitsTitle": "¿Dónde",
-  "benefitsHighlight": "gana usted?",
+  "benefitsTitle": "¿Dónde gana tiempo",
+  "benefitsHighlight": "el equipo?",
   "benefitsDescription": "Cada minuto que se gasta copiando datos es un minuto menos vendiendo. Vamos a transformar su operación.",
   "benefits": {
     "hours": {
-      "title": "Más de 30 h semanales",
+      "title": "Menos trabajo manual cada semana",
       "desc": "Elimine el copiar y pegar y concéntrese en la estrategia. Su equipo lo agradecerá."
     },
     "humanError": {
-      "title": "Cero errores humanos",
-      "desc": "Los robots no se cansan, no cometen errores de tecleo y no tienen vacaciones."
+      "title": "Menos errores manuales",
+      "desc": "Los robots repiten la misma tarea con el mismo cuidado, sin depender de la escritura manual."
     },
     "realtime": {
       "title": "Datos en tiempo real",
@@ -28,7 +28,7 @@
     },
     "scalability": {
       "title": "Escalabilidad",
-      "desc": "Procesos que crecen con su negocio sin aumentar la plantilla."
+      "desc": "Procesos que crecen con su negocio sin sumar personas a tareas repetitivas."
     },
     "integration": {
       "title": "Integración total",
@@ -38,7 +38,7 @@
   "processBadge": "Metodología",
   "processTitle": "Mapeamos, diseñamos e ",
   "processHighlight": "implementamos",
-  "processDescription": "No se trata solo de conectar APIs. Entendemos su proceso, identificamos cuellos de botella y creamos una arquitectura que escala.",
+  "processDescription": "No se trata solo de conectar APIs. Entendemos su proceso, identificamos cuellos de botella y creamos una arquitectura que crece con usted.",
   "steps": {
     "mapping": {
       "title": "Mapeo de procesos",
@@ -53,22 +53,22 @@
       "text": "Construimos los robots y scripts de automatización."
     },
     "monitoring": {
-      "title": "Monitoreo 24/7",
-      "text": "Seguimiento continuo y alertas de fallas."
+      "title": "Seguimiento continuo",
+      "text": "Acompañamiento constante y alertas de fallas."
     }
   },
   "processImageAlt": "Automatización de procesos",
-  "roiLabel": "Ahorro anual promedio",
+  "roiLabel": "Tiempo ahorrado en el día a día",
   "flowTitle": "Flujos inteligentes",
   "flowDesc": "Procesos conectados",
-  "toolsTitle": "Herramientas de ",
-  "toolsHighlight": "poder",
+  "toolsTitle": "Herramientas que ",
+  "toolsHighlight": "usamos",
   "toolsBadge": "Herramientas",
-  "toolsDescription": "Trabajamos con las plataformas líderes del mercado de automatización.",
-  "ctaBadge": "Deje de perder dinero",
-  "ctaTitle": "Su competencia ya está ",
-  "ctaHighlight": "automatizada.",
-  "ctaTail": "¿Y usted?",
-  "ctaDescription": "Cada minuto que se gasta copiando datos de hojas de cálculo es un minuto menos vendiendo. Vamos a transformar su operación hoy.",
-  "ctaButton": "Quiero automatizar todo"
+  "toolsDescription": "Trabajamos con plataformas conocidas del mercado de automatización.",
+  "ctaBadge": "Vale la conversación",
+  "ctaTitle": "¿Cuánto tiempo gasta su equipo",
+  "ctaHighlight": "copiando datos?",
+  "ctaTail": "Conversemos.",
+  "ctaDescription": "Cada minuto que se gasta copiando datos de hojas de cálculo es un minuto menos vendiendo. Entendemos su operación y vemos qué se puede automatizar.",
+  "ctaButton": "Quiero conversar sobre automatización"
 }

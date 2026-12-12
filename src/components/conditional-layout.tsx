@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 import { MotionConfig } from 'framer-motion';
 import Navbar from '@/components/navbar';
 import Footer from '@/components/footer';
+import WhatsAppFloat from '@/components/whatsapp-float';
 import { ThemeProvider } from '@/components/theme-provider';
 
 const systemRoutes = new Set([
@@ -35,6 +36,7 @@ export function ConditionalLayout({ children }: { children: React.ReactNode }) {
                         <Navbar />
                         <div className="min-w-0 flex-grow">{children}</div>
                         <Footer />
+                        <WhatsAppFloat />
                     </div>
                 )}
             </MotionConfig>

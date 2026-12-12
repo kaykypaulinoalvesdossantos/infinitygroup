@@ -3,33 +3,34 @@
     "getStarted": "Começar Agora",
     "viewDemo": "Ver Demonstração",
     "heroImageAlt": "Equipe utilizando o Dashboard Infinity CRM",
-    "floatingStat": "Aumento médio em conversão de vendas",
+    "floatingTitle": "Implantação guiada",
+    "floatingStat": "Você não fica sozinho do início ao fim",
     "featuresTitle": "Tudo o que você precisa em um só lugar",
-    "featuresLead": "Uma suíte completa de ferramentas desenhada especificamente para a realidade das operadoras de telecom.",
-    "changeEyebrow": "Porque Mudar?",
+    "featuresLead": "Um conjunto de ferramentas pensado para a rotina das operadoras de telecom.",
+    "changeEyebrow": "Por que mudar?",
     "changeTitle": "A evolução da sua operação",
     "traditional": "Operação Tradicional",
     "withInfinity": "Com Infinity CRM",
-    "finalTitle": "Pronto para escalar seus resultados?",
-    "finalText": "Experimente a plataforma que está revolucionando o mercado de telecomunicações.",
+    "finalTitle": "Quer ver o Infinity CRM funcionando?",
+    "finalText": "Fale com a gente e veja como a plataforma funciona na prática.",
     "requestDemo": "Solicitar Demonstração"
   },
   "products": {
     "infinity-crm": {
-      "description": "Centralize vendas, comissões e leads em uma única plataforma. O Infinity CRM é a solução definitiva para revendas que querem escalar com organização e previsibilidade.",
+      "description": "Organize vendas, comissões e leads em uma única plataforma. O Infinity CRM ajuda revendas a organizar a operação, acompanhar a equipe e manter o controle de comissões e leads.",
       "stats": [
-        { "number": "2.500+", "label": "Vendas/Mês" },
-        { "number": "45%", "label": "Aumento em Conversão" },
-        { "number": "15h", "label": "Economia Semanal" },
-        { "number": "3 dias", "label": "Redução no BKO" }
+        { "number": "Funil", "label": "Funil de vendas" },
+        { "number": "WhatsApp", "label": "WhatsApp integrado" },
+        { "number": "Discador", "label": "Discador integrado" },
+        { "number": "Relatórios", "label": "Relatórios claros" }
       ],
       "features": [
-        { "title": "Gestão de Equipes", "description": "Ambiente dedicado para cada vendedor com controle de hierarquia, metas e comissionamento automático." },
-        { "title": "Automação de Vendas", "description": "Workflows inteligentes que notificam sobre follow-ups, renovações e oportunidades de upsell." },
-        { "title": "BKO Integrado", "description": "Conecte vendas e backoffice em um fluxo único. Elimine planilhas e erros de comunicação manual." },
-        { "title": "Gestão Financeira", "description": "Controle completo de contas a receber, repasses de comissões e fluxo de caixa da operação." },
-        { "title": "Segurança de Dados", "description": "Proteção total da sua base de clientes com níveis de acesso granulares e logs de auditoria." },
-        { "title": "Multi-Operadoras", "description": "Gerencie Vivo, Claro, Tim e outras operadoras em uma única interface padronizada." }
+        { "title": "Gestão de Equipes", "description": "Ambiente para cada vendedor, com controle de hierarquia, metas e comissionamento automático." },
+        { "title": "Automação de Vendas", "description": "Fluxos que lembram de follow-ups, renovações e oportunidades de upsell." },
+        { "title": "BKO Integrado", "description": "Conecte vendas e backoffice em um fluxo único. Menos planilhas e menos erros de comunicação manual." },
+        { "title": "Gestão Financeira", "description": "Controle de contas a receber, repasses de comissões e fluxo de caixa da operação." },
+        { "title": "Segurança de Dados", "description": "Níveis de acesso por perfil e registro de ações na base de clientes." },
+        { "title": "Multi-Operadoras", "description": "Gerencie diferentes operadoras em uma única interface padronizada." }
       ],
       "beforeAfter": {
         "before": [
@@ -38,18 +39,18 @@
           "BKO sem visibilidade do status real",
           "Comissões calculadas manualmente",
           "Relatórios demoram dias para gerar",
-          "Dificuldade multioperadoras"
+          "Dificuldade para lidar com várias operadoras"
         ],
         "after": [
-          "Sistema centralizado e 100% automatizado",
-          "Agendamentos e lembretes inteligentes",
-          "Status em tempo real com histórico",
+          "Sistema centralizado, com menos tarefas manuais",
+          "Agendamentos e lembretes no sistema",
+          "Status atualizado com histórico",
           "Cálculo automático de comissões",
-          "Dashboards instantâneos 24/7",
+          "Painéis atualizados com frequência",
           "Configuração por operadora"
         ]
       },
-      "benefits": ["Setup em 24h", "Sem fidelidade", "Suporte 24/7", "Migração Gratuita"]
+      "benefits": ["Implantação guiada", "Sem fidelidade", "Suporte por WhatsApp", "Ajuda na implantação"]
     }
   }
 }

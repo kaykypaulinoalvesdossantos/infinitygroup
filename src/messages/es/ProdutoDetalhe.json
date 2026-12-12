@@ -1,55 +1,56 @@
 {
   "ui": {
-    "getStarted": "Comenzar ahora",
+    "getStarted": "Empezar ahora",
     "viewDemo": "Ver demostración",
     "heroImageAlt": "Equipo usando el panel de Infinity CRM",
-    "floatingStat": "Aumento promedio en la conversión de ventas",
-    "featuresTitle": "Todo lo que necesitas en un solo lugar",
-    "featuresLead": "Una suite completa de herramientas diseñada específicamente para la realidad de las operadoras de telecomunicaciones.",
+    "floatingTitle": "Implantación guiada",
+    "floatingStat": "Usted no queda solo desde el inicio hasta el final",
+    "featuresTitle": "Todo lo que necesita en un solo lugar",
+    "featuresLead": "Un conjunto de herramientas pensado para la rutina de las operadoras de telecomunicaciones.",
     "changeEyebrow": "¿Por qué cambiar?",
-    "changeTitle": "La evolución de tu operación",
+    "changeTitle": "La evolución de su operación",
     "traditional": "Operación tradicional",
     "withInfinity": "Con Infinity CRM",
-    "finalTitle": "¿Listo para escalar tus resultados?",
-    "finalText": "Prueba la plataforma que está revolucionando el mercado de telecomunicaciones.",
+    "finalTitle": "¿Quiere ver Infinity CRM funcionando?",
+    "finalText": "Escríbanos y vea cómo funciona la plataforma en la práctica.",
     "requestDemo": "Solicitar demostración"
   },
   "products": {
     "infinity-crm": {
-      "description": "Centraliza ventas, comisiones y leads en una sola plataforma. Infinity CRM es la solución definitiva para revendedores que quieren crecer con organización y previsibilidad.",
+      "description": "Organice ventas, comisiones y leads en una sola plataforma. Infinity CRM ayuda a las revendedoras a ordenar su operación, seguir a su equipo y mantener el control de comisiones y leads.",
       "stats": [
-        { "number": "2.500+", "label": "Ventas/mes" },
-        { "number": "45%", "label": "Aumento en conversión" },
-        { "number": "15h", "label": "Ahorro semanal" },
-        { "number": "3 días", "label": "Reducción en el BKO" }
+        { "number": "Embudo", "label": "Embudo de ventas" },
+        { "number": "WhatsApp", "label": "WhatsApp integrado" },
+        { "number": "Marcador", "label": "Marcador integrado" },
+        { "number": "Informes", "label": "Informes claros" }
       ],
       "features": [
-        { "title": "Gestión de equipos", "description": "Entorno dedicado para cada vendedor, con control de jerarquía, metas y comisiones automáticas." },
-        { "title": "Automatización de ventas", "description": "Flujos de trabajo inteligentes que avisan sobre seguimientos, renovaciones y oportunidades de upsell." },
-        { "title": "BKO integrado", "description": "Conecta ventas y back office en un único flujo. Elimina las hojas de cálculo y los errores de comunicación manual." },
-        { "title": "Gestión financiera", "description": "Control completo de cuentas por cobrar, pagos de comisiones y flujo de caja de la operación." },
-        { "title": "Seguridad de datos", "description": "Protección total de tu base de clientes con niveles de acceso granulares y registros de auditoría." },
-        { "title": "Multioperadora", "description": "Gestiona Vivo, Claro, Tim y otras operadoras en una única interfaz estandarizada." }
+        { "title": "Gestión de equipos", "description": "Un espacio para cada vendedor, con control de jerarquía, metas y comisiones automáticas." },
+        { "title": "Automatización de ventas", "description": "Flujos que recuerdan seguimientos, renovaciones y oportunidades de venta adicional." },
+        { "title": "BKO integrado", "description": "Conecte ventas y backoffice en un solo flujo. Menos planillas y menos errores de comunicación manual." },
+        { "title": "Gestión financiera", "description": "Control de cuentas por cobrar, pagos de comisiones y flujo de caja de la operación." },
+        { "title": "Seguridad de datos", "description": "Niveles de acceso por perfil y registro de acciones sobre la base de clientes." },
+        { "title": "Multioperadoras", "description": "Gestione distintas operadoras en una sola interfaz estándar." }
       ],
       "beforeAfter": {
         "before": [
-          "Hojas de cálculo desorganizadas y descentralizadas",
+          "Planillas desordenadas y dispersas",
           "Leads perdidos por falta de seguimiento",
           "BKO sin visibilidad del estado real",
-          "Comisiones calculadas manualmente",
+          "Comisiones calculadas a mano",
           "Los informes tardan días en generarse",
-          "Dificultad para gestionar varias operadoras"
+          "Dificultad para manejar varias operadoras"
         ],
         "after": [
-          "Sistema centralizado y 100% automatizado",
-          "Agendamientos y recordatorios inteligentes",
-          "Estado en tiempo real con historial",
+          "Sistema centralizado, con menos tareas manuales",
+          "Citas y recordatorios dentro del sistema",
+          "Estado actualizado con historial",
           "Cálculo automático de comisiones",
-          "Paneles instantáneos 24/7",
+          "Paneles actualizados con frecuencia",
           "Configuración por operadora"
         ]
       },
-      "benefits": ["Configuración en 24 h", "Sin permanencia", "Soporte 24/7", "Migración gratuita"]
+      "benefits": ["Implantación guiada", "Sin permanencia", "Soporte por WhatsApp", "Ayuda en la implantación"]
     }
   }
 }

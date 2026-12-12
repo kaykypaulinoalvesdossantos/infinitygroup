@@ -1,4 +1,3 @@
-
 "use client"
 
 import Link from "next/link"
@@ -31,23 +30,30 @@ export default function CTASection() {
                     viewport={{ once: true }}
                     className="max-w-3xl"
                 >
-                    <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-10 uppercase tracking-tight leading-[1.1] drop-shadow-xl">
-                        {t("line1")}{" "}
-                        <br className="hidden md:block" />
-                        <span className="text-[#00B8FF]">{t("highlight")}</span>{" "}
-                        <br className="hidden md:block" />
-                        {t("line3")}{" "}
-                        <br className="hidden md:block" />
-                        {t("line4")}
+                    <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-6 tracking-tight leading-[1.1] drop-shadow-xl">
+                        {t("title")}{" "}
+                        <span className="text-[#00B8FF]">{t("highlight")}</span>
                     </h2>
 
-                    <div className="flex flex-col sm:flex-row gap-6">
+                    <p className="text-lg md:text-xl text-white/90 mb-10 max-w-xl drop-shadow">
+                        {t("text")}
+                    </p>
+
+                    <div className="flex flex-col sm:flex-row gap-4 sm:gap-6">
                         <Link
                             href="/orcamento"
                             className="inline-flex items-center justify-center px-10 py-5 bg-primary text-primary-foreground font-bold text-lg rounded-full hover:bg-primary-hover transition-all duration-300 shadow-[0_0_20px_rgba(0,184,255,0.4)] hover:shadow-[0_0_30px_rgba(0,184,255,0.6)] md:hover:-translate-y-1"
                         >
                             {t("cta")}
                         </Link>
+                        <a
+                            href="https://wa.me/5511945332464"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center justify-center px-10 py-5 bg-transparent border-2 border-white text-white font-bold text-lg rounded-full hover:bg-white hover:text-[#0F172A] transition-all duration-300 md:hover:-translate-y-1"
+                        >
+                            {t("whatsapp")}
+                        </a>
                     </div>
                 </motion.div>
             </div>

@@ -1,8 +1,8 @@
 {
-  "badge": "Vamos trabalhar juntos",
-  "title": "Solicite um",
-  "titleHighlight": "Orçamento",
-  "intro": "Preencha o formulário abaixo para receber uma consultoria técnica inicial e uma proposta personalizada para o seu negócio.",
+  "badge": "Contato",
+  "title": "Peça seu",
+  "titleHighlight": "orçamento",
+  "intro": "Conte o que você precisa. Respondemos em até 24 horas úteis, sem compromisso.",
   "contactTitle": "Fale com a gente",
   "phone": "Telefone",
   "startChat": "Iniciar conversa",
@@ -12,14 +12,16 @@
   "socialAria": "Infinity Groups no {network}",
   "guaranteeTitle": "Garantia Infinity",
   "guarantee1": "Retorno em até 24h úteis",
-  "guarantee2": "NDA e Sigilo Absoluto",
-  "guarantee3": "Especialistas Sênior",
+  "guarantee2": "Prévia grátis para sites",
+  "guarantee3": "Sem compromisso",
   "personalData": "Seus Dados",
   "aboutProject": "Sobre o Projeto",
   "fullName": "Nome Completo",
   "fullNamePlaceholder": "Digite seu nome",
   "corporateEmail": "E-mail Corporativo",
+  "emailPlaceholder": "nome@empresa.com",
   "phoneLabel": "WhatsApp / Telefone",
+  "phonePlaceholder": "(11) 99999-9999",
   "projectType": "Tipo de Projeto",
   "selectPlaceholder": "Selecione...",
   "projectTypes": {
@@ -47,7 +49,7 @@
   "challengeDescription": "Descrição do Desafio",
   "descriptionPlaceholder": "Descreva os objetivos principais, funcionalidades desejadas e referências...",
   "sending": "Enviando solicitação...",
-  "submit": "Solicitar Proposta Gratuita",
+  "submit": "Enviar pedido",
   "privacy": "Seus dados estão protegidos. Não enviamos spam.",
   "successTitle": "Solicitação Recebida!",
   "successText": "Obrigado pelo interesse. Nossa equipe técnica já foi notificada e entrará em contato em breve.",
@@ -57,6 +59,6 @@
   "retry": "Tentar Novamente",
   "errors": {
     "projectType": "Selecione o tipo de projeto.",
-    "phone": "Informe um telefone válido com DDD, ex.: (11) 99999-9999."
+    "phone": "Informe um telefone válido com DDD. Fora do Brasil, inclua o código do país."
   }
 }

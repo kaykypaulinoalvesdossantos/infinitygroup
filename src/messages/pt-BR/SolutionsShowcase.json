@@ -1,25 +1,25 @@
 {
-  "title": "Soluções que geram impacto real",
-  "description": "Combinamos expertise técnica profunda com profundo entendimento de negócio para criar soluções que realmente transformam operações e geram resultados mensuráveis.",
-  "explore": "Explorar",
+  "title": "O que fazemos",
+  "description": "Três formas de colocar a tecnologia para trabalhar a favor da sua empresa.",
+  "explore": "Saiba mais",
   "automation": {
-    "tag": "Automação IA",
-    "title": "Processos Inteligentes",
-    "description": "Automatize tarefas repetitivas e reduza custos operacionais com agentes de IA e workflows inteligentes.",
-    "features": ["Redução de Custo", "Zero Erros Manuais", "Integração Total", "ROI Rápido"]
+    "tag": "Automação e IA",
+    "title": "Menos trabalho repetitivo",
+    "description": "Atendimento no WhatsApp, agendamentos e tarefas do dia a dia rodando sozinhos, com IA onde faz sentido.",
+    "features": ["Atendimento no WhatsApp", "Integração entre sistemas", "Relatórios automáticos", "IA aplicada"]
   },
   "software": {
-    "tag": "Software & Web",
-    "badge": "Mais Solicitado",
-    "title": "Criação de Sites e Softwares de Alta Performance",
-    "description": "A solução completa para empresas que precisam de tecnologia proprietária, sites institucionais parrudos e sistemas que escalam.",
-    "features": ["Sites Corporativos", "Sistemas SaaS", "Arquitetura Escalável", "Design Premium"],
-    "cta": "Solicitar Orçamento"
+    "tag": "Sites e lojas",
+    "badge": "Mais solicitado",
+    "title": "Sites e lojas virtuais",
+    "description": "Sites rápidos no celular e fáceis de achar no Google. Para sites, você vê uma prévia grátis antes de decidir.",
+    "features": ["Prévia grátis", "Feito para celular", "Pronto para o Google", "Loja virtual se precisar"],
+    "cta": "Ver como funciona"
   },
   "mobile": {
-    "tag": "Mobile Apps",
-    "title": "Aplicativos Mobile",
-    "description": "Leve seu negócio para o bolso do cliente com aplicativos nativos e responsivos de alta performance.",
-    "features": ["iOS e Android", "UX/UI Fluida", "Notificações", "Offline-first"]
+    "tag": "Aplicativos e sistemas",
+    "title": "Sistemas do seu jeito",
+    "description": "Aplicativos e sistemas sob medida para organizar a operação da sua empresa.",
+    "features": ["iOS e Android", "Sistemas web", "Painéis de gestão", "Suporte após a entrega"]
   }
 }

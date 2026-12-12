@@ -1,13 +1,10 @@
 {
-  "title": "Metodologia consolidada",
-  "description": "Processos estruturados que garantem previsibilidade, qualidade e transparência em cada etapa",
+  "title": "Como trabalhamos",
+  "description": "Simples, transparente e sem surpresas no caminho.",
   "steps": [
-    { "number": "01", "title": "Discovery & Imersão", "description": "Entendimento profundo do seu negócio, processos atuais e objetivos estratégicos." },
-    { "number": "02", "title": "Estratégia & Arquitetura", "description": "Definição de stack tecnológico, arquitetura e roadmap detalhado de implementação." },
-    { "number": "03", "title": "Desenvolvimento Ágil", "description": "Construção iterativa com entregas incrementais e validações constantes." },
-    { "number": "04", "title": "Qualidade & Testes", "description": "Testes automatizados, revisões de código e validação de segurança contínua." },
-    { "number": "05", "title": "Implantação Segura", "description": "Deploy controlado com monitoramento em tempo real e garantia de estabilidade." },
-    { "number": "06", "title": "Evolução Contínua", "description": "Suporte dedicado, otimizações e implementação de novas funcionalidades." }
-  ],
-  "liveTracking": "Acompanhamento em tempo real com dashboards dedicados"
+    { "number": "01", "title": "Conversa", "description": "Você conta o que precisa e entendemos o seu negócio." },
+    { "number": "02", "title": "Proposta ou prévia", "description": "Mostramos o caminho e o preço. Para sites, você já recebe uma prévia grátis." },
+    { "number": "03", "title": "Construção", "description": "Desenvolvemos com entregas que você acompanha e aprova." },
+    { "number": "04", "title": "No ar e suporte", "description": "Publicamos, conferimos tudo e seguimos por perto depois da entrega." }
+  ]
 }

@@ -232,17 +232,17 @@ export default function SobrePage() {
           <div className="grid md:grid-cols-3 gap-8">
             <TestimonialCard
               quote={t("testimonials.first.quote")}
-              author="Carlos Silva"
+              author={t("testimonials.first.author")}
               role={t("testimonials.first.role")}
             />
             <TestimonialCard
               quote={t("testimonials.second.quote")}
-              author="Mariana Santos"
+              author={t("testimonials.second.author")}
               role={t("testimonials.second.role")}
             />
             <TestimonialCard
               quote={t("testimonials.third.quote")}
-              author="Roberto Oliveira"
+              author={t("testimonials.third.author")}
               role={t("testimonials.third.role")}
             />
           </div>

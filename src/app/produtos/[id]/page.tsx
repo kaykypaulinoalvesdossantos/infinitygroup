@@ -146,8 +146,8 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                             style={{ y }}
                             className="absolute -bottom-6 left-4 lg:-bottom-10 lg:-left-10 bg-card p-6 rounded-2xl shadow-xl border border-border max-w-[200px]"
                         >
-                            <div className="text-4xl font-bold text-blue-600 mb-1">45%</div>
-                            <div className="text-xs text-muted-foreground font-medium uppercase tracking-wide">
+                            <div className="text-xl font-bold text-blue-600 mb-1">{t("ui.floatingTitle")}</div>
+                            <div className="text-xs text-muted-foreground font-medium tracking-wide">
                                 {t("ui.floatingStat")}
                             </div>
                         </motion.div>

@@ -1,71 +1,73 @@
 {
-  "heroBadge": "Crescimento e Performance",
-  "heroTitle": "Domine o",
-  "heroHighlight": "Digital.",
-  "heroTitleEnd": "Venda com Precisão.",
-  "heroDescription": "Transformamos dados em receita. Estratégias de tráfego, SEO e conteúdo desenhadas para uma única meta: ROI Positivo.",
-  "heroCta": "Acelerar Meu Negócio",
+  "heroBadge": "Marketing digital",
+  "heroTitle": "Marketing digital",
+  "heroHighlight": "que traz",
+  "heroTitleEnd": "clientes.",
+  "heroDescription": "Cuidamos de anúncios, buscas no Google e conteúdo para o seu negócio ser encontrado por quem procura o que você vende. Você acompanha tudo com relatórios claros.",
+  "heroCta": "Conversar sobre meu negócio",
   "seeStrategies": "Ver Estratégias",
   "servicesBadge": "Estratégias",
-  "servicesTitle": "Arsenal de",
-  "servicesHighlight": "Crescimento",
-  "servicesDescription": "Utilizamos um mix de canais validados para encontrar seu cliente onde ele estiver.",
+  "servicesTitle": "Nossos",
+  "servicesHighlight": "serviços",
+  "servicesDescription": "Escolhemos os canais certos para o seu tipo de negócio e para o seu cliente.",
   "services": {
     "paidTraffic": {
       "title": "Tráfego Pago",
-      "desc": "Campanhas ultra-segmentadas no Meta e Google para gerar leads qualificados."
+      "desc": "Anúncios no Meta e no Google para alcançar quem já procura ou se interessa pelo que você vende."
     },
     "seo": {
       "title": "SEO Técnico",
-      "desc": "Posicionamento orgânico no Google com otimização on-page e conteúdo."
+      "desc": "Melhoria do site para aparecer melhor no Google, com otimização das páginas e conteúdo."
     },
     "socialMedia": {
       "title": "Social Media",
-      "desc": "Gestão estratégica para criar comunidade e autoridade para sua marca."
+      "desc": "Planejamento de publicações para mostrar a sua marca com clareza e manter contato com o público."
     },
     "inbound": {
       "title": "Inbound Marketing",
-      "desc": "Atraia e converta leads com fluxos de nutrição automatizados."
+      "desc": "Conteúdo e mensagens de acompanhamento para quem se interessou, até a hora da compra."
     },
     "bi": {
       "title": "B.I. & Analytics",
-      "desc": "Dashboards em tempo real para monitorar ROI e custo por aquisição."
+      "desc": "Relatórios claros para acompanhar o que está funcionando e o que precisa de ajuste."
     },
     "cro": {
       "title": "Conversion (CRO)",
-      "desc": "Otimização de páginas para transformar visitantes em clientes."
+      "desc": "Ajustes nas páginas para que mais visitantes entrem em contato ou comprem."
     }
   },
   "methodologyBadge": "Metodologia",
-  "methodologyTitle": "O Funil de",
-  "methodologyHighlight": "Vendas Infinito",
-  "methodologyDescription": "Não acreditamos em mágica. Acreditamos em processos data-driven que cobrem toda a jornada do cliente.",
+  "methodologyTitle": "O funil de",
+  "methodologyHighlight": "vendas",
+  "methodologyDescription": "Acompanhamos a jornada do cliente, do primeiro contato até a compra, e ajustamos o que não está funcionando.",
   "methodology": {
     "traction": {
-      "title": "Tração",
-      "text": "Atração de visitantes qualificados em massa via Ads e SEO."
+      "title": "Atração",
+      "text": "Levar visitantes interessados pelos anúncios e pela busca do Google."
     },
     "activation": {
       "title": "Ativação",
-      "text": "Experiência de onboarding que demonstra valor imediato."
+      "text": "Fazer o visitante entender rapidamente o que você oferece e como comprar."
     },
     "retention": {
       "title": "Retenção",
-      "text": "Estratégias de LTV para manter o cliente comprando."
+      "text": "Manter o cliente voltando, com conteúdo e contato na medida certa."
     },
     "revenue": {
       "title": "Receita",
-      "text": "Otimização de checkout e pricing para maximizar margem."
+      "text": "Ajustar a página de compra e os preços para vender melhor."
     }
   },
   "funnelImageAlt": "Funil de vendas",
-  "statLeads": "Leads Qualificados",
-  "statScale": "Escala Previsível",
+  "proofBadge1": "Anúncios no Google e Meta",
+  "proofBadge2": "SEO e conteúdo",
+  "statLeads": "Relatórios claros",
+  "statScale": "Funil de vendas",
   "technologiesTitle": "Plataformas que",
-  "technologiesHighlight": "Dominamos",
-  "ctaBadge": "PARE DE QUEIMAR DINHEIRO",
-  "ctaTitle": "Quantos clientes você perdeu",
-  "ctaHighlight": "hoje?",
-  "ctaDescription": "Tráfego sem estratégia é doação. Vamos criar uma máquina de vendas previsível para o seu negócio.",
-  "ctaButton": "Quero Escalar Minhas Vendas"
+  "technologiesHighlight": "usamos",
+  "ctaBadge": "VAMOS CONVERSAR",
+  "ctaTitle": "Quer ver como podemos ajudar",
+  "ctaHighlight": "o seu negócio?",
+  "ctaDescription": "Conte o que você vende e para quem. Respondemos com uma sugestão clara de por onde começar.",
+  "ctaButton": "Quero conversar sobre marketing"
 }

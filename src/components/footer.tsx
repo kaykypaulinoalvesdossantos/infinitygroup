@@ -41,16 +41,17 @@ export default function Footer() {
               {t("tagline")}
             </p>
 
-            {/* Social Icons */}
+            {/* WhatsApp link */}
             <div className="flex gap-4 pt-2">
               <a
                 href="https://wa.me/5511945332464"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={t("socialWhatsapp")}
-                className="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-foreground hover:bg-primary-hover hover:text-primary-foreground md:hover:scale-110 transition-all duration-300"
+                title={t("socialWhatsapp")}
+                className="inline-flex items-center gap-2 text-sm font-medium text-foreground hover:text-link transition-colors duration-200"
               >
-                <MessageCircle size={18} />
+                <MessageCircle size={16} aria-hidden="true" />
+                {t("whatsappLabel")}
               </a>
             </div>
           </div>
@@ -136,7 +137,7 @@ export default function Footer() {
               </li>
               <li>
                 <a href="tel:+5511945332464" className="hover:text-link transition-colors">
-                  +55 (11) 94533-2464
+                  +55 11 94533-2464
                 </a>
               </li>
             </ul>
