@@ -36,7 +36,7 @@ export default function Navbar() {
 
   // Close the mobile menu when the viewport reaches the desktop breakpoint (rotation, resize)
   useEffect(() => {
-    const mediaQuery = window.matchMedia("(min-width: 1024px)")
+    const mediaQuery = window.matchMedia("(min-width: 1280px)")
     const handleBreakpointChange = (event: MediaQueryListEvent) => {
       if (event.matches) setMobileMenuOpen(false)
     }
@@ -128,9 +128,9 @@ export default function Navbar() {
   return (
     <nav aria-label={t("navAria")} className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${navBgClass}`}>
       <div className="container-premium">
-        <div className="flex items-center justify-between h-20 lg:h-24">
+        <div className="flex items-center justify-between gap-6 h-20 lg:h-24">
           {/* Logo */}
-          <Link href="/" aria-label={t("logoLabel")} className="group relative z-50 flex min-w-0 items-center gap-2 lg:gap-3">
+          <Link href="/" aria-label={t("logoLabel")} className="group relative z-50 flex shrink-0 items-center gap-2 lg:gap-3">
             <Image
               src="/images/logo-Infinity/infinity-symbol.webp"
               alt=""
@@ -152,7 +152,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Menu */}
-          <div className="hidden lg:flex items-center gap-6 xl:gap-8">
+          <div className="hidden xl:flex min-w-0 items-center gap-5 2xl:gap-8">
             <Link
               href="/produtos"
               className={`whitespace-nowrap text-sm font-medium transition-colors duration-200 ${pathname === "/produtos" ? activeColorClass : textColorClass}`}
@@ -252,7 +252,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className={`lg:hidden flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${hamburgerColor} transition-colors duration-300 hover:bg-white/10`}
+            className={`xl:hidden flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${hamburgerColor} transition-colors duration-300 hover:bg-white/10`}
             aria-label={mobileMenuOpen ? t("closeMenu") : t("openMenu")}
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-navigation"
@@ -271,7 +271,7 @@ export default function Navbar() {
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
             id="mobile-navigation"
-            className="lg:hidden max-h-[calc(100svh-5rem)] overflow-y-auto bg-popover text-popover-foreground border-t border-border shadow-xl"
+            className="xl:hidden max-h-[calc(100svh-5rem)] overflow-y-auto bg-popover text-popover-foreground border-t border-border shadow-xl"
           >
             <div className="container-premium py-6 space-y-4">
               <Link
