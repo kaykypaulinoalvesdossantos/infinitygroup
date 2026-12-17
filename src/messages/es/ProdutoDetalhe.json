@@ -1,28 +1,26 @@
 {
   "ui": {
-    "getStarted": "Empezar ahora",
-    "viewDemo": "Ver demostración",
+    "getStarted": "Empezar prueba gratis",
+    "viewDemo": "Explorar el CRM",
     "heroImageAlt": "Equipo usando el panel de Infinity CRM",
-    "floatingTitle": "Implantación guiada",
-    "floatingStat": "Usted no queda solo desde el inicio hasta el final",
     "featuresTitle": "Todo lo que necesita en un solo lugar",
     "featuresLead": "Un conjunto de herramientas pensado para la rutina de las operadoras de telecomunicaciones.",
     "changeEyebrow": "¿Por qué cambiar?",
     "changeTitle": "La evolución de su operación",
     "traditional": "Operación tradicional",
     "withInfinity": "Con Infinity CRM",
-    "finalTitle": "¿Quiere ver Infinity CRM funcionando?",
-    "finalText": "Escríbanos y vea cómo funciona la plataforma en la práctica.",
-    "requestDemo": "Solicitar demostración"
+    "finalTitle": "Conoce Infinity CRM",
+    "finalText": "Consulta los precios de tu región y descubre cómo registrarte.",
+    "requestDemo": "Consultar precios y condiciones"
   },
   "products": {
     "infinity-crm": {
-      "description": "Organice ventas, comisiones y leads en una sola plataforma. Infinity CRM ayuda a las revendedoras a ordenar su operación, seguir a su equipo y mantener el control de comisiones y leads.",
+      "description": "Infinity CRM ayuda a revendedores y proveedores de telecomunicaciones a seguir las ventas, los documentos del backoffice, las instalaciones y las comisiones por operador.",
       "stats": [
         { "number": "Embudo", "label": "Embudo de ventas" },
         { "number": "WhatsApp", "label": "WhatsApp integrado" },
-        { "number": "Marcador", "label": "Marcador integrado" },
-        { "number": "Informes", "label": "Informes claros" }
+        { "number": "Backoffice", "label": "Cola de aprobación y pendientes" },
+        { "number": "Comisiones", "label": "Reglas por operador" }
       ],
       "features": [
         { "title": "Gestión de equipos", "description": "Un espacio para cada vendedor, con control de jerarquía, metas y comisiones automáticas." },
@@ -50,7 +48,11 @@
           "Configuración por operadora"
         ]
       },
-      "benefits": ["Implantación guiada", "Sin permanencia", "Soporte por WhatsApp", "Ayuda en la implantación"]
+      "benefits": [
+        "7 días de prueba gratis",
+        "30 días de carencia sin cobro",
+        "Registro sin tarjeta"
+      ]
     }
   }
 }

@@ -1,13 +1,11 @@
 "use client"
 
 import { notFound } from "next/navigation"
-import Link from "next/link"
-import { motion, useScroll, useTransform } from "framer-motion"
+import { motion } from "framer-motion"
 import { ArrowLeft, ExternalLink, CheckCircle2, Users, Zap, MessageSquare, DollarSign, Shield, Globe, X, ChevronRight, Play } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { OptimizedImage } from "@/components/ui/optimized-image"
-import { useRef } from "react"
 
 // Dados do produto (textos em messages/<locale>/ProdutoDetalhe.json, em products.<id>)
 const productsData: Record<string, any> = {
@@ -41,9 +39,6 @@ type ProductCopy = {
 export default function ProductDetailPage({ params }: { params: { id: string } }) {
     const t = useTranslations("ProdutoDetalhe")
     const product = productsData[params.id]
-    const containerRef = useRef(null)
-    const { scrollYProgress } = useScroll({ target: containerRef })
-    const y = useTransform(scrollYProgress, [0, 1], [0, -50])
 
     if (!product) {
         notFound()
@@ -52,7 +47,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
     const copy = t.raw(`products.${product.id}`) as ProductCopy
 
     return (
-        <main ref={containerRef} className="flex flex-col w-full bg-card selection:bg-info min-h-screen">
+        <main className="flex flex-col w-full bg-card selection:bg-info min-h-screen">
 
             {/* PRODUCT NAV HEADER REMOVED FOR STANDARD NAV */}
 
@@ -95,7 +90,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                                 asChild
                                 className="h-14 px-8 text-lg bg-primary hover:bg-primary-hover text-primary-foreground rounded-full shadow-lg shadow-blue-600/20 transition-all md:hover:scale-105"
                             >
-                                <a href={product.externalLink} target="_blank" rel="noopener noreferrer">
+                                <a href={product.externalLink + "register"}>
                                     {t("ui.getStarted")} <ChevronRight className="ml-2 w-5 h-5" />
                                 </a>
                             </Button>
@@ -104,9 +99,9 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                                 variant="outline"
                                 className="h-14 px-8 text-lg border-2 border-input text-muted-foreground hover:border-info-border hover:bg-info rounded-full"
                             >
-                                <Link href="/orcamento">
+                                <a href={product.externalLink + "#produto-em-acao"}>
                                     <Play className="mr-2 w-4 h-4 fill-current" /> {t("ui.viewDemo")}
-                                </Link>
+                                </a>
                             </Button>
                         </div>
 
@@ -141,16 +136,6 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                                 <div className="absolute inset-0 bg-gradient-to-t from-blue-900/20 to-transparent pointer-events-none" />
                             </div>
                         </div>
-                        {/* Floating Stats Card */}
-                        <motion.div
-                            style={{ y }}
-                            className="absolute -bottom-6 left-4 lg:-bottom-10 lg:-left-10 bg-card p-6 rounded-2xl shadow-xl border border-border max-w-[200px]"
-                        >
-                            <div className="text-xl font-bold text-blue-600 mb-1">{t("ui.floatingTitle")}</div>
-                            <div className="text-xs text-muted-foreground font-medium tracking-wide">
-                                {t("ui.floatingStat")}
-                            </div>
-                        </motion.div>
                     </motion.div>
                 </div>
             </section>
@@ -282,7 +267,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                                     size="lg"
                                     className="bg-card text-blue-600 hover:bg-info h-auto min-h-[56px] md:h-16 w-full sm:w-auto whitespace-normal px-6 md:px-12 rounded-full font-bold text-lg shadow-lg"
                                 >
-                                    <a href={product.externalLink} target="_blank" rel="noopener noreferrer">
+                                    <a href={product.externalLink + "#precos"}>
                                         {t("ui.requestDemo")}
                                     </a>
                                 </Button>

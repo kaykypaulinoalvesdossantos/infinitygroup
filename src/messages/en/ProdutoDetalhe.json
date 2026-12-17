@@ -1,28 +1,26 @@
 {
   "ui": {
-    "getStarted": "Get Started",
-    "viewDemo": "View Demo",
+    "getStarted": "Start free trial",
+    "viewDemo": "Explore the CRM",
     "heroImageAlt": "Team using the Infinity CRM dashboard",
-    "floatingTitle": "Guided setup",
-    "floatingStat": "You are not left alone from start to finish",
     "featuresTitle": "Everything you need in one place",
     "featuresLead": "A set of tools designed around the day-to-day of telecom carriers.",
     "changeEyebrow": "Why change?",
     "changeTitle": "The evolution of your operation",
     "traditional": "Traditional Operation",
     "withInfinity": "With Infinity CRM",
-    "finalTitle": "Want to see Infinity CRM in action?",
-    "finalText": "Get in touch and see how the platform works in practice.",
-    "requestDemo": "Request a Demo"
+    "finalTitle": "Explore Infinity CRM",
+    "finalText": "Check pricing for your region and see how signup works.",
+    "requestDemo": "Check pricing and terms"
   },
   "products": {
     "infinity-crm": {
-      "description": "Organise sales, commissions and leads in one platform. Infinity CRM helps resellers organise their operation, follow their team and keep control of commissions and leads.",
+      "description": "Infinity CRM helps telecom resellers and internet providers track sales, back-office documents, installations and commissions by carrier.",
       "stats": [
         { "number": "Funnel", "label": "Sales funnel" },
         { "number": "WhatsApp", "label": "Built-in WhatsApp" },
-        { "number": "Dialer", "label": "Built-in dialer" },
-        { "number": "Reports", "label": "Clear reports" }
+        { "number": "Back office", "label": "Approval queue and pending items" },
+        { "number": "Commissions", "label": "Rules by carrier" }
       ],
       "features": [
         { "title": "Team Management", "description": "A workspace for each salesperson, with hierarchy control, targets and automatic commission calculation." },
@@ -50,7 +48,11 @@
           "Setup per carrier"
         ]
       },
-      "benefits": ["Guided setup", "No lock-in contract", "Support via WhatsApp", "Help with implementation"]
+      "benefits": [
+        "7-day free trial",
+        "30-day grace period at no charge",
+        "No card required to sign up"
+      ]
     }
   }
 }

@@ -1,28 +1,26 @@
 {
   "ui": {
-    "getStarted": "Começar Agora",
-    "viewDemo": "Ver Demonstração",
+    "getStarted": "Começar teste grátis",
+    "viewDemo": "Ver o CRM por dentro",
     "heroImageAlt": "Equipe utilizando o Dashboard Infinity CRM",
-    "floatingTitle": "Implantação guiada",
-    "floatingStat": "Você não fica sozinho do início ao fim",
     "featuresTitle": "Tudo o que você precisa em um só lugar",
     "featuresLead": "Um conjunto de ferramentas pensado para a rotina das operadoras de telecom.",
     "changeEyebrow": "Por que mudar?",
     "changeTitle": "A evolução da sua operação",
     "traditional": "Operação Tradicional",
     "withInfinity": "Com Infinity CRM",
-    "finalTitle": "Quer ver o Infinity CRM funcionando?",
-    "finalText": "Fale com a gente e veja como a plataforma funciona na prática.",
-    "requestDemo": "Solicitar Demonstração"
+    "finalTitle": "Conheça o Infinity CRM",
+    "finalText": "Consulte os preços para sua região e veja como funciona o cadastro.",
+    "requestDemo": "Consultar preços e condições"
   },
   "products": {
     "infinity-crm": {
-      "description": "Organize vendas, comissões e leads em uma única plataforma. O Infinity CRM ajuda revendas a organizar a operação, acompanhar a equipe e manter o controle de comissões e leads.",
+      "description": "O Infinity CRM ajuda revendas e provedores de telecom a acompanhar vendas, documentos no BKO, instalações e comissões por operadora.",
       "stats": [
         { "number": "Funil", "label": "Funil de vendas" },
         { "number": "WhatsApp", "label": "WhatsApp integrado" },
-        { "number": "Discador", "label": "Discador integrado" },
-        { "number": "Relatórios", "label": "Relatórios claros" }
+        { "number": "BKO", "label": "Fila e pendências" },
+        { "number": "Comissões", "label": "Regras por operadora" }
       ],
       "features": [
         { "title": "Gestão de Equipes", "description": "Ambiente para cada vendedor, com controle de hierarquia, metas e comissionamento automático." },
@@ -50,7 +48,11 @@
           "Configuração por operadora"
         ]
       },
-      "benefits": ["Implantação guiada", "Sem fidelidade", "Suporte por WhatsApp", "Ajuda na implantação"]
+      "benefits": [
+        "7 dias de teste grátis",
+        "30 dias de carência sem cobrança",
+        "Cadastro sem cartão"
+      ]
     }
   }
 }
